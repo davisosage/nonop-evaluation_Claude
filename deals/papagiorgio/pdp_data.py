@@ -5,10 +5,15 @@
 # first production 2018-01 to 2025-09 (older than the subject wells, so they report at the ages we forecast), lateral >= 5,000 ft,
 # proppant >= 1,400 lb/ft. Excluded: PANTHER WEST UNIT 8AH (proppant 960 lb/ft); MASTERS UNIT 4AH (proppant 613 lb/ft); MASTERS UNIT 5AH (proppant 614 lb/ft); PANTHER WEST UNIT 5AH (completion 2023-08 after first prod 2018-10 (record mismatch)); RAINIER 17B 4HK (first prod 2026-04 (younger than needed)); CLASSIC UNIT 4AH (proppant 1302 lb/ft); RYDER UNIT 5AH (proppant 929 lb/ft); RYDER UNIT 4AH (proppant 907 lb/ft); RAINIER 18F 1HK (first prod 2026-04 (younger than needed)); PASSOW 25-24 (ALLOC-B) 2NB (proppant 1314 lb/ft); RIVERRUN SOUTH 16C 2HK (lateral 0 ft); BARCLAYS B UNIT 4AH (no completion data); BARCLAYS B UNIT 3AH (no completion data); CONNER 15-10 (ALLOC-B) 2NB (no completion data); HULEN JUNE 14 1A (lateral 3011 ft); REDWOOD 11E 6HK (no completion data).
 # Missing from the production pull: none.
-# Valuation (closing) month Dec 2026. The buyer also receives net revenue from first production (Apr 2026) and pays the
-# unpaid capex at closing: both are closing adjustments in closing_adjustments.py, not in the workbook cash flow.
+# Valuation (closing) month Dec 2026. Deal terms (Davis, 2026-11-29): the buyer receives all production revenue from first
+# production (Apr 2026) and pays all unpaid capex; both land in month 0 of the cash flow (revenue_from, CAPEX_OWED).
 DEAL = dict(name="Papagiorgio Thelma / Louise PDP", basin="Permian (TX)", deal_type="Working interest", effective="2026-12",
-            asking_price=0, operator="SM ENERGY")
+            asking_price=0, operator="SM ENERGY", revenue_from="2026-04")
+# Realized monthly spot averages, EIA via FRED (MCOILWTICO, MHHNGSP); Nov-26 not yet published, uses the strip
+PRIOR_PRICES = {"2026-04": (100.32, 2.77), "2026-05": (102.13, 2.94), "2026-06": (84.81, 3.15), "2026-07": (80.46, 2.89),
+                "2026-08": (83.90, 2.78), "2026-09": (97.31, 2.95), "2026-10": (102.07, 2.99)}
+# Unpaid net capex from the seller well list (Net CAPEX Remaining), paid by the buyer at closing
+CAPEX_OWED = {"4222742718": 45722, "4222742729": 45722, "4222742742": 57267, "4222742743": 57267}
 LAST_MONTH = "2026-08"
 # api: (well, lateral_ft, first_month, oil_bbl[], gas_mcf[], zone, wi, nri, lease_nri)
 SUBJECT = {

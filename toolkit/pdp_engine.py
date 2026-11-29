@@ -90,7 +90,50 @@ def well_cf(w, inp, wti, hh, mult=1.0, econ=None):
                 prev = on[jj]
     ev = np.r_[w["active"] - on[0], on[:-1] - on[1:]]
     net = on * (w["nri"] * rev_at - w["wiu"] * w["dfac"] * ded - w["wiu"] * loe) - w["wiu"] * P["pa"] * ev
+    if w["active"]:
+        net[0] += w.get("close", 0.0)      # closing adjustment: revenue owed before the effective date less capex owed
     return net, on, o, g
+
+
+def prior_period(w, inp, prices, rev_from, realized=None):
+    """Our net amounts owed for months rev_from .. the month before the effective date (actual history, then the forecast),
+    at realized prices {YYYY-MM: (wti, hh)} where given, else the strip (clipped to its first month). Returns component sums."""
+    out = dict(pp_orev=0.0, pp_grev=0.0, pp_nrev=0.0, pp_tax=0.0, pp_ded=0.0, pp_loe=0.0, months=[])
+    n = ym_diff(rev_from, inp["eff"]) if rev_from else 0
+    if n <= 0 or not w["active"]:
+        return out
+    realized = realized or {}
+    P = w.get("p") or inp
+    y, m = int(rev_from[:4]), int(rev_from[5:7])
+    for j in range(-n, 0):
+        ym = f"{y:04d}-{m:02d}"
+        k = w["k0"] + j
+        if k < 1:
+            a = w["age"] + k
+            o = (w["hist_oil"][a - 1] if 1 <= a <= len(w["hist_oil"]) else 0.0)
+            g = (w["hist_gas"][a - 1] if 1 <= a <= len(w["hist_gas"]) else 0.0)
+        else:
+            o = float(forecast(w["o_q"], w["o_da"], w["o_b"], inp["dm"], np.array([k]))[0])
+            g = float(forecast(w["g_q"], w["g_da"], w["g_b"], inp["dm"], np.array([k]))[0])
+        o, g = o * inp["mult"] * w["mult"], g * inp["mult"] * w["mult"]
+        if ym in realized:
+            wti, hh = realized[ym]
+        else:
+            i = min(max(0, ym_diff(prices["start"], ym)), len(prices["wti"]) - 1)
+            wti, hh = prices["wti"][i], prices["hh"][i]
+        orev = w["nri"] * o * (wti + P["odiff"]); grev = w["nri"] * g * (1 - P["shrink"]) * (hh + P["gdiff"])
+        nrev = w["nri"] * g / 1000 * P["ngly"] * wti * P["nglp"]
+        rate = P["tax2"] if w["age"] + k > 36 else P["tax1"]
+        tax = (orev + grev + nrev) * rate
+        ded = w["wiu"] * w["dfac"] * (g * P["gp"] + o * P["ogath"])
+        loe = w["wiu"] * (w["loe"] + g * P["loe_mcf"] + o * (P["loe_bbl"] + P["wor"] * P["swd"]))
+        for kk, v in (("pp_orev", orev), ("pp_grev", grev), ("pp_nrev", nrev), ("pp_tax", tax), ("pp_ded", ded), ("pp_loe", loe)):
+            out[kk] += v
+        out["months"].append(dict(month=ym, oil=o, gas=g, wti=wti, hh=hh, net=orev + grev + nrev - tax - ded - loe))
+        m += 1
+        if m > 12:
+            y, m = y + 1, 1
+    return out
 
 
 def run(inp, wells, prices, deck="Strip", mult=1.0, econ=None, price=None):
@@ -130,6 +173,7 @@ def from_workbook(path):
         for s in ("o", "g"):
             w[s + "_q"], w[s + "_da"], w[s + "_b"] = float(g(s + "_q") or 0), float(g(s + "_dau") or 0), float(g(s + "_bu") or 0.001)
         w["p"] = {k: float(g("p_" + k) or 0) for k in T.PARAMS}
+        w["close"] = float(g("close") or 0) if "close" in T.WC else 0.0
         wells.append(w)
     d0 = P["B6"].value
     prices = dict(start=f"{d0.year:04d}-{d0.month:02d}", wti=[P.cell(r, 5).value for r in range(6, 606)], hh=[P.cell(r, 6).value for r in range(6, 606)])

@@ -15,6 +15,10 @@ Optional in pdp_data.py:
     WELL_BASIN = {api: "Powder River (WY)"}     a well's basin when it differs from DEAL basin (multi-basin packages)
     WELL_AREA = {api: "Sullivan pad"}           area / pad label for the Summary rollup (default: the well's basin)
     INPUTS_BY_BASIN = {"Permian (TX)": {"loe_fix": 9000}}   per-basin overrides (Inputs M:Q)
+    DEAL["revenue_from"] = "2026-04"            revenue owed to the buyer from this month (e.g. first production): our net cash flow
+                                                for the months before the effective date is credited in month 0 (Inputs C22)
+    PRIOR_PRICES = {"2026-04": (100.32, 2.77)}  realized WTI / HH for those months (else the strip's first month)
+    CAPEX_OWED = {api: 45722}                   net capex the buyer pays at closing (month 0), per well
 """
 import datetime as dt, json, os, sys, shutil
 import numpy as np
@@ -125,6 +129,19 @@ def main(deal_dir, out):
 
     # --- engine (resolved inputs from the template's basin table and the deal)
     inp, wells, prices = engine_inputs(wb, dd, fit, setup, INP, OVR, LOE, WB, IBB)
+    # --- closing adjustments: revenue owed before the effective date and capex owed (month 0)
+    rev_from = DEAL.get("revenue_from"); RP = getattr(dd, "PRIOR_PRICES", {}); CAP = getattr(dd, "CAPEX_OWED", {})
+    ws["C22"] = d(rev_from) if rev_from else None
+    Wl = wb["Wells"]; pp_detail = {}
+    for i, (w, f) in enumerate(zip(wells, fit["wells"])):
+        r = T.W0 + i
+        pp = E.prior_period(w, inp, prices, rev_from, RP)
+        for k in T.PP:
+            Wl.cell(r, T.WC[k], round(pp[k], 2) if pp["months"] else None)
+        Wl.cell(r, T.WC["cap_owe"], CAP.get(f["api"]))
+        w["close"] = (sum(pp[k] for k in ("pp_orev", "pp_grev", "pp_nrev")) - pp["pp_tax"] - pp["pp_ded"] - pp["pp_loe"]
+                      - float(CAP.get(f["api"], 0) or 0)) if w["active"] else 0.0
+        pp_detail[f["api"]] = pp["months"]
     base = E.run(inp, wells, prices, "Strip")
     S = wb["Summary"]
     S["E43"] = base["pv10"]
@@ -148,6 +165,9 @@ def main(deal_dir, out):
                asking_price=setup["price"], irr=base["irr"], moic=base["moic"], pv10=base["pv10"], npv10=base["pv10"] - setup["price"],
                max_for_20pct_irr=base["max_price"] if abs(inp["tirr"] - 0.2) < 1e-9 else None, max_price_target_irr=base["max_price"],
                net_oil_bbl=base["net_oil"], net_gas_mcf=base["net_gas"],
+               closing=dict(revenue_from=rev_from, capex_owed=float(sum(CAP.values())) if CAP else 0.0,
+                            prior_period_net=float(sum(w["close"] for w in wells) + (sum(CAP.values()) if CAP else 0.0)),
+                            month0_adjustment=float(sum(w["close"] for w in wells))) if (rev_from or CAP) else None,
                decision=old.get("decision", "Pending"), price_paid=old.get("price_paid"), closed=old.get("closed"), notes=old.get("notes", ""))
     json.dump(rec, open(dj, "w"), indent=1)
     irr = "n/a" if base["irr"] is None else f"{base['irr']:.1%}"

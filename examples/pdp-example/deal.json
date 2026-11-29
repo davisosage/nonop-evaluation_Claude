@@ -1,0 +1,55 @@
+{
+ "evaluated": "2026-11-29",
+ "deal": "King 28-29 PDP (example)",
+ "type": "PDP (Working interest)",
+ "basin": "DJ (CO)",
+ "operator": "SM ENERGY",
+ "effective": "2026-12",
+ "model": "King 28-29 PDP Example DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0500110563",
+   "name": "KING 3-65 28-29- 1AH",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0500110564",
+   "name": "KING 3-65 28-29 1BH",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0500110565",
+   "name": "KING 3-65 28-29 2AH",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0500110566",
+   "name": "KING 3-65 28-29 2BH",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0500110567",
+   "name": "KING 3-65 28-29 4AH",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0500110568",
+   "name": "KING 3-65 28-29 4BH",
+   "zone": "NIOBRARA C"
+  }
+ ],
+ "asking_price": 2500000.0,
+ "irr": 0.05924554368742663,
+ "moic": 1.2915488682365843,
+ "pv10": 2176827.857391858,
+ "npv10": -323172.142608142,
+ "max_for_20pct_irr": 1717295.613256144,
+ "max_price_target_irr": 1717295.613256144,
+ "net_oil_bbl": 73163.49356782848,
+ "net_gas_mcf": 371345.3649095172,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": ""
+}

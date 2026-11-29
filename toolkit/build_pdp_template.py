@@ -109,6 +109,12 @@ WCOLS += [("pv10", "Net PV10 ($)", 12, "$#,##0", "f"), ("pv_share", "Share of pa
           ("net_oil", "Net oil (bbl)", 10, "#,##0", "f"), ("net_gas", "Net gas (Mcf)", 11, "#,##0", "f"),
           ("life", "Economic life (months from effective date)", 9, "0", "f"), ("maxp", "Value at the target IRR ($)", 12, "$#,##0", "f"),
           ("ntm", "Next-12-month net cash flow ($)", 11, "$#,##0", "f"), ("boed", "Net BOE/d (month 0)", 8, "#,##0.0", "f")]
+WCOLS += [("cap_owe", "Capex owed by the buyer at closing ($ net, month 0)", 11, "$#,##0", "in"),
+          ("pp_orev", "Prior-period oil revenue ($ net)", 11, "$#,##0", "fit"), ("pp_grev", "Prior-period residue gas revenue ($ net)", 11, "$#,##0", "fit"),
+          ("pp_nrev", "Prior-period NGL revenue ($ net)", 11, "$#,##0", "fit"), ("pp_tax", "Prior-period production taxes ($ net)", 11, "$#,##0", "fit"),
+          ("pp_ded", "Prior-period deducts ($ net)", 11, "$#,##0", "fit"), ("pp_loe", "Prior-period LOE ($ net)", 11, "$#,##0", "fit"),
+          ("pp_net", "Prior-period net cash flow ($)", 11, "$#,##0", "f"), ("close", "Closing adjustment in month 0 ($): prior period - capex owed", 12, "$#,##0", "f")]
+PP = ["pp_orev", "pp_grev", "pp_nrev", "pp_tax", "pp_ded", "pp_loe"]
 WC = {k: 2 + i for i, (k, *_r) in enumerate(WCOLS)}       # key -> column number
 WL = {k: L(v) for k, v in WC.items()}                     # key -> column letter
 
@@ -119,7 +125,7 @@ def wref(key, row, absolute=True):
 
 # ---------------------------------------------------------------- Inputs cells
 I = dict(name="C6", operator="C7", dtype="C8", basin="C9", eff="C10", price="C11", tirr="C12", anchor="C13", mult="C14",
-         life_yr="C15", dmin="C16", econ="C17", tol="C18", deck="C19", flat_oil="C20", flat_gas="C21",
+         life_yr="C15", dmin="C16", econ="C17", tol="C18", deck="C19", flat_oil="C20", flat_gas="C21", rev_from="C22",
          odiff="C24", ogath="C25", gdiff="C26", shrink="C27", ngly="C28", nglp="C29", gp="C30",
          tax1="C33", tax2="C34", loe_fix="C35", loe_mcf="C36", loe_bbl="C37", wor="C38", swd="C39", pa="C40", roy="C41", disc="C42",
          dm="C45", life_m="C46")
@@ -187,13 +193,17 @@ def build(out):
         ("deck", "Price deck (1 = strip, 2 = flat); set on Summary C5", '=IF(Summary!$C$5="Strip",1,2)', "Strip on the Prices tab; flat decks follow the Summary dropdown"),
         ("flat_oil", "Flat oil price ($/bbl)", '=IF(Summary!$C$5="$75/$3.50",75,IF(Summary!$C$5="$85/$4.00",85,65))', "Follows the Summary dropdown"),
         ("flat_gas", "Flat gas price ($/MMBtu)", '=IF(Summary!$C$5="$75/$3.50",3.5,IF(Summary!$C$5="$85/$4.00",4,3))', "Follows the Summary dropdown"),
+        ("rev_from", "Revenue owed to the buyer from (blank = effective date)", None,
+         "When the buyer is owed production from an earlier month (e.g. first production), our net cash flow from this month to the month "
+         "before the effective date is credited in month 0 (actual volumes, then the forecast; realized prices from pdp_data.py PRIOR_PRICES, "
+         "else the strip). Detail in the Wells 'Closing' columns; capex owed at closing is a per-well input there. Both land in Package row 0."),
     ]
     for k, lab, v, note in rows:
         r = int(I[k][1:])
         ws.cell(r, 2, lab); c = ws.cell(r, 3, v); ws.cell(r, 4, note).alignment = WRAP
         if not (isinstance(v, str) and v.startswith("=")):
             c.font = BLUE
-    ws[I["eff"]].number_format = "mmm-yy"; ws[I["price"]].number_format = "$#,##0"
+    ws[I["eff"]].number_format = "mmm-yy"; ws[I["rev_from"]].number_format = "mmm-yy"; ws[I["price"]].number_format = "$#,##0"
     for k in ("tirr", "dmin", "tol"):
         ws[I[k]].number_format = "0.0%"
     ws[I["mult"]].number_format = "0.00"
@@ -265,7 +275,8 @@ def build(out):
     groups = [("num", "lnri", "Well"), ("loe_ovr", "mult", "Inputs"), ("o_qfit", "o_note", "Oil: fitted"), ("o_q_ovr", "o_b_ovr", "Oil: overrides"),
               ("o_q", "o_qsw", "Oil: used"), ("g_qfit", "g_note", "Gas: fitted"), ("g_q_ovr", "g_b_ovr", "Gas: overrides"), ("g_q", "g_qsw", "Gas: used"),
               ("k0", "basin_u", "Timing and interests used"), ("p_odiff", "p_pa", "Pricing and costs used (the well's basin, Inputs G:K)"),
-              ("o_start", "g_sh", "Fit parameters (Well Review chart)"), ("pv10", "boed", "Results")]
+              ("o_start", "g_sh", "Fit parameters (Well Review chart)"), ("pv10", "boed", "Results"),
+              ("cap_owe", "close", "Closing: capex owed and revenue owed before the effective date (Inputs C22), both in month 0")]
     for a, z, t in groups:
         w.merge_cells(start_row=5, end_row=5, start_column=WC[a], end_column=WC[z])
         c = w.cell(5, WC[a], t); c.font = BOLD; c.fill = SUB_FILL; c.alignment = Alignment(horizontal="center")
@@ -305,7 +316,10 @@ def build(out):
         f["life"] = f"=SUM({col_net('M On')})"
         f["maxp"] = f"=SUMPRODUCT({col_net('M Net')},1/(1+{IA['tirr']})^(Package!$A${M0}:$A${M1}/12))"
         cn = lambda m: f"'{m}'!${MCL0}${M0}:${MCL1}${M1}"
-        f["ntm"] = f"=SUM(INDEX({cn('M Net')},1,{WL['num']}{r}):INDEX({cn('M Net')},12,{WL['num']}{r}))"
+        f["ntm"] = f"=SUM(INDEX({cn('M Net')},1,{WL['num']}{r}):INDEX({cn('M Net')},12,{WL['num']}{r}))-N({WL['close']}{r})"
+        f["pp_net"] = (f"=N({WL['pp_orev']}{r})+N({WL['pp_grev']}{r})+N({WL['pp_nrev']}{r})-N({WL['pp_tax']}{r})-N({WL['pp_ded']}{r})"
+                       f"-N({WL['pp_loe']}{r})")
+        f["close"] = f"=IF({WL['active']}{r}=1,{WL['pp_net']}{r}-N({WL['cap_owe']}{r}),0)"
         f["boed"] = (f"=(INDEX({cn('M Oil')},1,{WL['num']}{r})+INDEX({cn('M Gas')},1,{WL['num']}{r})/6)*INDEX({cn('M On')},1,{WL['num']}{r})"
                      f"*N({WL['nri']}{r})/30.4")
         for k, h, wd, fmt, kind in WCOLS:
@@ -323,7 +337,7 @@ def build(out):
     w.freeze_panes = w.cell(W0, WC["wi"])
     tr = W0 + NW
     w.cell(tr, WC["name"], "Package").font = BOLD
-    for k in ("pv10", "net_oil", "net_gas", "maxp", "ntm", "boed"):
+    for k in ("pv10", "net_oil", "net_gas", "maxp", "ntm", "boed", "cap_owe") + tuple(PP) + ("pp_net", "close"):
         c = w.cell(tr, WC[k], f"=SUM({WL[k]}{W0}:{WL[k]}{tr - 1})"); c.font = BOLD; c.number_format = {x[0]: x[3] for x in WCOLS}[k]
     w.cell(tr, WC["life"], f"=MAX({WL['life']}{W0}:{WL['life']}{tr - 1})").font = BOLD
     w.conditional_formatting.add(f"{WL['o_note']}{W0}:{WL['o_note']}{tr - 1}",
@@ -334,7 +348,8 @@ def build(out):
     # ------------------------------------------------------------ matrix sheets
     HELP = [(5, "Well #"), (6, "Active"), (7, "qa"), (8, "Da"), (9, "b"), (10, "Years to terminal"), (11, "Rate at terminal"),
             (12, "Months last report -> effective"), (13, "Well multiplier"), (14, "Months on at last report"), (15, "NRI"), (16, "WI used"),
-            (17, "WI x deduct factor"), (18, "WI x fixed LOE"), (19, "Lease NRI"), (20, "Deduct factor"), (21, "Fixed LOE 8/8")]
+            (17, "WI x deduct factor"), (18, "WI x fixed LOE"), (19, "Lease NRI"), (20, "Deduct factor"), (21, "Fixed LOE 8/8"),
+            (37, "Closing adjustment, month 0")]
     PR = {k: 22 + j for j, k in enumerate([p for p in PARAMS if p != "loe_fix"])}   # the well's basin values, rows 22-35
     PR["voil"] = 36                                                                   # variable LOE per bbl oil incl. water
     HELP += [(PR[k], PLAB[k]) for k in PARAMS if k != "loe_fix"] + [(36, "LOE $/bbl oil incl. water")]
@@ -343,7 +358,8 @@ def build(out):
              "M Gas": "Gross gas (Mcf/month) by well from the effective date, before the economic limit (M On); same formula as M Oil on the gas decline.",
              "M RevAT": "8/8 revenue after production taxes ($) by well: oil, residue gas and NGL at the Package prices less taxes at the well's age (months 1-36 / after).",
              "M On": "1 while the well's 8/8 operating cash flow (lease NRI x revenue after tax - deducts - LOE) is positive; 0 from the first month it is not (economic limit).",
-             "M Net": "Our net cash flow by well ($): NRI x revenue after tax - WI x (deducts + LOE) while on, less WI x P&A in the month it goes off. Minerals: WI used = 0."}
+             "M Net": "Our net cash flow by well ($): NRI x revenue after tax - WI x (deducts + LOE) while on, less WI x P&A in the month it goes off. Minerals: WI used = 0. "
+                      "Month 0 also carries the closing adjustment (row 37: revenue owed before the effective date less capex owed; Wells 'Closing' columns)."}
     for mname in ("M Oil", "M Gas", "M RevAT", "M On", "M Net"):
         m = wb[mname]
         m["A1"] = mname; m["A1"].font = TITLE
@@ -364,6 +380,7 @@ def build(out):
                 if k != "loe_fix":
                     vals[PR[k]] = f"={wref('p_' + k, wr)}"
             vals[36] = f"={wref('p_loe_bbl', wr)}+{wref('p_wor', wr)}*{wref('p_swd', wr)}"
+            vals[37] = f"={wref('close', wr)}"
             for rr, v in vals.items():
                 m.cell(rr, c, v).font = Font(color="808080")
             m.cell(M0 - 1, c, f"={wref('name', wr)}").font = BOLD
@@ -396,21 +413,25 @@ def build(out):
                             f"=IF({X}$6=0,0,IF({IA['econ']}=0,IF({o}+{g}>0,1,0),IF(AND({prev}=1,{op8}>0),1,0)))")
             ev = f"({X}$6-'M On'!{X}{r})" if j == 0 else f"('M On'!{X}{r - 1}-'M On'!{X}{r})"
             wb["M Net"].cell(r, MC0 + i - 1,
-                             f"='M On'!{X}{r}*({X}$15*'M RevAT'!{X}{r}-{X}$17*{ded}-{X}$16*({X}$21+{loe_var}))-{X}$16*{P_['pa']}*{ev}")
+                             f"='M On'!{X}{r}*({X}$15*'M RevAT'!{X}{r}-{X}$17*{ded}-{X}$16*({X}$21+{loe_var}))-{X}$16*{P_['pa']}*{ev}"
+                             + (f"+{X}$37" if j == 0 else ""))
 
     # ------------------------------------------------------------ Package
     p = wb["Package"]
     p["A1"] = "Package: monthly cash flow from the effective date (net to our interest)"; p["A1"].font = TITLE
     p["A2"] = ("Sums the well matrices. Volumes net = gross x NRI while the well is economic. Operating cash flow = revenue - taxes - deducts - LOE - P&A. "
-               "Column U ties to the sum of M Net (must be 0).")
+               "Column U ties to the sum of M Net (must be 0). Month 0 also carries the closing adjustments: revenue, taxes, deducts and LOE owed "
+               "to the buyer for months before the effective date (Inputs C22) in J:P, and capex owed at closing in Q (Wells 'Closing' columns). "
+               "Volumes (E:I) are from the effective date only.")
     heads = ["Month", "Date", "WTI used", "HH used", "Gross oil (bbl)", "Gross gas (Mcf)", "Net oil (bbl)", "Net gas (Mcf, wellhead)", "Net NGL (bbl)",
-             "Oil revenue", "Residue gas revenue", "NGL revenue", "Total revenue", "Production taxes", "Deducts (G&P, oil gathering)", "LOE", "P&A",
+             "Oil revenue", "Residue gas revenue", "NGL revenue", "Total revenue", "Production taxes", "Deducts (G&P, oil gathering)", "LOE", "P&A and capex owed (month 0)",
              "Operating cash flow", "Purchase price", "Net cash flow", "Tie to M Net", "Discount factor (PV rate)", "Cumulative net cash flow", "Year"]
     for j, h in enumerate(heads):
         hdr(p, M0 - 1, 1 + j, h, 12 if j > 1 else 8)
     p.row_dimensions[M0 - 1].height = 45
     rng = lambda m, r: f"'{m}'!${MCL0}{r}:${MCL1}{r}"
     hrow = lambda m, rr: f"'{m}'!${MCL0}${rr}:${MCL1}${rr}"
+    WS = lambda k: f"SUM(Wells!${WL[k]}${W0}:${WL[k]}${W0 + NW - 1})"
     for j in range(NM):
         r = M0 + j
         cells = {
@@ -434,6 +455,11 @@ def build(out):
             18: f"=M{r}-N{r}-O{r}-P{r}-Q{r}", 19: f"=IF(A{r}=0,-{IA['price']},0)", 20: f"=R{r}+S{r}",
             21: f"=SUM({rng('M Net', r)})-R{r}", 22: f"=1/(1+{IA['disc']})^((A{r}+0.5)/12)",
             23: f"=T{r}" if j == 0 else f"=W{r - 1}+T{r}", 24: f"=INT(A{r}/12)+1"}
+        if j == 0:   # closing adjustments (Wells 'Closing' columns): prior-period amounts and capex owed land in month 0
+            cells[10] += f"+{WS('pp_orev')}"; cells[11] += f"+{WS('pp_grev')}"; cells[12] += f"+{WS('pp_nrev')}"
+            cells[14] += f"-{WS('pp_orev')}-{WS('pp_grev')}-{WS('pp_nrev')}+{WS('pp_tax')}"
+            cells[15] += f"+{WS('pp_ded')}"; cells[16] += f"+{WS('pp_loe')}"
+            cells[17] += f"+SUMPRODUCT(Wells!${WL['active']}${W0}:${WL['active']}${W0 + NW - 1},N(+Wells!${WL['cap_owe']}${W0}:${WL['cap_owe']}${W0 + NW - 1}))"
         for c, v in cells.items():
             x = p.cell(r, c, v)
             x.number_format = {2: "mmm-yy", 3: '"$"0.00', 4: '"$"0.000', 22: "0.0000", 24: "0", 1: "0"}.get(c, "#,##0")
@@ -651,12 +677,14 @@ def build(out):
         (9, "MOIC at the asking price", f'=IF({IA["price"]}<=0,"n/a",SUMIF({PK("T")},">0")/-SUMIF({PK("T")},"<0"))', "0.00x", "Total inflows / total outflows"),
         (10, "Payout (months from the effective date)", f'=IF({IA["price"]}<=0,"n/a",IF(MAX({PK("W")})<0,"never",COUNTIF({PK("W")},"<0")))', "0", "Months with cumulative net cash flow below zero"),
         (11, f'="Max price for a "&TEXT({tg},"0%")&" IRR"', f"=SUMPRODUCT({PK('R')}/(1+{tg})^({PK('A')}/12))", "$#,##0",
-         "Operating cash flow discounted at the target IRR (monthly, month 0 undiscounted): paying this gives exactly the target IRR"),
+         "Operating cash flow discounted at the target IRR (monthly, month 0 undiscounted, incl. the month-0 closing adjustments in C17): paying this gives exactly the target IRR"),
         (12, "PV10 (operating cash flow, before the price)", f"=SUMPRODUCT({PK('R')},{PK('V')})", "$#,##0", "Mid-month discounting at Inputs C42"),
         (13, "PV15", f"=SUMPRODUCT({PK('R')}/(1.15)^(({PK('A')}+0.5)/12))", "$#,##0", ""),
         (14, "PV20", f"=SUMPRODUCT({PK('R')}/(1.2)^(({PK('A')}+0.5)/12))", "$#,##0", ""),
         (15, "Asking price as % of PV10", '=IF(C12<=0,"n/a",C7/C12)', "0%", ""),
         (16, "Undiscounted operating cash flow", f"=SUM({PK('R')})", "$#,##0", ""),
+        (17, "Closing adjustments in month 0 (included above)", f"=Wells!${WL['close']}${W0 + NW}", "$#,##0",
+         "Revenue owed to the buyer before the effective date (Inputs C22) less capex owed at closing (Wells 'Closing' columns)"),
     ]
     sub(S, 18, "Reserves and metrics (net to our interest)", 2, 4)
     res += [
@@ -669,7 +697,7 @@ def build(out):
         (25, "Current net production (BOE/d, month 0)", f"=(Package!$G${M0}+Package!$H${M0}/6)/30.4", "#,##0.0", "Forecast for the effective month"),
         (26, "Asking price per flowing BOE/d", '=IF(OR(C7<=0,C25<=0),"n/a",C7/C25)', "$#,##0", ""),
         (27, "Max price per flowing BOE/d", '=IF(C25<=0,"n/a",C11/C25)', "$#,##0", ""),
-        (28, "Next-12-month operating cash flow", f"=SUM(Package!$R${M0}:$R${M0 + 11})", "$#,##0", ""),
+        (28, "Next-12-month operating cash flow", f"=SUM(Package!$R${M0}:$R${M0 + 11})-C17", "$#,##0", "Excludes the month-0 closing adjustments"),
         (29, "Asking price / NTM cash flow", '=IF(OR(C7<=0,C28<=0),"n/a",C7/C28)', "0.0x", ""),
         (30, "Max price / NTM cash flow", '=IF(C28<=0,"n/a",C11/C28)', "0.0x", ""),
         (31, "PV10 per net BOE", '=IF(C22<=0,"n/a",C12/(C22*1000))', '"$"0.00', ""),
@@ -690,7 +718,7 @@ def build(out):
     notes_rng = lambda s: f"Wells!${WL[s + '_note']}${W0}:${WL[s + '_note']}${W0 + NW - 1}"
     res += [
         (41, "Formula errors", f'=IF(SUMPRODUCT(--ISERROR(Package!$A${M0}:$X${M1}))+SUMPRODUCT(--ISERROR(\'M Net\'!${MCL0}${M0}:${MCL1}${M1}))'
-                                f'+SUMPRODUCT(--ISERROR(Wells!$B${W0}:${WL["boed"]}${W0 + NW - 1}))=0,"OK","ERRORS")', None, ""),
+                                f'+SUMPRODUCT(--ISERROR(Wells!$B${W0}:${WL["close"]}${W0 + NW - 1}))=0,"OK","ERRORS")', None, ""),
         (42, "Package ties to the well cash flows", f'=IF(SUMPRODUCT(ABS({PK("U")}))<1,"OK","CHECK")', None, "Package column U"),
         (43, "Engine ties to the workbook (PV10)", '=IF(NOT(ISNUMBER(E43)),"not run",IF(ABS(E43-C12)<=MAX(1,0.001*ABS(C12)),"OK","RE-RUN"))', None,
          "E43 = PV10 from pdp_engine.py when write_pdp.py ran, at the Strip deck. RE-RUN after any override or input change if you want the grid below refreshed; the live numbers above are always current."),

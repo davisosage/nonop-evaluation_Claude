@@ -43,6 +43,11 @@ example: `deals/pdp-package-jan2027` (127 wells; `make_pdp_data.py`, `downside.p
    zone, WI, NRI, lease NRI per well), `OFFSETS` (same-formation wells within 5 mi with more history than the subject wells),
    `DAYS` (Enverus ProducingDays), `ZONE_GROUPS` (intervals that compare, e.g. Niobrara A/B/C). Optional `FIT_FROM`,
    `LOE`, `INPUTS` (Inputs overrides) and `OVERRIDES` (per-well anchor / Da / b).
+   Closing terms (optional): `DEAL["revenue_from"]` when the buyer is owed production from an earlier month (e.g. first
+   production), `PRIOR_PRICES` (realized WTI / HH by month) and `CAPEX_OWED` (net capex per well paid at closing). Our net cash
+   flow for the months before the effective date (actual volumes, then the forecast) and the capex owed land in month 0 of
+   the Package (revenue / taxes / deducts / LOE in J:P, capex in Q), the Wells 'Closing' columns and Summary C17, so the max
+   price, IRR and PV include them (`deals/papagiorgio`).
 2. `cd toolkit && python3 pdp_fit.py ../deals/<deal-slug>` - fits every well (oil and gas separately, b fitted, 7% terminal),
    builds the anchored offset bands and saves `pdp_fit.json` and a chart per well (`pdp_<api>.png`).
 3. `python3 write_pdp.py ../deals/<deal-slug> "../deals/<deal-slug>/<Deal> <Basin> PDP Model.xlsx"`, recalculate it
