@@ -59,10 +59,12 @@ for a in SUBJ:
     first, o, g, d, f0 = series(a, LAST); print(off[a]["WellName"], first, "(Enverus first prod", f0, ")", len(o), "months; last 6 oil", o[-6:], "gas", g[-6:])
 bad = [(a, off[a]["FirstProdDate"][:7], min(prod[a])) for a in sel["offsets"] if a in prod and min(prod[a]) > off[a]["FirstProdDate"][:7]]
 print("offsets whose pull starts after first prod:", bad)
-# Gas override (2026-11-29): with 4 fit months the gas declines fitted at 116-166% nominal, putting gas 34-48% below the
-# offsets' P50 over 24 months while oil sits in line. The offsets (95 months, GOR rising with age) are the better guide for
-# gas, so each well's gas Da is re-solved to the anchored offsets' P50 over months 1-60 (same b, same anchor). Oil is as fitted.
-# The as-fitted gas case is kept in the readout as the downside.
+# Overrides (Davis, 2026-11-29): the as-fitted forecasts ran high (oil b 1.23 from the offsets' median shape, gas declines
+# steep on 4 fit months). Both streams set to b 1.0, and each well's Da re-solved so its forecast matches the anchored
+# offsets' P50 cumulative over the next 60 months (fitted anchor kept). The as-fitted case is kept in the readout.
 with open(os.path.join(H, "pdp_data.py"), "a") as fh:
-    fh.write("# Gas Da re-solved to the anchored offsets' P50 (months 1-60, fitted b and anchor kept); oil as fitted\n")
-    fh.write('OVERRIDES = {"4222742718": {"g_da": 0.3479}, "4222742729": {"g_da": 0.322}, "4222742742": {"g_da": 0.343}, "4222742743": {"g_da": 0.3669}}\n')
+    fh.write("# b 1.0 both streams; Da re-solved to the anchored offsets' P50 60-month cumulative (Davis, 2026-11-29)\n")
+    fh.write('OVERRIDES = {"4222742718": {"o_b": 1.0, "o_da": 1.9032, "g_b": 1.0, "g_da": 0.3208}, '
+             '"4222742729": {"o_b": 1.0, "o_da": 1.9698, "g_b": 1.0, "g_da": 0.2886}, '
+             '"4222742742": {"o_b": 1.0, "o_da": 1.9414, "g_b": 1.0, "g_da": 0.3146}, '
+             '"4222742743": {"o_b": 1.0, "o_da": 1.9209, "g_b": 1.0, "g_da": 0.3446}}\n')

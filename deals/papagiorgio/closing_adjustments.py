@@ -46,11 +46,12 @@ def main(model):
     inp, wells, prices, wb = E.from_workbook(model)
     fit = json.load(open(os.path.join(H, "pdp_fit.json")))
     out = {}
-    for case in ("base", "gas_as_fitted"):
+    for case in ("base", "as_fitted"):
         ws = [dict(w) for w in wells]
-        if case == "gas_as_fitted":
+        if case == "as_fitted":                  # pdp_fit.py's own b and Da on both streams
             for w, f in zip(ws, fit["wells"]):
-                w["g_da"] = f["gas"]["anchor"]["Da"]
+                for s, key in (("o", "oil"), ("g", "gas")):
+                    w[s + "_da"], w[s + "_b"] = f[key]["anchor"]["Da"], f[key]["b"]
         r = E.run(inp, ws, prices, deck="Strip")
         acc, per, months = accrued(inp, ws, prices)
         capex = float(sum(UNPAID_CAPEX.values()))
