@@ -100,8 +100,8 @@ notes = [
     "- Laterals from the Enverus permits (20,889-21,369 ft, 4-mile); 3B / 4B BHLs interpolated for the map",
     "- Timing: closing Dec-26, completion Apr-27, first sales May-27 (ASSUMPTION); Chord's 30-day election runs from delivery",
     "- Williston basin defaults for pricing, costs and taxes; no Chord JIBs or check stubs for this unit seen",
-    f"- Type curve: 5-mile set of {FIT_N} wells (LOW CONFIDENCE); b from the 10-mile set's 24+ month wells. Chord's own "
-    "2026 4-mile wells 1 mile north (Rystedt 4B, Craig 3B-6B) have 2-3 months: checks only",
+    f"- Type curve: 5-mile set of {FIT_N} wells incl. Chord's Craig 3B-6B with 2-3 months (LOW CONFIDENCE); oil b 0.8 per "
+    "Davis (10-mile set fits 0.34); ramp to a month-4 peak",
 ]
 for k in range(8):
     S[f"B{79 + k}"] = notes[k] if k < len(notes) else None
@@ -110,11 +110,12 @@ T = wb["TypeCurve"]
 T["B2"] = f"{ZONE} Type Curves per 10,000 ft lateral (gross 8/8; oil bbl/month, gas Mcf/month; before the child haircut)"
 T["B3"] = (f"Comp standard (Nov 2026). Enverus Developer API (Enverus connector): {ZONE} horizontals whose lateral midpoint is "
            f"inside 5 mi of the DSU centroid {dd.MAP['centroid']}, first production 2023-01..2025-09 (12+ months by Sep 2026), "
-           f"9,000 ft+ laterals, 900+ lb/ft, TF-named and old DUCs out: {FIT_N} wells (Chord Rystedt 5892 31-28 2B, 4-mile, "
-           "4.1 mi; Phoenix Pladson 33-28-21 #1H/#3H and 4-9 #2H/#3H, 4.2-4.5 mi; Silver Hill NM 158-92-18-19 2MBH/10MBH, "
-           f"4.6-4.8 mi): LOW CONFIDENCE. b fitted on the 24+ month wells of the 10-mile set ({FIT10_N} wells; also the dashed "
-           "10-mile comparison curve). Chord's 2026 4-mile wells 1 mile north (Rystedt 4B, Craig 3B-6B) and other 2026 "
-           "wells are checks only. Offset-frac shut-in months removed (deal_data.py); partial first months scaled on "
+           f"9,000 ft+ laterals, 900+ lb/ft, TF-named and old DUCs out, plus Chord's Craig 5892 31-28 3B-6B (4-mile, first "
+           "production Jul / Aug 2026, 2-3 months; added per Davis; laterals = permitted MD - 9,619 ft as Enverus has partial "
+           f"surveys): {FIT_N} wells (Chord Craig 3B-6B and Rystedt 5892 31-28 2B, 4-mile, 4.1-4.2 mi; Phoenix Pladson 33-28-21 #1H/#3H and 4-9 #2H/#3H, 4.2-4.5 mi; Silver Hill NM 158-92-18-19 2MBH/10MBH, "
+           f"4.6-4.8 mi): LOW CONFIDENCE. Oil b 0.8 per Davis (the 5-mile set's own 24+ month fit; the 10-mile set gave 0.34); "
+           f"gas b fitted on the 24+ month wells of the 10-mile set ({FIT10_N} wells; also the dashed 10-mile comparison curve). "
+           "Both streams ramp from month 1 to a month-4 peak (Chord's Craig wells still rising). Other 2026 wells are checks only. Offset-frac shut-in months removed (deal_data.py); partial first months scaled on "
            "ProducingDays. Enverus EUR fields are blank on this subscription, so the guardrail is off.")
 wb.save(f)
 print("filled", f, f"net capex ${NET:,.0f}")

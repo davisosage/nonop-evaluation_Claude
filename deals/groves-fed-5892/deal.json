@@ -75,69 +75,69 @@
   "early_pct2": 0.675,
   "full2_ft": 10000.0,
   "model_lateral": 10000.0,
-  "offsets_shaped": 7,
+  "offsets_shaped": 11,
   "wells": [
    {
     "well": "GROVE FEDERAL 5892 31-33 2B",
     "lat_ft": 21369.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.5859467498731764
+    "oil_s": 0.580771308415165
    },
    {
     "well": "GROVE FEDERAL 5892 31-33 3B",
     "lat_ft": 21028.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.5859467498731764
+    "oil_s": 0.580771308415165
    },
    {
     "well": "GROVE 5892 31-33 4B",
     "lat_ft": 20889.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.5859467498731764
+    "oil_s": 0.580771308415165
    },
    {
     "well": "GROVE 5892 31-33 5B",
     "lat_ft": 20965.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.5859467498731764
+    "oil_s": 0.580771308415165
    },
    {
     "well": "GROVE 5892 31-33 6BX",
     "lat_ft": 21229.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.5859467498731764
+    "oil_s": 0.580771308415165
    }
   ]
  },
  "net_capex": 299449.56256239,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.3335414874969156,
- "moic": 1.4635701719542666,
- "npv10": 95430.04157313704,
- "payout_months": 19,
- "max_for_20pct_irr": 0.35569661141842424,
- "summary_c7_solved_premium": 0.35569661141842424,
+ "irr": 0.3299693242905244,
+ "moic": 1.6766944519883336,
+ "npv10": 120088.70928396957,
+ "payout_months": 20,
+ "max_for_20pct_irr": 0.3803076365695595,
+ "summary_c7_solved_premium": 0.3803076365695595,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
-  "fit_wells": 7,
+  "fit_wells": 11,
   "low_confidence": true,
   "tc_multiplier": 1,
   "zones": [],
-  "oil_eur_per_10k": 232109.102815,
-  "gas_eur_per_10k": 381661.156828,
-  "oil_b": 0.34073931283556963,
-  "gas_b": 0.45944904352595234,
-  "ten_mile_wells": 77
+  "oil_eur_per_10k": 290258.25816699996,
+  "gas_eur_per_10k": 291908.345483,
+  "oil_b": 0.8,
+  "gas_b": 0.4465087311750218,
+  "ten_mile_wells": 81
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "EOG sealed-bid sale of its wellbore-only WI (0.625% in 2B-5B, 0.312217% in 6BX; 78% NRI delivered), bids due Dec 11, 2026 5:00 pm MST. Chord AFEs AFE30696-30700 $9,636,782 D&C + CTB $670,900 + pad $340,485 per well (EOG Exhibit A), net $299,450. 5-mile fit 7 wells (low confidence; b from the 77-well 10-mile set); 10-mile curve max premium 53%. Timing assumed: closing Dec-26, completion Apr-27, first sales May-27. Strip Nov 27, 2026.",
+ "notes": "EOG sealed-bid sale of its wellbore-only WI (0.625% in 2B-5B, 0.312217% in 6BX; 78% NRI delivered), bids due Dec 11, 2026 5:00 pm MST. Chord AFEs $9,636,782 D&C + CTB $670,900 + pad $340,485 per well (EOG Exhibit A), net $299,450. Rebuilt 2026-11-30 per Davis: Chord's Craig 5892 31-28 3B-6B (2-3 months) added to the 5-mile fit (11 wells, low confidence; laterals = permitted MD - 9,619 ft), oil b 0.8 (5-mile set's own fit; 10-mile set gives 0.34), ramp to a month-4 peak. First run (7 wells, oil b 0.34): max premium 35.6%. Timing assumed: closing Dec-26, completion Apr-27, first sales May-27.",
  "strip": "2026-11-27"
 }

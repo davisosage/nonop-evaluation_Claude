@@ -71,11 +71,19 @@ def series(a, log):
     return first, o, g, d
 
 
+# Craig 5892 31-28 3B / 4B / 5B / 6B (Chord, 4-mile, same pad as Rystedt 31-28 4B, first production Jul / Aug 2026, 2-3 months):
+# in the fit set per Davis (2026-11-30) even with few months. Enverus laterals / BHLs are partial-survey closure distances
+# (547-2,306 ft), so lateral = permitted MD - 9,619 ft (Rystedt 4B's vertical + curve on the same pad: MD 31,105 - lateral
+# 21,486), Craig 5B keeps its Enverus 20,880 ft; BHLs placed 4 miles west at the Enverus BH latitude (like the Rystedts).
+CRAIG = {"3306105612": 31013 - 9619, "3306105613": 30691 - 9619, "3306105614": 20880, "3306105615": 30617 - 9619}
+for a, lat in CRAIG.items():
+    r = hdr[a]; r["LateralLength_FT"] = str(lat)
+    r["Longitude_BH"] = str(float(r["Longitude"]) - (lat + 500) / (FT_LAT * math.cos(math.radians(48.48))))
 D = {a: dist(hdr[a]) for a in hdr}
-fit10 = sorted(sel["fit10"], key=lambda a: D[a])
+fit10 = sorted(sel["fit10"] + list(CRAIG), key=lambda a: D[a])
 FIT = [a for a in fit10 if D[a] <= 5.0]
 FIT10 = [a for a in fit10 if D[a] <= 10.0]
-CHECK = sorted([a for a in sel["check"] if D[a] <= 5.0 and float(hdr[a]["LateralLength_FT"] or 0) >= 9000], key=lambda a: D[a])
+CHECK = sorted([a for a in sel["check"] if a not in CRAIG and D[a] <= 5.0 and float(hdr[a]["LateralLength_FT"] or 0) >= 9000], key=lambda a: D[a])
 log = []
 L = ["# Enverus monthly production (gross 8/8) and ProducingDays, pulled 2026-11-30 via the Enverus connector (production dataset).",
      "# Groves Fed 5892 31-33 2B / 3B / 4B / 5B / 6BX (Chord Energy as Oasis Petroleum North America; Middle Bakken; 4-mile laterals",
@@ -83,9 +91,11 @@ L = ["# Enverus monthly production (gross 8/8) and ProducingDays, pulled 2026-11
      f"# DSU centroid = mean of the five lateral midpoints (Enverus SHLs, BHLs from Chord's plats): {CENTROID}.",
      "# Screen (Williston standard): Middle Bakken (ENVInterval), first production 2023-01..2025-09 (12+ months by 2026-09), lateral",
      "# >= 9,000 ft, proppant >= 900 lb/ft, TF-named wells out, old DUCs (spud before 2022) out.",
-     f"# 5 mi: {len(FIT)} wells (Phoenix Pladson 33-28-21 #1H/#3H and 4-9 #2H/#3H, Chord Rystedt 5892 31-28 2B, Silver Hill NM",
+     f"# 5 mi: {len(FIT)} wells (Chord Craig 5892 31-28 3B-6B; Phoenix Pladson 33-28-21 #1H/#3H and 4-9 #2H/#3H, Chord Rystedt 5892 31-28 2B, Silver Hill NM",
      "# 158-92-18-19 2MBH/10MBH) -> LOW CONFIDENCE; 10-mile comparison set " + f"{len(FIT10)} wells.",
-     "# Excluded inside 5 mi: " + "; ".join(f"{n} ({w})" for a, n, w in sel["excluded"] if a not in CHECK) + ".",
+     "# Davis 2026-11-30: Chord's Craig 5892 31-28 3B/4B/5B/6B (4-mile, 2-3 months) added to the fit set; laterals = permitted MD",
+     "# - 9,619 ft (Rystedt 4B's vertical + curve; Enverus laterals are partial-survey). Oil b set to 0.8 (OIL_B below).",
+     "# Excluded inside 5 mi: " + "; ".join(f"{n} ({w})" for a, n, w in sel["excluded"] if a not in CHECK and a not in CRAIG) + ".",
      "# Checks only (2026 first production, inside 5 mi): " + ", ".join(hdr[a]["WellName"] for a in CHECK) + ".",
      "# api: (well, lateral_ft, first_month, oil_bbl[], gas_mcf[])", "WELLS = {"]
 DAYS = {}
@@ -98,6 +108,8 @@ L += ["}", 'LAST_MONTH = "2026-09"', "",
       "DIST_MI = {" + ", ".join(f'"{a}": {D[a]}' for a in FIT10 + CHECK) + "}",
       "OPERATOR = {" + ", ".join(f'"{a}": {hdr[a]["ENVOperator"]!r}' for a in FIT10 + CHECK) + "}",
       "PROPPANT = {" + ", ".join(f'"{a}": {round(float(hdr[a]["ProppantIntensity_LBSPerFT"] or 0))}' for a in FIT10 + CHECK) + "}",
+      "OIL_B = 0.8   # Davis 2026-11-30: oil b higher; 0.8 = b fitted on the 5-mile set's own 24+ month wells (0.73-0.81 over",
+      "              # 18-28 month windows) instead of the 0.34 borrowed from the 10-mile set. qi / De still fitted. Gas b fitted as before",
       "ENV_EUR = {}   # Enverus EUR fields return blank on this subscription; guardrail off", "",
       "# ProducingDays (Enverus production dataset): partial first months are scaled to a full month by build_tc.py",
       "DAYS = {" + ", ".join(f'"{a}": {d}' for a, d in DAYS.items()) + "}", "",
@@ -106,8 +118,8 @@ L += ["}", 'LAST_MONTH = "2026-09"', "",
       "CLEANING_LOG = ["] + [f"  {x!r}," for x in log] + ["]"]
 cc = lambda r: (float(r["Latitude"]), float(r["Longitude"]), float(r["Latitude_BH"]), float(r["Longitude_BH"]))
 MAP = dict(centroid=CENTROID, radius_mi=5, subject=SUBJ,
-           offsets={a: (*cc(hdr[a]), hdr[a]["ENVOperator"]) for a in FIT},
-           excluded={a: (n, "Middle Bakken", w, *cc(hdr[a])) for a, n, w in sel["excluded"] if a in hdr})
+           offsets={a: (*cc(hdr[a]), hdr[a]["ENVOperator"]) for a in FIT10},
+           excluded={a: (n, "Middle Bakken", w, *cc(hdr[a])) for a, n, w in sel["excluded"] if a in hdr and a not in CRAIG})
 L += ["", "# Coordinates for the Offset Map tab (Enverus headers; deal-well BHLs from Chord's plats, 3B-5B interpolated)",
       "MAP = " + repr(MAP)]
 open(os.path.join(H, "deal_data.py"), "w").write("\n".join(L) + "\n")
