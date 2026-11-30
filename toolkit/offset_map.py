@@ -91,6 +91,8 @@ def draw(MAP, table, png, title, zone_radius=None):
     for i, (a, v) in enumerate(subj):
         (x1, y1), (x2, y2) = xy(v[2], v[3]), xy(v[4], v[5])
         ax.plot([x1, x2], [y1, y2], color="#d62728", lw=2.4, zorder=5, solid_capstyle="round")
+        if len(subj) > 12:          # large units (e.g. Tetris, 42 wells): labels would stack off the chart
+            continue
         lab = v[0].split()[-1] if many else v[0]
         ax.annotate(lab, (x2, y2), fontsize=7, color="#d62728", xytext=(4 + (i % 2) * 2, -10 - 9 * i if many else -8),
                     textcoords="offset points", zorder=6,

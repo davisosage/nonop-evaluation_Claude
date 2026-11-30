@@ -1,0 +1,223 @@
+{
+ "deal": "Tetris DSU: 42 planned Niobrara / Codell wells (Prairie Operating; Weld Co CO), 0.0032512% NRI per well, minerals",
+ "model_file": "Tetris DJ Non-Op Model.xlsx",
+ "evaluated": "2026-11-30",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "Mega Man Niobrara, occupation 1 (10 wells)",
+   "api": "Planned (MM01MM13)",
+   "lat_ft": 10260.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 10,
+   "haircut": 0.0,
+   "tc_factor": 10.0,
+   "zone": "Niobrara"
+  },
+  {
+   "name": "Mega Man Codell, occupation 1 (4 wells)",
+   "api": "Planned (MM04MM16)",
+   "lat_ft": 10260.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 10,
+   "haircut": 0.0,
+   "tc_factor": 4.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "Pac-Man north Niobrara, occupation 1 (4 wells)",
+   "api": "Planned (PMN1PMN7)",
+   "lat_ft": 10410.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 10,
+   "haircut": 0.0,
+   "tc_factor": 4.0,
+   "zone": "Niobrara"
+  },
+  {
+   "name": "Pac-Man north Codell, occupation 1 (3 wells)",
+   "api": "Planned (PMN2PMN6)",
+   "lat_ft": 10410.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 10,
+   "haircut": 0.0,
+   "tc_factor": 3.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "Mega Man Niobrara, occupation 2 (11 wells)",
+   "api": "Planned (MM14MM27)",
+   "lat_ft": 10260.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 22,
+   "haircut": 0.0,
+   "tc_factor": 11.0,
+   "zone": "Niobrara"
+  },
+  {
+   "name": "Mega Man Codell, occupation 2 (3 wells)",
+   "api": "Planned (MM20MM28)",
+   "lat_ft": 10260.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 22,
+   "haircut": 0.0,
+   "tc_factor": 3.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "Pac-Man south Niobrara, occupation 2 (4 wells)",
+   "api": "Planned (PMS1PMS7)",
+   "lat_ft": 15690.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 22,
+   "haircut": 0.0,
+   "tc_factor": 4.0,
+   "zone": "Niobrara"
+  },
+  {
+   "name": "Pac-Man south Codell, occupation 2 (3 wells)",
+   "api": "Planned (PMS2PMS6)",
+   "lat_ft": 15690.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 3.2512e-05,
+   "first_sales_month_index": 22,
+   "haircut": 0.0,
+   "tc_factor": 3.0,
+   "zone": "Codell"
+  }
+ ],
+ "valuation_month": "2026-12-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 41,
+  "wells": [
+   {
+    "well": "Mega Man Niobrara, occupation 1 (10 wells)",
+    "lat_ft": 10260.0,
+    "mode": "shaped",
+    "early_x_linear": 0.987,
+    "oil_s": 0.9816857642147263
+   },
+   {
+    "well": "Mega Man Codell, occupation 1 (4 wells)",
+    "lat_ft": 10260.0,
+    "mode": "shaped",
+    "early_x_linear": 0.987,
+    "oil_s": 0.9826428729694826
+   },
+   {
+    "well": "Pac-Man north Niobrara, occupation 1 (4 wells)",
+    "lat_ft": 10410.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9795,
+    "oil_s": 0.9710929499083156
+   },
+   {
+    "well": "Pac-Man north Codell, occupation 1 (3 wells)",
+    "lat_ft": 10410.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9795,
+    "oil_s": 0.9726059630085622
+   },
+   {
+    "well": "Mega Man Niobrara, occupation 2 (11 wells)",
+    "lat_ft": 10260.0,
+    "mode": "shaped",
+    "early_x_linear": 0.987,
+    "oil_s": 0.9816857642147263
+   },
+   {
+    "well": "Mega Man Codell, occupation 2 (3 wells)",
+    "lat_ft": 10260.0,
+    "mode": "shaped",
+    "early_x_linear": 0.987,
+    "oil_s": 0.9826428729694826
+   },
+   {
+    "well": "Pac-Man south Niobrara, occupation 2 (4 wells)",
+    "lat_ft": 15690.0,
+    "mode": "shaped",
+    "early_x_linear": 0.73965,
+    "oil_s": 0.6574477541525346
+   },
+   {
+    "well": "Pac-Man south Codell, occupation 2 (3 wells)",
+    "lat_ft": 15690.0,
+    "mode": "shaped",
+    "early_x_linear": 0.73965,
+    "oil_s": 0.6705678834470946
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 8630.0,
+ "base_case": "strip, asking price",
+ "irr": 0.20000319550317247,
+ "moic": 2.2974159973240718,
+ "npv10": 3219.034291614125,
+ "payout_months": 30,
+ "max_for_20pct_irr": 8630.074365558055,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 41,
+  "low_confidence": true,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara",
+    "radius": "5 mi",
+    "fit_wells": 41,
+    "low_confidence": false,
+    "oil_eur_per_10k": 187819.720436,
+    "gas_eur_per_10k": 543975.122553,
+    "oil_b": 1.0674895938420212,
+    "gas_b": 0.6741492040101258,
+    "wells": 4
+   },
+   {
+    "name": "Codell",
+    "radius": "5 mi",
+    "fit_wells": 14,
+    "low_confidence": true,
+    "oil_eur_per_10k": 192741.74421,
+    "gas_eur_per_10k": 340003.682861,
+    "oil_b": 0.8965779388679377,
+    "gas_b": 0.23645034898681253,
+    "wells": 4
+   }
+  ],
+  "oil_eur_per_10k": 187819.720436,
+  "gas_eur_per_10k": 543975.122553,
+  "oil_b": 1.0674895938420212,
+  "gas_b": 0.6741492040101258,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "",
+ "strip": "2026-11-27"
+}
