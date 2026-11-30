@@ -107,3 +107,11 @@ offsets={api: (shl_lat, shl_lon, bhl_lat, bhl_lon, operator)}, excluded={api: (n
 `GAS_B` / `OIL_B` in deal_data.py set b for every curve of that deal (qi / De still fitted); `ZONES[z]["gas_mult"]` /
 `["oil_mult"]` scale one zone's curve and the mean it is fitted on (e.g. a mean pulled up by a few gassy wells, brought to the
 offsets' P50). Both are recorded in tc_zones.json and flow through the sensitivities. Example: `deals/valiant-2-13`.
+
+## Price strip (every evaluation, the day it is requested)
+Read the NYMEX settlements in Chrome (Claude in Chrome): CME Group's Light Sweet Crude and Henry Hub settlements pages, LOAD
+ALL, the SETTLE column for every contract month. Save them as `prices/strip_<trade date>.csv` (`month,wti,hh`) and run
+`python3 toolkit/strip.py <model.xlsx>` (newest file in prices/ by default) on the filled Non-Op model before
+`write_model.py` (it aligns row 0 to the valuation month, Inputs C37), and on both templates. `build_pdp_template.py` loads
+the newest strip itself; `write_pdp.py` takes the PDP template's. Deck: the strip through December of the trade year + 4,
+then flat at that year's average. Record the strip date in deal.json (`strip`).

@@ -85,4 +85,7 @@ TC["B3"] = ("5-mile radius comp standard (Nov 29, 2026). Enverus Developer API (
             "Mean of lateral-normalized volumes, months where at least half the fit set reports. Charts at N2 (oil) and N42 (gas): "
             "TC vs offsets with monthly box plots; month-by-month table at H20.")
 wb.save(out)
+sys.path.insert(0, os.path.join(ROOT, "toolkit"))
+import strip                          # the newest NYMEX strip in prices/, aligned to the valuation month (Inputs C37)
+strip.apply(out)
 print("filled", out)

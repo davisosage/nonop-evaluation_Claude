@@ -31,20 +31,21 @@
  "asking_price": 0.0,
  "irr": null,
  "moic": null,
- "pv10": 161783.13194650813,
- "npv10": 161783.13194650813,
- "max_for_20pct_irr": 126883.63115963642,
- "max_price_target_irr": 126883.63115963642,
- "net_oil_bbl": 5522.318185916788,
- "net_gas_mcf": 17689.699770684154,
+ "pv10": 167525.12131181746,
+ "npv10": 167525.12131181746,
+ "max_for_20pct_irr": 128186.17513700247,
+ "max_price_target_irr": 128186.17513700247,
+ "net_oil_bbl": 5556.322251027817,
+ "net_gas_mcf": 17836.0604978891,
  "closing": {
   "revenue_from": "2026-04",
   "capex_owed": 205978.0,
-  "prior_period_net": 174094.5451508603,
-  "month0_adjustment": -31883.454849139707
+  "prior_period_net": 172537.7130439136,
+  "month0_adjustment": -33440.28695608639
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from the Valiant DUCs). No asking price. Buyer pays the unpaid net capex ($205,978) and receives revenue from first production (Apr-26); both sit in month 0 of the cash flow (prior-period net $174,095, month-0 adjustment $-31,883). Max cash to the seller for a 20% IRR $126,884. Base (Davis 11/29): b 1.0 oil and gas, Da re-solved to the offsets' P50 60-month cumulative; as fitted (oil b 1.23) $138,056. Only 5 months in Enverus (through Aug-26). Strip = Nov 3, 2026 deck."
+ "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from the Valiant DUCs). No asking price. Buyer pays the unpaid net capex ($205,978) and receives revenue from first production (Apr-26); both sit in month 0 of the cash flow (prior-period net $172,538 month-0 adjustment $-33,440). Max cash to the seller for a 20% IRR $128,186. Base (Davis 11/29): b 1.0 oil and gas, Da re-solved to the offsets' P50 60-month cumulative; as fitted (oil b 1.23) $138,056. Only 5 months in Enverus (through Aug-26). Strip = NYMEX settlements Nov 27, 2026 (prices/strip_2026-11-27.csv), flat after 2030 at the 2030 average.",
+ "strip": "2026-11-27"
 }

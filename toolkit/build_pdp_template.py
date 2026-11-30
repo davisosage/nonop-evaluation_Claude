@@ -846,4 +846,7 @@ def add_review_charts(wv, T0=12):
 
 
 if __name__ == "__main__":
-    build(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "PDP Evaluation Template.xlsx"))
+    _out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "PDP Evaluation Template.xlsx")
+    build(_out)
+    import strip                      # the newest NYMEX strip in prices/ (strip.py)
+    strip.apply(_out)
