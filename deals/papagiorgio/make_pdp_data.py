@@ -73,3 +73,16 @@ with open(os.path.join(H, "pdp_data.py"), "a") as fh:
              '"4222742729": {"o_b": 1.0, "o_da": 1.9698, "g_b": 1.0, "g_da": 0.2886}, '
              '"4222742742": {"o_b": 1.0, "o_da": 1.9414, "g_b": 1.0, "g_da": 0.3146}, '
              '"4222742743": {"o_b": 1.0, "o_da": 1.9209, "g_b": 1.0, "g_da": 0.3446}}\n')
+# Offset Map tab (offset_map.py): deal-well and offset coordinates from the Enverus headers in raw/
+import csv as _csv, io as _io
+_raw = json.load(open(os.path.join(H, "raw", "offsets_10mi_raw.json")))[0]["text"].split("\n", 1)[1]
+_hdr = {r["API_UWI"].replace("-", ""): r for r in _csv.DictReader(_io.StringIO(_raw)) if r.get("DistanceMi")}
+_sel = json.load(open(os.path.join(H, "raw", "selection.json")))
+_c = lambda r: (float(r["Latitude"]), float(r["Longitude"]), float(r["Latitude_BH"]), float(r["Longitude_BH"]))
+_MAP = dict(centroid=(32.26652, -101.44711), radius_mi=5,
+            subject={a: (_hdr[a]["WellName"], _hdr[a]["ENVInterval"].title(), *_c(_hdr[a])) for a in _sel["subject"]},
+            offsets={a: (*_c(_hdr[a]), _hdr[a]["ENVOperator"]) for a in _sel["offsets"]},
+            excluded={a: (n, _hdr[a]["ENVInterval"].title(), why, *_c(_hdr[a])) for a, n, why in _sel["excluded"]})
+with open(os.path.join(H, "pdp_data.py"), "a") as fh:
+    fh.write("# Coordinates for the Offset Map tab (Enverus headers): deal wells, offsets, screened-out wells\n")
+    fh.write("MAP = " + repr(_MAP) + "\n")

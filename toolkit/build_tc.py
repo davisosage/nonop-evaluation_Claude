@@ -44,12 +44,15 @@ WELLS, FIT_SET, ENV_EUR, DEAL_DIR, OIL_B_FIXED, GAS_B_FIXED = {}, [], {}, ".", N
 ZONES = {}                       # optional: multi-zone fit sets (see above)
 DAYS, FIT_SET_10MI = {}, []      # optional: producing days by month {api: [days]}; 10-mile fit set [apis]
 B_SET = []                       # optional: b donor wells [apis] (same formation, 24+ months) for young plays; see main()
+OIL_B_DEAL = GAS_B_DEAL = None   # optional deal_data OIL_B / GAS_B: b set for this deal when Davis asks (qi / De still fitted)
+# optional ZONES[z]["gas_mult"] / ["oil_mult"]: scales that zone's curve (and the mean it is fitted on) when Davis asks, e.g. to
+# bring a mean-based curve down to the offsets' P50; recorded in tc_zones.json
 SERIES, ORIG_LEN = {}, {}        # offsets normalized to the 10,000 ft basis for the set being built; cleaned months reported
 MIN_FIT_WELLS = 15               # below this the 5-mile curve is low confidence and the 10-mile curve is built too
 
 
 def load_deal(deal_dir):
-    global WELLS, FIT_SET, ENV_EUR, DEAL_DIR, DAYS, FIT_SET_10MI, ZONES, B_SET
+    global WELLS, FIT_SET, ENV_EUR, DEAL_DIR, DAYS, FIT_SET_10MI, ZONES, B_SET, OIL_B_DEAL, GAS_B_DEAL
     spec = importlib.util.spec_from_file_location("deal_data", os.path.join(deal_dir, "deal_data.py"))
     dd = importlib.util.module_from_spec(spec); spec.loader.exec_module(dd)
     ZONES = dict(getattr(dd, "ZONES", {}) or {})
@@ -59,6 +62,7 @@ def load_deal(deal_dir):
     DAYS = getattr(dd, "DAYS", {})
     FIT_SET_10MI = list(getattr(dd, "FIT_SET_10MI", None) or z1.get("fit_10mi", []))
     B_SET = list(getattr(dd, "B_SET", None) or [])
+    OIL_B_DEAL, GAS_B_DEAL = getattr(dd, "OIL_B", None), getattr(dd, "GAS_B", None)
     if len(ZONES) > 6:
         raise SystemExit("ZONES: the template holds 6 zone curves at most")
 
@@ -266,10 +270,13 @@ def build_set(apis, b_borrow=None):
             shaped = prepare_series(apis, lref, (fit_tc(m_o)[0], fit_tc(m_g)[0]))
     oil, gas, cnt, series = mean_curve(apis)
     long_wells = [a for a in apis if ORIG_LEN[a] >= 24]
-    bo = OIL_B_FIXED if OIL_B_FIXED is not None else (b_borrow[0] if b_borrow else None)
-    bg = GAS_B_FIXED if GAS_B_FIXED is not None else (b_borrow[1] if b_borrow else None)
+    pick = lambda fixed, deal, i: fixed if fixed is not None else deal if deal is not None else (b_borrow[i] if b_borrow else None)
+    bo, bg = pick(OIL_B_FIXED, OIL_B_DEAL, 0), pick(GAS_B_FIXED, GAS_B_DEAL, 1)
     oil_r, PO = stream_fit(0, apis, series, long_wells, oil, bo)
     gas_r, PG = stream_fit(1, apis, series, long_wells, gas, bg)
+    for P_, fixed, deal in ((PO, OIL_B_FIXED, OIL_B_DEAL), (PG, GAS_B_FIXED, GAS_B_DEAL)):
+        if fixed is None and deal is not None:
+            P_["b_source"] = f"b set to {deal:g} for this deal (deal_data); qi / De fitted"; P_["b_pinned"] = False
     if b_borrow and OIL_B_FIXED is None:
         PO["b_source"] = PG["b_source"] = b_borrow[2]
         PO["b_pinned"], PG["b_pinned"] = (bool(b_borrow[0] <= 0.051 or b_borrow[0] >= 1.999),
@@ -318,6 +325,17 @@ def build_set(apis, b_borrow=None):
     return base_o, base_g, env_oil_c, env_gas_c, out
 
 
+def scale_stream(curves, out, key, mult):
+    """Scale one stream of a built set (curve arrays, qi, EUR, the fitted mean, Enverus medians) by mult."""
+    if mult == 1.0:
+        return curves
+    st = out[key]
+    st["qi"] *= mult; st["eur"] *= mult; st["eur_unguarded"] *= mult; st["mult_applied"] = mult
+    out["mean_" + key] = [x * mult for x in out["mean_" + key]]
+    e = out["enverus"]; e[key + "_median"] *= mult; e[key + "_p90_p50_p10"] = [x * mult for x in e[key + "_p90_p50_p10"]]
+    return [c * mult for c in curves]
+
+
 ZONE_KEYS = ("wells", "long_wells", "months_in_mean", "lateral", "oil", "gas", "enverus", "guardrail", "fit_vs_median", "mean_oil", "mean_gas", "fit_set")
 
 
@@ -333,6 +351,7 @@ def build_zones():
             borrow = (t0["oil"]["b"], t0["gas"]["b"], f"b fitted on the {t0['long_wells']} 24+ month wells of the 10-mile set "
                       f"({long_count(fit)} in the {len(fit)}-well fit set)")
         o, g, _, _, s = build_set(fit, borrow)
+        o, = scale_stream([o], s, "oil", float(z.get("oil_mult", 1.0))); g, = scale_stream([g], s, "gas", float(z.get("gas_mult", 1.0)))
         rec = dict(name=name, zone=k + 1, radius=z.get("radius", "5 mi"), note=z.get("note", ""),
                    low_confidence=len(fit) < MIN_FIT_WELLS, **{kk: s[kk] for kk in ZONE_KEYS})
         t_o = t_g = np.zeros(N)
@@ -371,6 +390,9 @@ def main():
                   f"({long_count(FIT_SET)} in the {len(FIT_SET)}-well fit set)")
         OFFSETS_BASIS.clear()
     base_o, base_g, env_oil_c, env_gas_c, out = build_set(FIT_SET, borrow)
+    z1 = next(iter(ZONES.values()), {})          # zone 1 = TypeCurve tab: same multipliers as its zone record
+    base_o, env_oil_c = scale_stream([base_o, env_oil_c], out, "oil", float(z1.get("oil_mult", 1.0)))
+    base_g, env_gas_c = scale_stream([base_g, env_gas_c], out, "gas", float(z1.get("gas_mult", 1.0)))
     _b5 = {a: OFFSETS_BASIS[a] for a in FIT_SET}
     out["days_used"] = sorted(a for a in FIT_SET if DAYS.get(a))
     if len(FIT_SET) < MIN_FIT_WELLS and FIT_SET_10MI:

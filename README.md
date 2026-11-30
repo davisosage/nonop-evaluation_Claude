@@ -93,3 +93,17 @@ the hyperbolic decline is re-solved (same b, a time stretch s; 7% terminal kept)
 - Once the wells produce: pull their monthly production (with producing days) into `deals/<deal>/actuals.py` as `ACTUALS = {api: ("YYYY-MM", [oil], [gas], [days])}`, run `python3 lookback.py ../deals/<deal>`, rebuild the deal log.
 
 Requires Python 3 with numpy, scipy, matplotlib, Pillow and openpyxl. Run the scripts from `toolkit/` (they import each other).
+
+## Offset Map tab (both templates)
+Tabs open Summary, (Well Summary), Inputs, Package, Offset Map. `toolkit/offset_map.py` fills Offset Map from `write_model.py`
+(Non-Op: the type-curve fit wells, by zone) and `write_pdp.py` (PDP: the offsets used in the forecast check): a plan-view map
+(deal wells red, fit wells by zone, screened-out wells grey, comp ring) and a table with each well's distance from its lateral
+midpoint to the DSU centroid and to the nearest same-zone deal well. It needs `MAP` in deal_data.py / pdp_data.py:
+`MAP = dict(centroid=(lat, lon), radius_mi=5, subject={api: (name, zone, shl_lat, shl_lon, bhl_lat, bhl_lon)},
+offsets={api: (shl_lat, shl_lon, bhl_lat, bhl_lon, operator)}, excluded={api: (name, zone, reason, shl_lat, shl_lon, bhl_lat, bhl_lon)})`
+(see `deals/valiant-2-13/make_deal_data.py`, `deals/papagiorgio/make_pdp_data.py`). Without it the tab lists the wells only.
+
+## Curve overrides Davis asks for (deal level)
+`GAS_B` / `OIL_B` in deal_data.py set b for every curve of that deal (qi / De still fitted); `ZONES[z]["gas_mult"]` /
+`["oil_mult"]` scale one zone's curve and the mean it is fitted on (e.g. a mean pulled up by a few gassy wells, brought to the
+offsets' P50). Both are recorded in tc_zones.json and flow through the sensitivities. Example: `deals/valiant-2-13`.

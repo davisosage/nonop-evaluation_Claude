@@ -137,7 +137,7 @@ BASIN_ROW = dict(odiff=5, ogath=6, gdiff=7, shrink=8, ngly=9, nglp=10, gp=11, ta
 def build(out):
     src = openpyxl.load_workbook(os.path.join(ROOT, "Non-Op Evaluation Template.xlsx"))
     wb = openpyxl.Workbook()
-    names = ["Summary", "Inputs", "Basins", "Wells", "Offset Check", "Well Review", "Well Charts", "Package", "Prices",
+    names = ["Summary", "Inputs", "Package", "Offset Map", "Basins", "Wells", "Offset Check", "Well Review", "Well Charts", "Prices",
              "M Oil", "M Gas", "M RevAT", "M On", "M Net", "Fcst by Age", "History", "Offset Data"]
     wb.active.title = names[0]
     for n in names[1:]:
@@ -416,6 +416,11 @@ def build(out):
                              f"='M On'!{X}{r}*({X}$15*'M RevAT'!{X}{r}-{X}$17*{ded}-{X}$16*({X}$21+{loe_var}))-{X}$16*{P_['pa']}*{ev}"
                              + (f"+{X}$37" if j == 0 else ""))
 
+    # ------------------------------------------------------------ Offset Map (filled by write_pdp.py via offset_map.py)
+    om = wb["Offset Map"]
+    om["B2"] = "Offset wells used to check the forecast"; om["B2"].font = TITLE
+    om["B3"] = ("Filled by write_pdp.py from pdp_data.py (MAP: deal-well and offset coordinates): plan-view map and each offset's distance "
+                "to the DSU centroid and to the nearest deal well.")
     # ------------------------------------------------------------ Package
     p = wb["Package"]
     p["A1"] = "Package: monthly cash flow from the effective date (net to our interest)"; p["A1"].font = TITLE

@@ -1,7 +1,7 @@
 {
  "deal": "Valiant 2-13 DUCs (Double Eagle; Wolfcamp A / B Upper / B Lower, Reagan Co TX)",
  "model_file": "Valiant 2-13 Permian Non-Op Model.xlsx",
- "evaluated": "2026-11-29",
+ "evaluated": "2026-11-30",
  "type": "Working interest",
  "basin": "Permian (TX)",
  "wells": [
@@ -155,12 +155,12 @@
  "net_capex": 274360.9564022843,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.5448548576696957,
- "moic": 3.2931187306480356,
- "npv10": 345357.9855020581,
+ "irr": 0.5212148673130348,
+ "moic": 2.9799033796148944,
+ "npv10": 308121.2408860811,
  "payout_months": 14,
- "max_for_20pct_irr": 0.898125458406215,
- "summary_c7_solved_premium": 0.898125458406215,
+ "max_for_20pct_irr": 0.8258058725808245,
+ "summary_c7_solved_premium": 0.8258058725808245,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 58,
@@ -173,9 +173,9 @@
     "fit_wells": 58,
     "low_confidence": false,
     "oil_eur_per_10k": 363783.448982,
-    "gas_eur_per_10k": 2960416.199007,
+    "gas_eur_per_10k": 1860898.251817,
     "oil_b": 0.8831636600764627,
-    "gas_b": 1.9999999999999998,
+    "gas_b": 1.0,
     "wells": 3
    },
    {
@@ -184,9 +184,9 @@
     "fit_wells": 63,
     "low_confidence": false,
     "oil_eur_per_10k": 353667.63847299997,
-    "gas_eur_per_10k": 4614485.137224,
+    "gas_eur_per_10k": 3617746.335703,
     "oil_b": 0.9662531956436005,
-    "gas_b": 1.9999999999999998,
+    "gas_b": 1.0,
     "wells": 2
    },
    {
@@ -195,20 +195,20 @@
     "fit_wells": 58,
     "low_confidence": false,
     "oil_eur_per_10k": 385124.042146,
-    "gas_eur_per_10k": 4471222.550321,
+    "gas_eur_per_10k": 3630321.979995,
     "oil_b": 1.0651703110517765,
-    "gas_b": 1.8659384465589146,
+    "gas_b": 1.0,
     "wells": 2
    }
   ],
   "oil_eur_per_10k": 363783.448982,
-  "gas_eur_per_10k": 2960416.199007,
+  "gas_eur_per_10k": 1860898.251817,
   "oil_b": 0.8831636600764627,
-  "gas_b": 1.9999999999999998,
+  "gas_b": 1.0,
   "ten_mile_wells": null
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from Papagiorgio). No asking price; max premium for 20% IRR 89.8% of net capex ($246K on $274K net capex); fixed b 1.0 80.5%; TC 80% 51.5%. Buyer pays all capex (none paid). Frac Mar-27, first sales Jul-27 (Davis). Amended laterals for 4201H / 4302H. 3 zone curves at 5 mi (58 / 63 / 58 wells); gas b at the 2.0 cap for Wolfcamp A and B Upper. Strip = Nov 3, 2026 deck."
+ "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from Papagiorgio). No asking price; max premium for 20% IRR 82.6% of net capex ($227K on $274K net capex); fixed b 1.0 both streams 78.0%; b -0.3 73.8%; TC 80% 45.8%. Gas curve lowered (Davis 11/30): gas b 1.0 every zone (fitted b at the 2.0 cap), Wolfcamp A gas x0.82 to the offsets' P50 (was 89.8% max premium). Buyer pays all capex (none paid). Frac Mar-27, first sales Jul-27 (Davis). Amended laterals for 4201H / 4302H. 3 zone curves at 5 mi (58 / 63 / 58 wells). Strip = Nov 3, 2026 deck."
 }

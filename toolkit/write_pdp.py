@@ -152,6 +152,17 @@ def main(deal_dir, out):
     for c, anc in (("C54", "Fit"), ("D54", "Actual")):
         S[c] = round(E.run(dict(inp, anchor=anc), anchor_wells(wells, fit, OVR, anc), prices, "Strip")["max_price"])
     S["C55"] = round(E.run(inp, wells, prices, "Strip", econ=0)["max_price"])
+    # --- Offset Map tab (offset_map.py; MAP in pdp_data.py)
+    import offset_map as OM
+    MAP = getattr(dd, "MAP", None)
+    used = {a for f in fit["wells"] for a in (f.get("offsets_used") or [])}
+    tab = [dict(api=a, name=v[0], lateral=v[1], first=v[2], zone=v[5], distance=(v[6] if len(v) > 6 else None),
+                set=f"Offset check ({(MAP or {}).get('radius_mi', 5):g} mi)") for a, v in dd.OFFSETS.items() if not used or a in used]
+    OM.write_sheet(wb, f"{setup['name']}: offset wells used to check the forecast",
+                   "Every offset in the deal wells' zone group (Offset Check / Offset Data), with its distance from the deal. Distance = lateral "
+                   "midpoint (mean of surface and bottom-hole location) to the DSU centroid (mean of the deal wells' lateral midpoints), and to "
+                   "the nearest deal well's lateral midpoint, in miles. Red = deal wells; blue = offsets; grey dashed = screened out. Source: "
+                   "Enverus well headers.", OM.rows(MAP, tab), MAP, os.path.join(deal_dir, "offset_map.png"))
     wb.save(out)
 
     # --- deal.json

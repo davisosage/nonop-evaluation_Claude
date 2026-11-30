@@ -344,6 +344,41 @@ if not MINERALS:
     sm["D75"].value = ('=IF(OR(C6<>"Strip",AND(NOT(Inputs!$C$18="Minerals"),ABS(C7-$E$7)>0.000001),Inputs!$C$13<>1,'
                        'Inputs!$C$11<>1,Inputs!$C$59<>0),"OK",IF(ABS(C75-$E$75)<500,"OK","CHECK"))')
 sm["E75"].value = base_cash
+
+# ---- Offset Map tab: the type-curve wells, where they sit relative to the deal wells (offset_map.py; MAP in deal_data)
+import importlib.util as _ilu
+import offset_map as OM
+_spec = _ilu.spec_from_file_location("deal_data_map", os.path.join(deal, "deal_data.py"))
+_dd = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_dd)
+_MAP = getattr(_dd, "MAP", None)
+
+
+def _fitrows(apis, label):
+    rs = []
+    for a in apis:
+        w = bt.WELLS[a]
+        rs.append(dict(api=a, name=w[0], lateral=w[1], first=w[2], zone=(w[5] if len(w) > 5 else None), set=label,
+                       distance=(w[6] if len(w) > 6 else None), operator=(w[7] if len(w) > 7 else None)))
+    return rs
+
+
+_sets, _radii = [], []
+if bt.ZONES:
+    for _zn, _z in bt.ZONES.items():
+        _sets += _fitrows(_z["fit"], f"{_zn} ({_z.get('radius', '5 mi')})")
+        _radii.append(float(str(_z.get("radius", "5 mi")).split()[0]))
+        if len(_z["fit"]) < 15 and _z.get("fit_10mi"):
+            _sets += _fitrows([a for a in _z["fit_10mi"] if a not in _z["fit"]], f"{_zn} 10-mile comparison"); _radii.append(10.0)
+else:
+    _sets += _fitrows(bt.FIT_SET, "Type curve (5 mi)")
+    if len(bt.FIT_SET) < 15 and bt.FIT_SET_10MI:
+        _sets += _fitrows([a for a in bt.FIT_SET_10MI if a not in bt.FIT_SET], "10-mile comparison"); _radii.append(10.0)
+_deal_name = (wb["Summary"]["B2"].value or "Deal").split(":")[0].strip()
+OM.write_sheet(wb, f"{_deal_name}: offset wells used for the type curve",
+               "Every well in the type-curve fit set(s), with its distance from the deal. Distance = lateral midpoint (mean of surface and "
+               "bottom-hole location) to the DSU centroid (mean of the deal wells' lateral midpoints), and to the nearest deal well's lateral "
+               "midpoint, in miles. Red = deal wells; colored = fit wells by zone; grey dashed = screened out. Source: Enverus well headers.",
+               OM.rows(_MAP, _sets), _MAP, os.path.join(deal, "offset_map.png"), _radii)
 wb.save(out)
 
 # ---- deal record for the deal log and later lookbacks (<deal_dir>/deal.json); the decision fields are kept on rebuilds

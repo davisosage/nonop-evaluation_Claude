@@ -65,7 +65,7 @@ notes = [
     "- Timing: frac Mar-27 and first sales Jul-27 per Davis; each 3 months of delay costs ~10 points of max premium (Summary row 62)",
     "- Laterals: A 4201H 18,957 ft and B 4302H 18,966 ft are the amended permits (originals 13,660 / 17,359 ft); confirm the drilled TD",
     "- Title to the 0.413-0.426% WI / 75% lease NRI in the W/2 Secs 2 & 9 Blk G, Sec 14 Blk L, Sec 13 Blk 2 units; JOA and election status",
-    "- Gas: Wolfcamp A and B Upper gas b sits at the 2.0 cap and these wells are gas-heavy; Waha pricing, gathering and NGL netback are Permian basin defaults, not re-sourced",
+    "- Gas: curve lowered per Davis (11/30): gas b 1.0 in every zone (fitted b sat at the 2.0 cap) and Wolfcamp A gas x0.82 to the offsets' P50; Waha pricing, gathering and NGL netback are Permian basin defaults, not re-sourced",
 ]
 for i, t in enumerate(notes):
     S.cell(79 + i, 2, t)
@@ -84,38 +84,5 @@ TC["B3"] = ("5-mile radius comp standard (Nov 29, 2026). Enverus Developer API (
             f"within 5 mi of the Valiant 2-13 centroid (31.40682, -101.58911): {len(z1)} wells ({', '.join(o.title() for o in ops)}). "
             "Mean of lateral-normalized volumes, months where at least half the fit set reports. Charts at N2 (oil) and N42 (gas): "
             "TC vs offsets with monthly box plots; month-by-month table at H20.")
-for nm in ("5mi vs 10mi", "Comps"):
-    if nm in wb.sheetnames:
-        del wb[nm]
-# Comps 5mi: zone summary + every fit well
-C = wb["Comps 5mi"]
-for row in C.iter_rows():
-    for c in row:
-        c.value = None
-C._images = []
-C["B2"] = "Comp selection (5-mile radius standard): Valiant 2-13, Reagan Co TX"
-C["B3"] = ("Distance = offset lateral midpoint to the DSU centroid (31.40682, -101.58911). Screen: same Enverus interval as the zone, "
-           "first prod 2018-01 to 2025-10, lateral >= 5,000 ft, proppant >= 1,400 lb/ft. Excluded: " +
-           "; ".join(f"{n} ({w})" for a, n, w in sel["excluded"]) + ".")
-C.cell(5, 2, "Zone"); hdr = ["Fit radius", "Fit wells", "Oil EUR (MBO / 10k ft)", "Gas EUR (Bcf / 10k ft)", "Oil b", "Gas b", "Low confidence"]
-for j, h in enumerate(hdr): C.cell(5, 3 + j, h)
-Z = json.load(open(os.path.join(H, "tc_zones.json")))["zones"]
-for i, z in enumerate(Z):
-    r = 6 + i
-    for j, v in enumerate([z["name"], z["radius"], z["wells"], round(z["oil"]["eur"] / 1000), round(z["gas"]["eur"] / 1e6, 2),
-                           round(z["oil"]["b"], 2), round(z["gas"]["b"], 2), "Yes" if z["low_confidence"] else "No"]):
-        C.cell(r, 2 + j, v)
-r0 = 6 + len(Z) + 2
-for j, h in enumerate(["Fit set", "Well", "API", "Operator", "Enverus interval", "First prod", "Lateral (ft)", "Distance (mi)",
-                       "12-mo oil (MBO / 10k ft)", "12-mo gas (MMcf / 10k ft)"]):
-    C.cell(r0, 2 + j, h)
-r = r0 + 1
-for zn, apis in sel["zones"].items():
-    for a in sorted(apis, key=lambda a: dd.WELLS[a][6]):
-        nm, lat, first, o, g, iv, dist, op = dd.WELLS[a]
-        for j, v in enumerate([f"{zn} 5 mi", nm, a, op, iv.title(), first, round(lat), round(dist, 3),
-                               round(sum(o[:12]) / lat * 10, 1), round(sum(g[:12]) / lat * 10, 1)]):
-            C.cell(r, 2 + j, v)
-        r += 1
 wb.save(out)
 print("filled", out)
