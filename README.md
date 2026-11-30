@@ -115,3 +115,9 @@ ALL, the SETTLE column for every contract month. Save them as `prices/strip_<tra
 `write_model.py` (it aligns row 0 to the valuation month, Inputs C37), and on both templates. `build_pdp_template.py` loads
 the newest strip itself; `write_pdp.py` takes the PDP template's. Deck: the strip through December of the trade year + 4,
 then flat at that year's average. Record the strip date in deal.json (`strip`).
+
+## Combining deals into one package
+`deals/platform-53883/combine.py` is the pattern: it re-runs each deal's model under every price deck with no price, takes
+the monthly cash flows (PDP: Package R, incl. the month-0 closing adjustments; Non-Op: Package N with the premium at 0),
+and writes one package workbook (Summary with a price per deal and live package IRR / MOIC / NPV10 / payout, the max package
+price for the target IRR, a deck table and annual cash flow; Monthly; Deals; Offset Maps). Re-run it after either model changes.

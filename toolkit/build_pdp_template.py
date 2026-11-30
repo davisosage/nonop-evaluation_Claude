@@ -37,7 +37,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 NW, NM, NK, NH = 150, 480, 120, 360         # wells, cash-flow months, forecast months checked, history months
 W0 = 7                                       # first Wells row
-M0, M1 = 39, 39 + NM - 1                     # matrix / Package data rows (helper rows 5-36 above, header M0 - 1)
+M0, M1 = 39, 39 + NM - 1                     # matrix data rows (helper rows 5-36 above, header M0 - 1)
+P0, P1 = 6, 6 + NM - 1                       # Package data rows (totals row 4, header row 5); Package row = matrix row - (M0 - P0)
 NA_ROWS = 40                                 # Summary 'By area' rows
 K0, K1 = 8, 8 + NK - 1                       # Fcst by Age / Offset Data rows
 H0, H1 = 7, 7 + NH - 1                       # History rows
@@ -309,12 +310,12 @@ def build(out):
             ts, qs = WL[f"{s}_tsw"], WL[f"{s}_qsw"]
             f[f"{s}_d12"] = (f'=IF({q}{r}<=0,"",1-IF(1<={ts}{r},{q}{r}*(1+{bb}{r}*{da}{r})^(-1/{bb}{r}),{qs}{r}*EXP(-{IA["dm"]}*(1-{ts}{r})))/{q}{r})')
         col_net = lambda m: f"INDEX('{m}'!${MCL0}${M0}:${MCL1}${M1},0,{WL['num']}{r})"
-        f["pv10"] = f"=SUMPRODUCT({col_net('M Net')},Package!$V${M0}:$V${M1})"
+        f["pv10"] = f"=SUMPRODUCT({col_net('M Net')},Package!$V${P0}:$V${P1})"
         f["pv_share"] = f'=IF(Summary!$C$12=0,0,{WL["pv10"]}{r}/Summary!$C$12)'
         f["net_oil"] = f"=SUMPRODUCT({col_net('M Oil')},{col_net('M On')})*N({WL['nri']}{r})"
         f["net_gas"] = f"=SUMPRODUCT({col_net('M Gas')},{col_net('M On')})*N({WL['nri']}{r})"
         f["life"] = f"=SUM({col_net('M On')})"
-        f["maxp"] = f"=SUMPRODUCT({col_net('M Net')},1/(1+{IA['tirr']})^(Package!$A${M0}:$A${M1}/12))"
+        f["maxp"] = f"=SUMPRODUCT({col_net('M Net')},1/(1+{IA['tirr']})^(Package!$A${P0}:$A${P1}/12))"
         cn = lambda m: f"'{m}'!${MCL0}${M0}:${MCL1}${M1}"
         f["ntm"] = f"=SUM(INDEX({cn('M Net')},1,{WL['num']}{r}):INDEX({cn('M Net')},12,{WL['num']}{r}))-N({WL['close']}{r})"
         f["pp_net"] = (f"=N({WL['pp_orev']}{r})+N({WL['pp_grev']}{r})+N({WL['pp_nrev']}{r})-N({WL['pp_tax']}{r})-N({WL['pp_ded']}{r})"
@@ -403,8 +404,8 @@ def build(out):
             o, g = f"'M Oil'!{X}{r}", f"'M Gas'!{X}{r}"
             P_ = {k: f"{X}${v}" for k, v in PR.items()}
             wb["M RevAT"].cell(r, MC0 + i - 1,
-                               f"=IF({X}$6=0,0,({o}*(Package!$C{r}+{P_['odiff']})+{g}*(1-{P_['shrink']})*(Package!$D{r}+{P_['gdiff']})"
-                               f"+{g}/1000*{P_['ngly']}*Package!$C{r}*{P_['nglp']})*(1-IF({X}$14+{X}$12+$A{r}>36,{P_['tax2']},{P_['tax1']})))")
+                               f"=IF({X}$6=0,0,({o}*(Package!$C{r - M0 + P0}+{P_['odiff']})+{g}*(1-{P_['shrink']})*(Package!$D{r - M0 + P0}+{P_['gdiff']})"
+                               f"+{g}/1000*{P_['ngly']}*Package!$C{r - M0 + P0}*{P_['nglp']})*(1-IF({X}$14+{X}$12+$A{r}>36,{P_['tax2']},{P_['tax1']})))")
             ded = f"({g}*{P_['gp']}+{o}*{P_['ogath']})"
             loe_var = f"({g}*{P_['loe_mcf']}+{o}*{P_['voil']})"
             op8 = f"({X}$19*'M RevAT'!{X}{r}-{X}$20*{ded}-({X}$21+{loe_var}))"
@@ -432,49 +433,50 @@ def build(out):
              "Oil revenue", "Residue gas revenue", "NGL revenue", "Total revenue", "Production taxes", "Deducts (G&P, oil gathering)", "LOE", "P&A and capex owed (month 0)",
              "Operating cash flow", "Purchase price", "Net cash flow", "Tie to M Net", "Discount factor (PV rate)", "Cumulative net cash flow", "Year"]
     for j, h in enumerate(heads):
-        hdr(p, M0 - 1, 1 + j, h, 12 if j > 1 else 8)
-    p.row_dimensions[M0 - 1].height = 45
+        hdr(p, P0 - 1, 1 + j, h, 12 if j > 1 else 8)
+    p.row_dimensions[P0 - 1].height = 45
     rng = lambda m, r: f"'{m}'!${MCL0}{r}:${MCL1}{r}"
     hrow = lambda m, rr: f"'{m}'!${MCL0}${rr}:${MCL1}${rr}"
     WS = lambda k: f"SUM(Wells!${WL[k]}${W0}:${WL[k]}${W0 + NW - 1})"
     for j in range(NM):
-        r = M0 + j
+        r = M0 + j                     # matrix row (rng / hrow)
+        pr = P0 + j                    # this Package row
         cells = {
-            1: j, 2: f"=EDATE({IA['eff']},A{r})",
-            3: f"=IFERROR(INDEX(Prices!$E$6:$E$605,MATCH($B{r},Prices!$B$6:$B$605,1)),Prices!$E$6)",
-            4: f"=IFERROR(INDEX(Prices!$F$6:$F$605,MATCH($B{r},Prices!$B$6:$B$605,1)),Prices!$F$6)",
+            1: j, 2: f"=EDATE({IA['eff']},A{pr})",
+            3: f"=IFERROR(INDEX(Prices!$E$6:$E$605,MATCH($B{pr},Prices!$B$6:$B$605,1)),Prices!$E$6)",
+            4: f"=IFERROR(INDEX(Prices!$F$6:$F$605,MATCH($B{pr},Prices!$B$6:$B$605,1)),Prices!$F$6)",
             5: f"=SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)})", 6: f"=SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)})",
             7: f"=SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 15)})", 8: f"=SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 15)})",
             9: f"=SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 15)},{hrow('M On', PR['ngly'])})/1000",
-            10: f"=SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 15)},C{r}+{hrow('M On', PR['odiff'])})",
-            11: f"=SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 15)},(1-{hrow('M On', PR['shrink'])})*(D{r}+{hrow('M On', PR['gdiff'])}))",
-            12: f"=C{r}*SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 15)},{hrow('M On', PR['ngly'])},{hrow('M On', PR['nglp'])})/1000",
-            13: f"=J{r}+K{r}+L{r}",
-            14: f"=M{r}-SUMPRODUCT({rng('M RevAT', r)},{rng('M On', r)},{hrow('M On', 15)})",
+            10: f"=SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 15)},C{pr}+{hrow('M On', PR['odiff'])})",
+            11: f"=SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 15)},(1-{hrow('M On', PR['shrink'])})*(D{pr}+{hrow('M On', PR['gdiff'])}))",
+            12: f"=C{pr}*SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 15)},{hrow('M On', PR['ngly'])},{hrow('M On', PR['nglp'])})/1000",
+            13: f"=J{pr}+K{pr}+L{pr}",
+            14: f"=M{pr}-SUMPRODUCT({rng('M RevAT', r)},{rng('M On', r)},{hrow('M On', 15)})",
             15: (f"=SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 17)},{hrow('M On', PR['gp'])})"
                  f"+SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 17)},{hrow('M On', PR['ogath'])})"),
             16: (f"=SUMPRODUCT({rng('M On', r)},{hrow('M On', 18)})+SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 16)},{hrow('M On', PR['loe_mcf'])})"
                  f"+SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 16)},{hrow('M On', PR['voil'])})"),
             17: (f"=SUMPRODUCT({hrow('M On', 6)}-{rng('M On', r)},{hrow('M On', 16)},{hrow('M On', PR['pa'])})" if j == 0 else
                  f"=SUMPRODUCT({rng('M On', r - 1)}-{rng('M On', r)},{hrow('M On', 16)},{hrow('M On', PR['pa'])})"),
-            18: f"=M{r}-N{r}-O{r}-P{r}-Q{r}", 19: f"=IF(A{r}=0,-{IA['price']},0)", 20: f"=R{r}+S{r}",
-            21: f"=SUM({rng('M Net', r)})-R{r}", 22: f"=1/(1+{IA['disc']})^((A{r}+0.5)/12)",
-            23: f"=T{r}" if j == 0 else f"=W{r - 1}+T{r}", 24: f"=INT(A{r}/12)+1"}
+            18: f"=M{pr}-N{pr}-O{pr}-P{pr}-Q{pr}", 19: f"=IF(A{pr}=0,-{IA['price']},0)", 20: f"=R{pr}+S{pr}",
+            21: f"=SUM({rng('M Net', r)})-R{pr}", 22: f"=1/(1+{IA['disc']})^((A{pr}+0.5)/12)",
+            23: f"=T{pr}" if j == 0 else f"=W{pr - 1}+T{pr}", 24: f"=INT(A{pr}/12)+1"}
         if j == 0:   # closing adjustments (Wells 'Closing' columns): prior-period amounts and capex owed land in month 0
             cells[10] += f"+{WS('pp_orev')}"; cells[11] += f"+{WS('pp_grev')}"; cells[12] += f"+{WS('pp_nrev')}"
             cells[14] += f"-{WS('pp_orev')}-{WS('pp_grev')}-{WS('pp_nrev')}+{WS('pp_tax')}"
             cells[15] += f"+{WS('pp_ded')}"; cells[16] += f"+{WS('pp_loe')}"
             cells[17] += f"+SUMPRODUCT(Wells!${WL['active']}${W0}:${WL['active']}${W0 + NW - 1},N(+Wells!${WL['cap_owe']}${W0}:${WL['cap_owe']}${W0 + NW - 1}))"
         for c, v in cells.items():
-            x = p.cell(r, c, v)
+            x = p.cell(pr, c, v)
             x.number_format = {2: "mmm-yy", 3: '"$"0.00', 4: '"$"0.000', 22: "0.0000", 24: "0", 1: "0"}.get(c, "#,##0")
-    p.freeze_panes = f"C{M0}"
-    tot = M0 - 3
+    p.freeze_panes = f"C{P0}"
+    tot = P0 - 2
     p.cell(tot, 2, "Total").font = BOLD
     for c in list(range(5, 22)) + [23]:
         if c in (22, 23):
             continue
-        x = p.cell(tot, c, f"=SUM({L(c)}{M0}:{L(c)}{M1})"); x.font = BOLD; x.number_format = "#,##0"
+        x = p.cell(tot, c, f"=SUM({L(c)}{P0}:{L(c)}{P1})"); x.font = BOLD; x.number_format = "#,##0"
 
     # ------------------------------------------------------------ Fcst by Age
     fa = wb["Fcst by Age"]
@@ -673,14 +675,15 @@ def build(out):
     S["B5"] = "Price deck"; S["C5"] = "Strip"; S["C5"].font = Font(bold=True, color="0000FF"); S["C5"].fill = INP_FILL
     dv = DataValidation(type="list", formula1='"' + ",".join(DECKS) + '"'); S.add_data_validation(dv); dv.add("C5")
     S["D5"] = "Strip = NYMEX strip on the Prices tab; flat decks hold WTI / HH flat"
-    PK = lambda c: f"Package!${c}${M0}:${c}${M1}"
+    PK = lambda c: f"Package!${c}${P0}:${c}${P1}"
     tg = IA["tirr"]
     sub(S, 6, "Value", 2, 4); S["C6"] = "Value"; S["D6"] = "Basis"
     res = [
-        (7, "Asking / offered price", f"={IA['price']}", "$#,##0", "Inputs C11, paid in month 0"),
-        (8, "IRR at the asking price", f'=IF({IA["price"]}<=0,"n/a",IFERROR((1+IRR({PK("T")},0.02))^12-1,"n/a"))', "0.0%", "Monthly cash flows, annualized"),
-        (9, "MOIC at the asking price", f'=IF({IA["price"]}<=0,"n/a",SUMIF({PK("T")},">0")/-SUMIF({PK("T")},"<0"))', "0.00x", "Total inflows / total outflows"),
-        (10, "Payout (months from the effective date)", f'=IF({IA["price"]}<=0,"n/a",IF(MAX({PK("W")})<0,"never",COUNTIF({PK("W")},"<0")))', "0", "Months with cumulative net cash flow below zero"),
+        (7, "Price (Inputs C11, paid in month 0)", f"={IA['price']}", "$#,##0",
+         "The asking price; with no asking price, write_pdp.py sets it to the max price for the target IRR (C11)"),
+        (8, "IRR", f'=IF({IA["price"]}<=0,"n/a",IFERROR((1+IRR({PK("T")},0.02))^12-1,"n/a"))', "0.0%", "At the price in C7; monthly cash flows, annualized"),
+        (9, "MOIC", f'=IF({IA["price"]}<=0,"n/a",SUMIF({PK("T")},">0")/-SUMIF({PK("T")},"<0"))', "0.00x", "At the price in C7; total inflows / total outflows"),
+        (10, "Payout (months from the effective date, at the price in C7)", f'=IF({IA["price"]}<=0,"n/a",IF(MAX({PK("W")})<0,"never",COUNTIF({PK("W")},"<0")))', "0", "Months with cumulative net cash flow below zero"),
         (11, f'="Max price for a "&TEXT({tg},"0%")&" IRR"', f"=SUMPRODUCT({PK('R')}/(1+{tg})^({PK('A')}/12))", "$#,##0",
          "Operating cash flow discounted at the target IRR (monthly, month 0 undiscounted, incl. the month-0 closing adjustments in C17): paying this gives exactly the target IRR"),
         (12, "PV10 (operating cash flow, before the price)", f"=SUMPRODUCT({PK('R')},{PK('V')})", "$#,##0", "Mid-month discounting at Inputs C42"),
@@ -699,10 +702,10 @@ def build(out):
         (22, "Net reserves (MBOE, oil + wellhead gas at 6:1)", "=C19+C20/6", "#,##0.0", ""),
         (23, "Gross remaining oil / gas (MBO / MMcf)", f'=TEXT(SUM({PK("E")})/1000,"#,##0")&" / "&TEXT(SUM({PK("F")})/1000,"#,##0")', None, "8/8, economic wells"),
         (24, "Longest economic life (years)", f"=Wells!${WL['life']}${W0 + NW}/12", "0.0", ""),
-        (25, "Current net production (BOE/d, month 0)", f"=(Package!$G${M0}+Package!$H${M0}/6)/30.4", "#,##0.0", "Forecast for the effective month"),
+        (25, "Current net production (BOE/d, month 0)", f"=(Package!$G${P0}+Package!$H${P0}/6)/30.4", "#,##0.0", "Forecast for the effective month"),
         (26, "Asking price per flowing BOE/d", '=IF(OR(C7<=0,C25<=0),"n/a",C7/C25)', "$#,##0", ""),
         (27, "Max price per flowing BOE/d", '=IF(C25<=0,"n/a",C11/C25)', "$#,##0", ""),
-        (28, "Next-12-month operating cash flow", f"=SUM(Package!$R${M0}:$R${M0 + 11})-C17", "$#,##0", "Excludes the month-0 closing adjustments"),
+        (28, "Next-12-month operating cash flow", f"=SUM(Package!$R${P0}:$R${P0 + 11})-C17", "$#,##0", "Excludes the month-0 closing adjustments"),
         (29, "Asking price / NTM cash flow", '=IF(OR(C7<=0,C28<=0),"n/a",C7/C28)', "0.0x", ""),
         (30, "Max price / NTM cash flow", '=IF(C28<=0,"n/a",C11/C28)', "0.0x", ""),
         (31, "PV10 per net BOE", '=IF(C22<=0,"n/a",C12/(C22*1000))', '"$"0.00', ""),
@@ -722,7 +725,7 @@ def build(out):
     sub(S, 40, "Checks", 2, 4)
     notes_rng = lambda s: f"Wells!${WL[s + '_note']}${W0}:${WL[s + '_note']}${W0 + NW - 1}"
     res += [
-        (41, "Formula errors", f'=IF(SUMPRODUCT(--ISERROR(Package!$A${M0}:$X${M1}))+SUMPRODUCT(--ISERROR(\'M Net\'!${MCL0}${M0}:${MCL1}${M1}))'
+        (41, "Formula errors", f'=IF(SUMPRODUCT(--ISERROR(Package!$A${P0}:$X${P1}))+SUMPRODUCT(--ISERROR(\'M Net\'!${MCL0}${M0}:${MCL1}${M1}))'
                                 f'+SUMPRODUCT(--ISERROR(Wells!$B${W0}:${WL["close"]}${W0 + NW - 1}))=0,"OK","ERRORS")', None, ""),
         (42, "Package ties to the well cash flows", f'=IF(SUMPRODUCT(ABS({PK("U")}))<1,"OK","CHECK")', None, "Package column U"),
         (43, "Engine ties to the workbook (PV10)", '=IF(NOT(ISNUMBER(E43)),"not run",IF(ABS(E43-C12)<=MAX(1,0.001*ABS(C12)),"OK","RE-RUN"))', None,
@@ -736,9 +739,14 @@ def build(out):
         if fmt:
             x.number_format = fmt
         S.cell(r, 4, note).alignment = Alignment(wrap_text=True, vertical="top")
-    for r in (8, 11, 12, 45):
+    for r in (11, 12, 45):
         S.cell(r, 3).font = BOLD
     S["C11"].fill = INP_FILL
+    HL = PatternFill("solid", fgColor="E2EFDA")               # headline metrics: IRR and MOIC
+    for r in (8, 9):
+        S.cell(r, 2).font = Font(bold=True, size=13); S.cell(r, 3).font = Font(bold=True, size=13)
+        S.cell(r, 2).fill = HL; S.cell(r, 3).fill = HL
+        S.row_dimensions[r].height = 22
     S["E43"].number_format = "$#,##0"; S["E43"].fill = FIT_FILL
     # sensitivity grid (values written by write_pdp.py)
     sub(S, 47, "Sensitivities (pdp_engine.py, written by write_pdp.py at its run; Max price for the target IRR / PV10)", 2, 12)

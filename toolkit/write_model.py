@@ -187,7 +187,8 @@ if "Oil b " in _note and "Prior 10-mile" in _note:
     _note = _note[:_note.index("Oil b ")] + _fit + _note[_note.index("Prior 10-mile"):]
 elif "Oil b " not in _note:
     _note = _note + " " + _fit
-_note = _note.replace("Map at N2, plots at N40.", "Comp map and DSU detail pictures below the charts (N84 down).")
+_note = _note.replace("Map at N2, plots at N40.", "").replace("Comp map and DSU detail pictures below the charts (N84 down).", "")
+_note = _note.replace("  ", " ") + (" Comp map and well distances: Offset Map tab." if "Offset Map tab" not in _note else "")
 tc["B3"] = (_note + f" Multi-phase: oil and gas each fitted on their own production (no GOR): straight-line ramp to the peak"
              f" month (oil {pk + 1}, gas {pg + 1}; 1 = no ramp), then hyperbolic decline from the peak. Ramp start, qi, De fitted"
              f" together on all months; b from the 24+ month wells (oil {o['b']:.2f}, gas {g['b']:.2f}"

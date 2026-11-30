@@ -209,18 +209,9 @@ def add_to_workbook(wb, deal_dir, oil_tc, gas_tc, fit_apis, title_prefix, low_co
         if tc.column_dimensions[c].width in (None, 13.0):
             tc.column_dimensions[c].width = 14
 
-    first_run = tc["N1"].value != MARKER
-    keep = []
-    for im in tc._images:
-        a = im.anchor._from
-        if not first_run and (a.col, a.row) in ((13, 1), (13, 41)):
-            continue                                    # our charts from an earlier run
-        if first_run:
-            a.row += SHIFT;
-            if hasattr(im.anchor, "to") and im.anchor.to is not None:
-                im.anchor.to.row += SHIFT
-        keep.append(im)
-    tc._images = keep
+    # only our two charts stay on TypeCurve: comp maps live on the Offset Map tab (offset_map.py), so any older picture
+    # (e.g. the Sun 5899 comp map / DSU detail carried by the template) is dropped
+    tc._images = []
     for path, anc in zip(("tc_vs_offsets_oil.png", "tc_vs_offsets_gas.png"), ANCHORS):
         img = XLImage(os.path.join(deal_dir, path))   # native size, about 1,220 x 720 px (36 rows)
         tc.add_image(img, anc)

@@ -1,0 +1,23 @@
+{
+ "evaluated": "2026-11-30",
+ "deal": "Platform 53883 package (Papagiorgio PDP + Valiant 2-13 DUCs)",
+ "type": "Package (PDP + WI DUCs)",
+ "basin": "Permian (TX)",
+ "operator": "SM Energy / Double Eagle",
+ "model": "Platform 53883 Package Model.xlsx",
+ "components": [
+  "papagiorgio",
+  "valiant-2-13"
+ ],
+ "strip": "2026-11-27",
+ "max_for_20pct_irr": 376377.603437374,
+ "papagiorgio_max": 128186.194983582,
+ "valiant_max_premium": 248191.408453792,
+ "valiant_max_premium_pct": 0.904616343570864,
+ "payout_months": 41,
+ "peak_cash_out": 647342.834416,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": ""
+}

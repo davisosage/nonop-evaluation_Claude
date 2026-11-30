@@ -210,6 +210,5 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from Papagiorgio). No asking price; max premium for 20% IRR 90.5% of net capex ($248K on $274K net capex); fixed b 1.0 both streams 85.8%; b -0.3 80.8%; TC 80% 52.1%. Gas curve lowered (Davis 11/30): gas b 1.0 every zone (fitted b at the 2.0 cap), Wolfcamp A gas x0.82 to the offsets' P50 (was 89.8% max premium). Buyer pays all capex (none paid). Frac Mar-27, first sales Jul-27 (Davis). Amended laterals for 4201H / 4302H. 3 zone curves at 5 mi (58 / 63 / 58 wells). Strip = NYMEX settlements Nov 27, 2026 (prices/strip_2026-11-27.csv), flat after 2030 at the 2030 average.",
- "strip": "2026-11-27"
+ "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from Papagiorgio). No asking price; max premium for 20% IRR 90.5% of net capex ($248K on $274K net capex); fixed b 1.0 both streams 85.8%; b -0.3 80.8%; TC 80% 52.1%. Gas curve lowered (Davis 11/30): gas b 1.0 every zone (fitted b at the 2.0 cap), Wolfcamp A gas x0.82 to the offsets' P50 (was 89.8% max premium). Buyer pays all capex (none paid). Frac Mar-27, first sales Jul-27 (Davis). Amended laterals for 4201H / 4302H. 3 zone curves at 5 mi (58 / 63 / 58 wells). Strip = NYMEX settlements Nov 27, 2026 (prices/strip_2026-11-27.csv), flat after 2030 at the 2030 average."
 }

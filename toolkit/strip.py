@@ -73,6 +73,11 @@ def note(trade, last_y, flat):
             f"first listed contract use it. Flat decks follow the Summary dropdown.")
 
 
+def short_note(trade, last_y):
+    d = dt.date.fromisoformat(trade)
+    return f"NYMEX settlement strip, {d.strftime('%b')} {d.day}, {d.year}, held flat at the {last_y} average after {last_y}"
+
+
 def apply(model, path=None, out=None):
     path = path or latest()
     trade, strip = read(path)
@@ -88,6 +93,9 @@ def apply(model, path=None, out=None):
             P.cell(r, 4, round(w, 4)); P.cell(r, 5, round(h, 4))
             r += 1
         P["B3"] = note(trade, last_y, flat) + f" Row 0 = {m0} (Inputs C37)."
+        short = short_note(trade, last_y)
+        wb["Summary"]["D6"] = f'=IF(C6="Strip","{short}","Flat "&C6&" (oil / gas)")'
+        wb["Inputs"]["D38"] = short
         kind = f"Non-Op, month 0 = {m0}, {r - 6} months"
     else:                                                  # PDP: column B = calendar month, from the trade month
         m0 = trade[:7]
@@ -99,6 +107,7 @@ def apply(model, path=None, out=None):
             P.cell(r, 3, round(w, 4)); P.cell(r, 4, round(h, 4))
             r += 1
         P["B3"] = note(trade, last_y, flat) + " Extended flat to 600 months; the Package looks each month up by date."
+        wb["Summary"]["D5"] = f"Strip = {short_note(trade, last_y)} (Prices tab); flat decks hold WTI / HH flat"
         kind = f"PDP, from {m0}, {r - 6} months"
     wb.save(out or model)
     print(f"{os.path.basename(out or model)}: strip {trade} loaded ({kind}); flat after {last_y} at WTI {flat[0]:.2f} / HH {flat[1]:.3f}")

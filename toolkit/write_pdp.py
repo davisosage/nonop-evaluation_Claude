@@ -143,6 +143,13 @@ def main(deal_dir, out):
                       - float(CAP.get(f["api"], 0) or 0)) if w["active"] else 0.0
         pp_detail[f["api"]] = pp["months"]
     base = E.run(inp, wells, prices, "Strip")
+    asking = setup["price"]
+    if not asking or asking <= 0:          # no asking price: price = the max for the target IRR, so IRR / MOIC show
+        setup["price"] = inp["price"] = float(round(base["max_price"]))
+        ws[T.I["price"]] = setup["price"]
+        ws["D" + T.I["price"][1:]] = (f"No asking price: set to the max price for a {inp['tirr']:.0%} IRR on the strip (Summary C11) "
+                                      "by write_pdp.py. Type an offered price here to see its IRR / MOIC.")
+        base = E.run(inp, wells, prices, "Strip")
     S = wb["Summary"]
     S["E43"] = base["pv10"]
     for i, dk in enumerate(T.DECKS):
@@ -173,7 +180,7 @@ def main(deal_dir, out):
                basin=setup["basin"] if len(used) == 1 else "Multiple: " + ", ".join(used),
                operator=setup["operator"], effective=DEAL["effective"], model=os.path.basename(out),
                wells=[dict(api=f["api"], name=f["name"], zone=f["zone"]) for f in fit["wells"]],
-               asking_price=setup["price"], irr=base["irr"], moic=base["moic"], pv10=base["pv10"], npv10=base["pv10"] - setup["price"],
+               asking_price=asking, price_used=setup["price"], irr=base["irr"], moic=base["moic"], pv10=base["pv10"], npv10=base["pv10"] - setup["price"],
                max_for_20pct_irr=base["max_price"] if abs(inp["tirr"] - 0.2) < 1e-9 else None, max_price_target_irr=base["max_price"],
                net_oil_bbl=base["net_oil"], net_gas_mcf=base["net_gas"],
                closing=dict(revenue_from=rev_from, capex_owed=float(sum(CAP.values())) if CAP else 0.0,
