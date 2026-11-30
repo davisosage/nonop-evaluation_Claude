@@ -71,8 +71,8 @@
  ],
  "enverus_eurs_supplied": false,
  "oil": {
-  "qi": 671.7151448259469,
-  "De": 0.8157765084124166,
+  "qi": 638.1293875846495,
+  "De": 0.78,
   "b": 0.8,
   "b_fitted": 0.8,
   "b_pinned": false,
@@ -88,11 +88,14 @@
   "peak_month": 4,
   "ramp_start": 0.7541315547781222,
   "b_fit_peak_month_long": 1,
+  "qi_fitted": 671.7151448259469,
+  "De_fitted": 0.8157765084124166,
+  "shape_override": "peak x0.95, De 0.78 (deal_data, Davis)",
   "b_source": "b fitted on the 56 24+ month wells of the 10-mile set (2 in the 11-well fit set)",
   "b_fitted_own_set": 0.8062421827678047,
   "b_fixed_sensitivity": null,
-  "eur": 290258.2581704912,
-  "eur_unguarded": 290258.2581704912
+  "eur": 316259.1281862755,
+  "eur_unguarded": 316259.1281862755
  },
  "gas": {
   "qi": 574.3467443455474,
@@ -120,12 +123,12 @@
   "eur_unguarded": 291908.34548387193
  },
  "enverus": {
-  "oil_median": 290258.2581704912,
+  "oil_median": 316259.1281862755,
   "gas_median": 291908.34548387193,
   "oil_p90_p50_p10": [
-   290.2582581704912,
-   290.2582581704912,
-   290.2582581704912
+   316.25912818627546,
+   316.25912818627546,
+   316.25912818627546
   ],
   "gas_p90_p50_p10": [
    0.29190834548387196,

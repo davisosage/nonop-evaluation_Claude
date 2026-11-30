@@ -107,6 +107,9 @@ offsets={api: (shl_lat, shl_lon, bhl_lat, bhl_lon, operator)}, excluded={api: (n
 `GAS_B` / `OIL_B` in deal_data.py set b for every curve of that deal (qi / De still fitted); `ZONES[z]["gas_mult"]` /
 `["oil_mult"]` scale one zone's curve and the mean it is fitted on (e.g. a mean pulled up by a few gassy wells, brought to the
 offsets' P50). Both are recorded in tc_zones.json and flow through the sensitivities. Example: `deals/valiant-2-13`.
+`OIL_PEAK_MULT` / `OIL_DE` (and `GAS_PEAK_MULT` / `GAS_DE`) reshape the deal's base curve after the fit: peak rate x mult (the
+ramp scales with it) and the first-year effective decline from the peak set to the value given; b, the peak month and the ramp
+start are kept. The 10-mile comparison curve and the b sensitivities stay fitted on the offsets. Example: `deals/groves-fed-5892`.
 
 ## Price strip (every evaluation, the day it is requested)
 Read the NYMEX settlements in Chrome (Claude in Chrome): CME Group's Light Sweet Crude and Henry Hub settlements pages, LOAD

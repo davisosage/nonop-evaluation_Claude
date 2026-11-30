@@ -46,6 +46,10 @@ ZONES = {}                       # optional: multi-zone fit sets (see above)
 DAYS, FIT_SET_10MI = {}, []      # optional: producing days by month {api: [days]}; 10-mile fit set [apis]
 B_SET = []                       # optional: b donor wells [apis] (same formation, 24+ months) for young plays; see main()
 OIL_B_DEAL = GAS_B_DEAL = None   # optional deal_data OIL_B / GAS_B: b set for this deal when Davis asks (qi / De still fitted)
+SHAPE = {}                       # optional deal_data OIL_PEAK_MULT / OIL_DE / GAS_PEAK_MULT / GAS_DE: curve shape set when Davis
+                                 # asks (peak rate x mult with the ramp scaled with it; De = first-year effective decline from
+                                 # the peak); applied after the fit to the deal's base curve (TypeCurve tab);
+                                 # the 10-mile curve and write_model's b sensitivities stay fitted on the offsets
 # optional ZONES[z]["gas_mult"] / ["oil_mult"]: scales that zone's curve (and the mean it is fitted on) when Davis asks, e.g. to
 # bring a mean-based curve down to the offsets' P50; recorded in tc_zones.json
 SERIES, ORIG_LEN = {}, {}        # offsets normalized to the 10,000 ft basis for the set being built; cleaned months reported
@@ -65,6 +69,9 @@ def load_deal(deal_dir):
     B_SET = list(getattr(dd, "B_SET", None) or [])
     OIL_B_DEAL, GAS_B_DEAL = getattr(dd, "OIL_B", None), getattr(dd, "GAS_B", None)
     WEIGHTS = dict(getattr(dd, "WEIGHTS", {}) or {})     # api -> weight in the monthly mean (default 1)
+    SHAPE.clear()
+    SHAPE.update({k: float(getattr(dd, k)) for k in ("OIL_PEAK_MULT", "OIL_DE", "GAS_PEAK_MULT", "GAS_DE")
+                  if getattr(dd, k, None) is not None})
     if len(ZONES) > 6:
         raise SystemExit("ZONES: the template holds 6 zone curves at most")
 
@@ -265,7 +272,7 @@ def long_count(apis):
     return sum(1 for a in apis if len(clean(*WELLS[a][3:5], DAYS.get(a), WELLS[a][2])[0]) >= 24)
 
 
-def build_set(apis, b_borrow=None):
+def build_set(apis, b_borrow=None, shape=True):
     """Full type-curve build for one fit set. Returns (base_o, base_g, env_o_curve, env_g_curve, summary).
     b_borrow = (oil b, gas b, note): b fitted on another set's 24+ month wells (the same zone's 10-mile set), used when
     this set has fewer than MIN_LONG_WELLS wells with 24+ months. Still fitted from production, never hard-coded."""
@@ -282,6 +289,16 @@ def build_set(apis, b_borrow=None):
     bo, bg = pick(OIL_B_FIXED, OIL_B_DEAL, 0), pick(GAS_B_FIXED, GAS_B_DEAL, 1)
     oil_r, PO = stream_fit(0, apis, series, long_wells, oil, bo)
     gas_r, PG = stream_fit(1, apis, series, long_wells, gas, bg)
+    if SHAPE and shape:                # deal-level shape overrides (Davis): peak x mult, De set; b, peak month, ramp start kept
+        def reshape(c, P_, k):
+            m, de = SHAPE.get(f"{k}_PEAK_MULT", 1.0), SHAPE.get(f"{k}_DE")
+            if m == 1.0 and de is None:
+                return c
+            P_["qi_fitted"], P_["De_fitted"] = P_["qi"], P_["De"]
+            P_["qi"], P_["De"] = P_["qi"] * m, (de if de is not None else P_["De"])
+            P_["shape_override"] = f"peak x{m:g}" + (f", De {de:g}" if de is not None else "") + " (deal_data, Davis)"
+            return multiphase(P_["qi"], P_["De"], P_["b"], P_["peak_month"] - 1, P_["ramp_start"])
+        oil_r = reshape(oil_r, PO, "OIL"); gas_r = reshape(gas_r, PG, "GAS")
     for P_, fixed, deal in ((PO, OIL_B_FIXED, OIL_B_DEAL), (PG, GAS_B_FIXED, GAS_B_DEAL)):
         if fixed is None and deal is not None:
             P_["b_source"] = f"b set to {deal:g} for this deal (deal_data); qi / De fitted"; P_["b_pinned"] = False
@@ -364,7 +381,7 @@ def build_zones():
                    low_confidence=len(fit) < MIN_FIT_WELLS, **{kk: s[kk] for kk in ZONE_KEYS})
         t_o = t_g = np.zeros(N)
         if len(fit) < MIN_FIT_WELLS and z.get("fit_10mi"):
-            t_o, t_g, _, _, t = build_set(list(z["fit_10mi"]))
+            t_o, t_g, _, _, t = build_set(list(z["fit_10mi"]), shape=False)
             rec["ten_mile"] = {kk: t[kk] for kk in ZONE_KEYS}
         zs.append(rec)
         cols += [o, g]; cols10 += [t_o, t_g]; hdr += [f"z{k + 1}_oil", f"z{k + 1}_gas"]; hdr10 += [f"z{k + 1}_oil", f"z{k + 1}_gas"]
@@ -404,7 +421,7 @@ def main():
     _b5 = {a: OFFSETS_BASIS[a] for a in FIT_SET}
     out["days_used"] = sorted(a for a in FIT_SET if DAYS.get(a))
     if len(FIT_SET) < MIN_FIT_WELLS and FIT_SET_10MI:
-        t_o, t_g, _, _, t = build_set(FIT_SET_10MI)
+        t_o, t_g, _, _, t = build_set(FIT_SET_10MI, shape=False)
         OFFSETS_BASIS.update(_b5)                  # the 5-mile wells keep their 5-mile-fit view on the charts
         out["ten_mile"] = {k: t[k] for k in ("wells", "lateral", "long_wells", "months_in_mean", "oil", "gas", "enverus", "guardrail",
                                              "fit_vs_median", "mean_oil", "mean_gas", "fit_set")}

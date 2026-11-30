@@ -101,7 +101,7 @@ notes = [
     "- Timing: closing Dec-26, completion Apr-27, first sales May-27 (ASSUMPTION); Chord's 30-day election runs from delivery",
     "- Williston basin defaults for pricing, costs and taxes; no Chord JIBs or check stubs for this unit seen",
     f"- Type curve: 5-mile set of {FIT_N} wells incl. Chord's Craig 3B-6B with 2-3 months (LOW CONFIDENCE); oil b 0.8 per "
-    "Davis (10-mile set fits 0.34); ramp to a month-4 peak",
+    "Davis (10-mile set fits 0.34); ramp to a month-4 peak; oil peak x0.95 and De 0.78 (fitted 0.82) per Davis",
 ]
 for k in range(8):
     S[f"B{79 + k}"] = notes[k] if k < len(notes) else None
@@ -115,7 +115,8 @@ T["B3"] = (f"Comp standard (Nov 2026). Enverus Developer API (Enverus connector)
            f"surveys): {FIT_N} wells (Chord Craig 3B-6B and Rystedt 5892 31-28 2B, 4-mile, 4.1-4.2 mi; Phoenix Pladson 33-28-21 #1H/#3H and 4-9 #2H/#3H, 4.2-4.5 mi; Silver Hill NM 158-92-18-19 2MBH/10MBH, "
            f"4.6-4.8 mi): LOW CONFIDENCE. Oil b 0.8 per Davis (the 5-mile set's own 24+ month fit; the 10-mile set gave 0.34); "
            f"gas b fitted on the 24+ month wells of the 10-mile set ({FIT10_N} wells; also the dashed 10-mile comparison curve). "
-           "Both streams ramp from month 1 to a month-4 peak (Chord's Craig wells still rising). Other 2026 wells are checks only. Offset-frac shut-in months removed (deal_data.py); partial first months scaled on "
+           "Both streams ramp from month 1 to a month-4 peak (Chord's Craig wells still rising). Oil shape per Davis: peak x0.95 "
+           "(20.4k -> 19.4k bbl / 10k ft; offsets' mean 19.6k) and first-year decline from the peak 0.78 (fitted 0.82). Other 2026 wells are checks only. Offset-frac shut-in months removed (deal_data.py); partial first months scaled on "
            "ProducingDays. Enverus EUR fields are blank on this subscription, so the guardrail is off.")
 wb.save(f)
 print("filled", f, f"net capex ${NET:,.0f}")
