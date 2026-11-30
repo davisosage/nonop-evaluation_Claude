@@ -33,6 +33,7 @@ L = ["# Enverus monthly production (gross 8/8) and ProducingDays, pulled 2026-11
      "# (Lat40 development drawing on the PLSS grid): 40.6533, -104.7075.",
      "# Offsets: horizontal, Enverus NIOBRARA A / B / C (zone Niobrara) or CODELL (zone Codell), lateral midpoint within 5 mi, lateral",
      "# >= 5,000 ft, first production 2020-01 to 2025-10 (12+ months by 2026-09), proppant >= 1,100 lb/ft (modern design).",
+     "# Exception (Davis 2026-11-30): Prairie's Simpson 36 pad (first production Dec-25, 10 months) is included.",
      "# Excluded inside 5 mi: " + ex + ".",
      "# api: (well, lateral_ft, first_month, oil_bbl[], gas_mcf[], zone, distance_mi, operator, proppant_lb_ft)", "WELLS = {"]
 DAYS = {}; last = []
@@ -42,6 +43,8 @@ for a in sorted(set(sel["ten"]["Codell"]) | set(sel["ten"]["Niobrara"]) & set(pr
     L.append(f'"{a}": ({r["WellName"]!r}, {float(r["LateralLength_FT"])}, "{first}", {o}, {g}, {r["ENVInterval"]!r}, '
              f'{float(r["DistanceMi"])}, {r["ENVOperator"]!r}, {round(float(r["ProppantIntensity_LBSPerFT"]))}),')
 nio, cod = sel["zones"]["Niobrara"], sel["zones"]["Codell"]
+WEIGHTED = {a for a in set(nio) | set(sel["ten"]["Codell"]) if a in hdr and (
+    (hdr[a]["WellName"].startswith("RUSCH") and "W4" in hdr[a]["WellName"]) or hdr[a]["WellName"].startswith("SIMPSON 36-"))}
 c10 = [a for a in sel["ten"]["Codell"] if a in prod]
 L += ["}", 'LAST_MONTH = "2026-09"', "",
       "ENV_EUR = {}   # Enverus EUR fields return blank on this subscription; guardrail off", "",
@@ -52,7 +55,13 @@ L += ["}", 'LAST_MONTH = "2026-09"', "",
       "ZONES = {",
       f'  "Niobrara": dict(radius="5 mi", note="Niobrara A / B / C combined (no bench split in the filing)", fit={nio}, fit_10mi=[]),',
       f'  "Codell": dict(radius="5 mi", note="", fit={cod}, fit_10mi={c10}),',
-      "}", "", "# Enverus ProducingDays by month (production dataset); build_tc.py scales a partial first month",
+      "}", "",
+      "# Weights in the monthly mean (Davis 2026-11-30: put more weight on Prairie's newest design). The Rusch W-series pad",
+      "# (first production Sep-25) and the Simpson 36 pad (Dec-25) count as two wells each; every other offset counts as one.",
+      "# They are 10-13 months old, so the weight moves the early months and the level of the curve; b still comes from the",
+      "# 24+ month wells.",
+      "WEIGHTS = {" + ", ".join(f'"{a}": 2.0' for a in sorted(WEIGHTED)) + "}", "",
+      "# Enverus ProducingDays by month (production dataset); build_tc.py scales a partial first month",
       "DAYS = {" + ", ".join(f'"{a}": {d}' for a, d in DAYS.items()) + "}"]
 open(os.path.join(H, "deal_data.py"), "w").write("\n".join(L) + "\n")
 

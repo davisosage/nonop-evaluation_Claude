@@ -8,6 +8,9 @@ t = json.load(open(os.path.join(H, "raw", "offsets_10mi_raw.json")))[0]["text"].
 R = [r for r in csv.DictReader(io.StringIO(t)) if r.get("DistanceMi")]
 ZONE = {"NIOBRARA A": "Niobrara", "NIOBRARA B": "Niobrara", "NIOBRARA C": "Niobrara", "CODELL": "Codell"}
 LAST_OK = "2025-10"            # 12+ months by the last reported month (set after the production pull)
+# Davis 2026-11-30: include Prairie's Simpson 36 pad (first production Dec-25, 10 months by 2026-09) despite the 12-month rule;
+# Simpson 36-1H (2019, 4,046 ft) stays out.
+INCLUDE_YOUNG = {"0512348071", "0512348069", "0512348074", "0512348066", "0512348073", "0512348067"}
 sel = {z: [] for z in ("Niobrara", "Codell")}; ten = {z: [] for z in sel}; exc = []; hdr = {}
 for r in R:
     a = r["API_UWI"].replace("-", ""); d = float(r["DistanceMi"])
@@ -18,7 +21,7 @@ for r in R:
     elif fp < "2020-01": why = f"first prod {fp} (pre-2020 design)"
     elif not pp: why = "no completion data"
     elif pp < 1100: why = f"proppant {pp:.0f} lb/ft (legacy design)"
-    elif fp > LAST_OK: why = f"first prod {fp} (<12 months)"
+    elif fp > LAST_OK and a not in INCLUDE_YOUNG: why = f"first prod {fp} (<12 months)"
     z = ZONE[r["ENVInterval"]]
     if why:
         if d <= 5: exc.append((a, r["WellName"], z, why))

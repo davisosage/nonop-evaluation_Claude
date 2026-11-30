@@ -17,9 +17,11 @@ wb = openpyxl.load_workbook(f)
 D = dt.datetime
 UNIT_NRI = 0.0032512 / 100         # Davis: 0.0032512% (percent form) = 0.000032512
 TITLE = "Tetris DSU: 42 planned Niobrara / Codell wells (Prairie Operating; Weld Co CO), minerals"
-FP = {1: D(2027, 10, 1), 2: D(2028, 10, 1)}        # first production by drilling occupation
-CP = {1: D(2027, 7, 1), 2: D(2028, 7, 1)}          # completions
-SP = {1: D(2027, 5, 1), 2: D(2028, 5, 1)}          # drilling
+# Davis 2026-11-30: first production Jan-2029 for every well (both occupations); completion and drilling set 3 and 6 months
+# before it (no capex in a minerals deal, so only first production moves the cash flow)
+FP = {1: D(2029, 1, 1), 2: D(2029, 1, 1)}          # first production
+CP = {1: D(2028, 10, 1), 2: D(2028, 10, 1)}        # completions
+SP = {1: D(2028, 7, 1), 2: D(2028, 7, 1)}          # drilling
 G = collections.OrderedDict()
 for w in LAYOUT:
     G.setdefault((w["pad"], w["leg"], w["zone"], w["occ"]), []).append(w)
@@ -42,9 +44,9 @@ for k, key in enumerate(ORDER):
     legname = "" if leg == "N-S" else f" {leg.lower()}"
     nm = f"{pad}{legname} {zone}, occupation {occ} ({n} wells)"
     note = (f"{n} planned wells, {zone} ({DESC[leg]}). Lateral {ws[0]['lat_ft']:,} ft (section lines less setbacks, ASSUMPTION; "
-            f"no permits yet). Unit NRI 0.0032512% per well (Davis); Well TC factor = {n} (well count). Occupation {occ} per the "
-            f"ECMC application: drill {SP[occ]:%b-%y}, complete {CP[occ]:%b-%y}, first production {FP[occ]:%b-%y} (which wells "
-            f"fall in which occupation is an ASSUMPTION; the filing gives pad counts only).")
+            f"no permits yet). Unit NRI 0.0032512% per well (Davis); Well TC factor = {n} (well count). First production "
+            f"{FP[occ]:%b-%y} for every well (Davis, 11/30; the ECMC application shows Q4-27 for occupation 1 and Q4-28 for "
+            f"occupation 2). Occupation {occ} grouping is an ASSUMPTION; the filing gives pad counts only.")
     vals = dict(C=nm, D=f"Planned ({ws[0]['id']}-{ws[-1]['id']})", E=ws[0]["lat_ft"], F=0, G=0.8, I=0, J=0, K=0, N=SP[occ],
                 O=CP[occ], P=FP[occ], R=n, S="Planned", T=note, U=UNIT_NRI, X=zone)
     for col, v in vals.items():
@@ -68,8 +70,8 @@ I["B11"] = "Type curve multiplier (100% = 5-mile zone curves, modern completions
 I["B13"] = "Type curve (1 = 5-mile zone curves, 2 = Enverus fit-set P50 on our shape)"
 I["D12"] = ("Default child haircut, 0% (fund standard). Tetris is a new 42-well unit; nearest producing wells are Prairie's Simpson 36 "
             "pad (1.3-1.7 mi, first produced Dec-25). Override here or per row (Wells column Q)")
-I["D13"] = ("Base = 1: Niobrara (TypeCurve tab, A / B / C combined, 41 wells inside 5 mi) and Codell ('Zone Curves', 14 wells, "
-            "LOW CONFIDENCE, 10-mile comparison 58 wells). Enverus EUR fields are blank on this subscription, so 2 = base")
+I["D13"] = ("Base = 1: Niobrara (TypeCurve tab, A / B / C combined, 44 wells inside 5 mi) and Codell ('Zone Curves', 17 wells); "
+            "Rusch W-series and Simpson 36 weighted 2x. Enverus EUR fields are blank on this subscription, so 2 = base")
 
 S = wb["Summary"]
 S["B2"] = TITLE + ": Buy or Not"
@@ -83,16 +85,16 @@ S["B78"] = "Confirm with the seller and Prairie Operating"
 notes = [
     "- Asking price: none given; Inputs C20 = the max purchase price for a 20% IRR at the strip",
     "- Unit NRI 0.0032512% applied to all 42 wells as given (one 5,767-acre DSU); confirm it is the unit-wide royalty and not a tract NRI",
-    "- Timing: two occupations per the ECMC application (first production Q4-27 and, ASSUMED, Q4-28); OGDP not yet approved and the "
-    "schedule depends on permits and rig availability. Half the wells are assumed in each occupation",
+    "- Timing: first production Jan-29 for all 42 wells (Davis); the ECMC application shows Q4-27 / Q4-28 by occupation, and the "
+    "OGDP is not yet approved",
     "- Well layout: zone split by pad from the filing; laterals (10,260 / 10,410 / 15,690 ft) and which wells sit in each occupation "
     "are assumptions from the Lat40 drawing; no Form 2 permits in Enverus yet",
     "- Royalty deducts: modeled cost-free (gross proceeds less taxes); Colorado leases can bear post-production costs, check the lease",
-    "- Type curves: Niobrara benches A / B / C combined (the filing gives no split); Codell 5-mile set is 14 wells (low confidence)",
+    "- Type curves: Niobrara benches A / B / C combined (the filing gives no split); Simpson 36 (10 months) included and the Rusch "
+    "W-series / Simpson wells weighted 2x (Davis); the weight lowers years 1-5 but they are too young to move the 30-year EUR",
     "- Gas / NGL netback, CO severance and ad valorem: DJ basin defaults, not checked against Prairie check stubs",
-    "- Downside: Prairie's newest wells (Rusch pad, 2025) run ~20% (Niobrara) / ~40% (Codell) below the fit sets on 12-month oil "
-    "(partly offset-frac downtime in Mar-Apr 2026); on curves cut that much the max price for 20% is ~$6,400. Codell on its "
-    "10-mile curve: ~$9,400",
+    "- Downside: the Rusch W-series and Simpson 36 wells run ~16% (Niobrara) / ~25% (Codell) below the weighted curves on 9-month "
+    "oil (Rusch partly offset-frac downtime in Mar-Apr 2026); on curves cut that much for life the max price for 20% is ~$5,800",
 ]
 for k in range(10):
     S[f"B{79 + k}"] = notes[k] if k < len(notes) else None
@@ -100,10 +102,10 @@ for k in range(10):
 T = wb["TypeCurve"]
 T["B2"] = "Niobrara Type Curve per 10,000 ft lateral (zone 1, benches A / B / C combined; gross 8/8; oil bbl/month, gas Mcf/month)"
 T["B3"] = ("Comp standard (Nov 30, 2026). Enverus Developer API (Enverus connector): Niobrara A / B / C horizontals, lateral midpoint "
-           "within 5 mi of the Tetris DSU centroid (40.6533, -104.7075), lateral >= 5,000 ft, first production 2020-01 to 2025-10, "
-           "proppant >= 1,100 lb/ft: 41 wells, all Prairie Operating (Topaz / Ruby 2023, Rusch 2025, East Ault 2021). Excluded: "
-           "Simpson 36 pad (first production Dec-25, under 12 months), Chevron Reeman (750 lb/ft), Topaz East 17 / West 9 (no "
-           "completion data), Simpson 36-1H (4,046 ft). Codell curve on 'Zone Curves'.")
+           "within 5 mi of the Tetris DSU centroid (40.6533, -104.7075), lateral >= 5,000 ft, first production 2020-01 to 2025-12, "
+           "proppant >= 1,100 lb/ft: 44 wells, all Prairie Operating (Topaz / Ruby 2023, Rusch 2025, Simpson 36 Dec-25, East Ault "
+           "2021). Rusch W-series and Simpson 36 wells weighted 2x in the monthly mean (Davis, 11/30). Excluded: Chevron Reeman "
+           "(750 lb/ft), Topaz East 17 / West 9 (no completion data), Simpson 36-1H (4,046 ft). Codell curve on 'Zone Curves'.")
 for sh in ("Comps", "5mi vs 10mi"):
     if sh in wb.sheetnames:
         del wb[sh]

@@ -22,7 +22,8 @@ Method (reverse-engineered from the model and its notes):
   * volumes per 10,000 ft of lateral (via the lateral rule above); month 1 = first producing month
   * a partial first month (oil < 50% of month 2) is dropped for both streams; a partial last reported month
     (oil < 50% of the month before) is dropped
-  * arithmetic mean by month on production, months where at least half the fit set reports
+  * arithmetic mean by month on production, months where at least half the fit set reports (optional per-well
+    weights: WEIGHTS = {api: w} in deal_data.py, default 1)
   * multi-phase: if the mean rises after month 1 (peak in months 2-6 at least 10% above month 1),
     months before the peak are a straight-line ramp ending at the peak, and the decline starts at the
     peak (t = 0 at peak). Ramp start, qi and De (and b, for the b fit) are fitted together on all months.
@@ -52,7 +53,7 @@ MIN_FIT_WELLS = 15               # below this the 5-mile curve is low confidence
 
 
 def load_deal(deal_dir):
-    global WELLS, FIT_SET, ENV_EUR, DEAL_DIR, DAYS, FIT_SET_10MI, ZONES, B_SET, OIL_B_DEAL, GAS_B_DEAL
+    global WELLS, FIT_SET, ENV_EUR, DEAL_DIR, DAYS, FIT_SET_10MI, ZONES, B_SET, OIL_B_DEAL, GAS_B_DEAL, WEIGHTS
     spec = importlib.util.spec_from_file_location("deal_data", os.path.join(deal_dir, "deal_data.py"))
     dd = importlib.util.module_from_spec(spec); spec.loader.exec_module(dd)
     ZONES = dict(getattr(dd, "ZONES", {}) or {})
@@ -63,6 +64,7 @@ def load_deal(deal_dir):
     FIT_SET_10MI = list(getattr(dd, "FIT_SET_10MI", None) or z1.get("fit_10mi", []))
     B_SET = list(getattr(dd, "B_SET", None) or [])
     OIL_B_DEAL, GAS_B_DEAL = getattr(dd, "OIL_B", None), getattr(dd, "GAS_B", None)
+    WEIGHTS = dict(getattr(dd, "WEIGHTS", {}) or {})     # api -> weight in the monthly mean (default 1)
     if len(ZONES) > 6:
         raise SystemExit("ZONES: the template holds 6 zone curves at most")
 
@@ -146,14 +148,20 @@ def to_basis(c, lref=LAT.BASIS):
     return LAT.scale_curve(c, lref, LAT.BASIS)[0]
 
 
+WEIGHTS = {}                       # deal_data.WEIGHTS: api -> weight in the monthly mean (e.g. 2 = counts as two wells)
+
+
 def mean_curve(apis):
+    """Monthly mean of the cleaned, lateral-normalized offsets; weighted by deal_data.WEIGHTS (default 1 per well).
+    The months kept still need at least half the wells (by count) reporting."""
     series = {a: SERIES[a] for a in apis}
     L = max(len(s[0]) for s in series.values())
     oil, gas, cnt = [], [], []
     for m in range(L):
-        vo = [s[0][m] for s in series.values() if len(s[0]) > m]
-        vg = [s[1][m] for s in series.values() if len(s[1]) > m]
-        oil.append(np.mean(vo)); gas.append(np.mean(vg)); cnt.append(len(vo))
+        rep = [a for a in apis if len(series[a][0]) > m]
+        w = [float(WEIGHTS.get(a, 1.0)) for a in rep]
+        oil.append(np.average([series[a][0][m] for a in rep], weights=w))
+        gas.append(np.average([series[a][1][m] for a in rep], weights=w)); cnt.append(len(rep))
     need = math.ceil(len(apis) / 2)
     keep = [m for m in range(L) if cnt[m] >= need]
     M = max(keep) + 1
