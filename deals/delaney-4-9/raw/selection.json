@@ -1,0 +1,246 @@
+{
+ "fit": [
+  "2508323430",
+  "2508323462",
+  "2508323461",
+  "2508323450",
+  "2508323451",
+  "2508323449",
+  "2508323460",
+  "2508323278",
+  "2508323452",
+  "2508323277",
+  "2508323453",
+  "2508323459",
+  "2508323454",
+  "2508323368",
+  "2508323369",
+  "2508323370",
+  "2508323371",
+  "2508323420",
+  "2508323421",
+  "2508323422",
+  "2508323383",
+  "2508323382",
+  "2508323381",
+  "2508323423",
+  "2508323425",
+  "2508323426",
+  "2508323352",
+  "2508323427",
+  "2508323471",
+  "2508323428",
+  "2508323472",
+  "2508323346",
+  "2508323359",
+  "2508323473",
+  "2508323360"
+ ],
+ "excluded": [
+  [
+   "2508323177",
+   "DELANEY FEDERAL 21-4 4-9H",
+   "old completion (2015, 396 lb/ft)"
+  ],
+  [
+   "2508323079",
+   "SUNDHEIM 44-8-3H",
+   "old completion (2013, 199 lb/ft)"
+  ],
+  [
+   "2508322933",
+   "KITTLESON 24-8TFH",
+   "1St Three Forks"
+  ],
+  [
+   "2508323113",
+   "ANVICK 21-3 3-10H",
+   "old completion (2013, 0 lb/ft)"
+  ],
+  [
+   "2508323431",
+   "ANVICK 31-3 3-10 B3H",
+   "lateral 4214 ft"
+  ],
+  [
+   "2508323432",
+   "ANVICK 41-3 3-10 B4H",
+   "lateral 2915 ft"
+  ],
+  [
+   "2508322958",
+   "IVERSON BROS 14-33H",
+   "old completion (2012, 0 lb/ft)"
+  ],
+  [
+   "2508323238",
+   "IVERSEN 34-32-4H",
+   "old completion (2014, 0 lb/ft)"
+  ],
+  [
+   "2508323055",
+   "CHRISTIANSEN 34-11-1H",
+   "old completion (2013, 0 lb/ft)"
+  ],
+  [
+   "2508322916",
+   "VERRENE 15-22 1TFH",
+   "1St Three Forks"
+  ],
+  [
+   "2508323159",
+   "CHRISTIANSEN 34-11-5H",
+   "old completion (2013, 1281 lb/ft)"
+  ],
+  [
+   "2508323101",
+   "SUNDHEIM 31-17-1H",
+   "old completion (2013, 187 lb/ft)"
+  ],
+  [
+   "2508322981",
+   "STILT FEDERAL 2658 42-22H",
+   "old completion (2013, 363 lb/ft)"
+  ],
+  [
+   "2508323160",
+   "CHRISTIANSEN 34-11-6H",
+   "old completion (2013, 0 lb/ft)"
+  ],
+  [
+   "2508323161",
+   "CHRISTIANSEN 34-11-7H",
+   "old completion (2013, 0 lb/ft)"
+  ],
+  [
+   "2508323372",
+   "TAYLOR 14-23 #5H",
+   "lateral 1701 ft"
+  ],
+  [
+   "2508322959",
+   "OTIS 2658 43-23H",
+   "old completion (2012, 371 lb/ft)"
+  ],
+  [
+   "2508323056",
+   "CHRISTIANSEN 34-12-1H",
+   "old completion (2013, 192 lb/ft)"
+  ],
+  [
+   "2508323140",
+   "IVERSEN BROS 31-1-1H",
+   "old completion (2013, 378 lb/ft)"
+  ],
+  [
+   "2508323223",
+   "CHRISTIANSEN 34-12-2H",
+   "old completion (2014, 0 lb/ft)"
+  ],
+  [
+   "2508323224",
+   "CHRISTIANSEN 34-12-3H",
+   "old completion (2014, 190 lb/ft)"
+  ],
+  [
+   "2508323225",
+   "CHRISTIANSEN 34-12-4H",
+   "old completion (2014, 426 lb/ft)"
+  ],
+  [
+   "2508322957",
+   "LOKI 2658 12-25H",
+   "old completion (2012, 377 lb/ft)"
+  ],
+  [
+   "2508323274",
+   "HUNTER 21-26-2H",
+   "old completion (2014, 0 lb/ft)"
+  ],
+  [
+   "2508323115",
+   "SUNDHEIM 31-2-1H",
+   "old completion (2013, 564 lb/ft)"
+  ],
+  [
+   "2508323141",
+   "SUNDHEIM 21-27-1H",
+   "old completion (2013, 551 lb/ft)"
+  ],
+  [
+   "2508323239",
+   "CARSON FEDERAL 2658 13-17H",
+   "old completion (2014, 830 lb/ft)"
+  ],
+  [
+   "2508323045",
+   "DIANNE FEDERAL 2658 42-22H",
+   "old completion (2013, 355 lb/ft)"
+  ],
+  [
+   "2508323214",
+   "SUNDHEIM 21-27-2H",
+   "old completion (2014, 1761 lb/ft)"
+  ],
+  [
+   "2508323179",
+   "BERRY 24-32-1H",
+   "old completion (2013, 387 lb/ft)"
+  ],
+  [
+   "2508323215",
+   "SUNDHEIM 21-27-3H",
+   "old completion (2014, 439 lb/ft)"
+  ],
+  [
+   "2508323216",
+   "SUNDHEIM 21-27-4H",
+   "old completion (2014, 374 lb/ft)"
+  ],
+  [
+   "2508323003",
+   "SHERRI 2658 43-9H",
+   "old completion (2012, 0 lb/ft)"
+  ],
+  [
+   "2508323317",
+   "PREWITT 21-25-2H",
+   "old completion (2015, 0 lb/ft)"
+  ],
+  [
+   "2508323258",
+   "HUNTER 21-26-1H",
+   "old completion (2014, 425 lb/ft)"
+  ],
+  [
+   "2508323275",
+   "HUNTER 21-26-3H",
+   "old completion (2014, 396 lb/ft)"
+  ],
+  [
+   "2508323093",
+   "SUNDHEIM FEDERAL 24-35-1H",
+   "old completion (2013, 218 lb/ft)"
+  ],
+  [
+   "2508322972",
+   "CARL FEDERAL 2658 43-23H",
+   "old completion (2012, 390 lb/ft)"
+  ],
+  [
+   "2508323276",
+   "HUNTER 21-26-4H",
+   "old completion (2014, 408 lb/ft)"
+  ],
+  [
+   "2508323353",
+   "MAYSON PHOENIX 17-20 #1H",
+   "lateral 3269 ft"
+  ],
+  [
+   "2508323318",
+   "PREWITT 21-25-1H",
+   "old completion (2015, 324 lb/ft)"
+  ]
+ ]
+}
