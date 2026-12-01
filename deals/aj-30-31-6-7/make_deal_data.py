@@ -162,7 +162,40 @@ def main():
     L.append("# Ferrari, Apollo 7H/8H, Turbodiesel 9H/10H: under 12 months), pre-2023 wells.")
     L.append("CLEANING_LOG = [")
     L += [f"  {x!r}," for x in log]
-    L.append("]")
+    L.append("]\n")
+    # Offset Map tab: Enverus SHL / BHL (raw/headers.csv). AJ wells are not in Enverus yet: SHL = the PK pad (SW4SW4
+    # 19-160N-97W, Enverus SHL of PK 30-31-6-7 1H-LL / PK 29-32 4H-LL), BHL latitude = PK 30-31-6-7 1H-LL's; BHL longitudes
+    # are ASSUMPTIONS placed at the quarter-quarter calls (SW4SW4 .. SE4SE4 Sec 7-159N) east of 1H-LL's BHL.
+    hdr = {}
+    for line in open(os.path.join(HERE, "raw", "headers.csv")):
+        if line.startswith("#") or not line.strip():
+            continue
+        a, sla, slo, bla, blo, op = line.strip().split(",", 5)
+        hdr[a] = (float(sla), float(slo), float(bla), float(blo), op)
+    subj = {"AJ-2H": ("AJ 30-31-6-7 2H", "Middle Bakken", 48.66125, -103.24270, 48.60488, -103.2538),
+            "AJ-3H": ("AJ 30-31-6-7 3H", "Middle Bakken", 48.66125, -103.24255, 48.60488, -103.2483),
+            "AJ-4H": ("AJ 30-31-6-7 4H", "Middle Bakken", 48.66125, -103.24240, 48.60488, -103.2428),
+            "AJ-5H": ("AJ 30-31-6-7 5H", "Middle Bakken", 48.66125, -103.24225, 48.60488, -103.2374)}
+    reasons = {"3302301518": ("NATE 27-34-3 2H", "5,894 ft lateral, 2,600 lb/ft test design"),
+               "3310505092": ("BRONSON 31X-14A", "2019 DUC (Chord)"),
+               "3310505923": ("ORBIT 24-13-12 #3TFH", "TF-named")}
+    young = {"3302301635": "GAIL ARNOLD 33-28-21 5H-LL", "3302301634": "GAIL ARNOLD 33-28-21 4H",
+             "3302301633": "GAIL ARNOLD 33-28-21 3H", "3302301632": "GAIL ARNOLD 33-28-21 2H",
+             "3302301631": "GAIL ARNOLD 33-28-21 1H", "3310506629": "BIG STONE 32-29-20 5H-LL",
+             "3310506628": "BIG STONE 32-29-20 4H", "3310506626": "BIG STONE 2H", "3310506627": "BIG STONE 32-29-20 3H",
+             "3310506625": "BIG STONE 32-29-20 1H", "3310506654": "APOLLO 18-7-6 #8H", "3310506653": "APOLLO 18-7-6 #7H",
+             "3310506655": "TURBODIESEL 19-30-31 #9H", "3310506656": "TURBODIESEL LE 19-30-31 #10H",
+             "3302301619": "WILDCAT HOLLOW S516HF", "3302301622": "WILDCAT HOLLOW S512HF",
+             "3310506688": "CHARLENE FERRARI 9-4 1H-LL", "3310506605": "CHARLENE FERRARI 9-4 2H"}
+    for a, nm in young.items():
+        reasons[a] = (nm, "under 12 months by Sep-26")
+    for a in CHECK:
+        reasons[a] = (META[a][0], "check only: 9-11 months by Sep-26")
+    MAP = dict(centroid=CENTROID, radius_mi=5, subject=subj,
+               offsets={a: hdr[a] for a in FIT_10},
+               excluded={a: (n, "Middle Bakken", w, *hdr[a][:4]) for a, (n, w) in reasons.items()})
+    L.append("# Offset Map tab (offset_map.py). AJ SHL = PK pad; BHL longitudes are assumptions (no AJ permits in Enverus yet).")
+    L.append("MAP = " + repr(MAP))
     open(os.path.join(HERE, "deal_data.py"), "w").write("\n".join(L) + "\n")
     print(len(META), "wells,", len(FIT), "fit 5 mi,", len(FIT_10), "fit 10 mi;", len(log), "shut-in months removed")
     print("\n".join(log))
