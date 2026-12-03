@@ -98,12 +98,12 @@
  "net_capex": 493980.089042692,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.21955388386262742,
- "moic": 1.4435126660770414,
- "npv10": 107372.24684379462,
- "payout_months": 29,
- "max_for_20pct_irr": 0.228440112320456,
- "summary_c7_solved_premium": 0.228440112320456,
+ "irr": 0.3828289896856829,
+ "moic": 1.7220165841441175,
+ "npv10": 235916.6541458873,
+ "payout_months": 19,
+ "max_for_20pct_irr": 0.44722080537506753,
+ "summary_c7_solved_premium": 0.44722080537506753,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 45,
@@ -119,6 +119,6 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "All four wells and the type curve modeled at 15,000 ft (Davis, Dec 3 2026; Enverus permits 16,594-17,135 ft); 3-mile offsets direct (DIRECT_BAND 2,500 ft), 2-mile offsets moved on the lateral rule. Williston LOE defaults: fixed $12,000/well/month, water $5.00/bbl. Gas b at the 2.0 cap.",
+ "notes": "All four wells and the type curve modeled at 15,000 ft (Davis, Dec 3 2026; Enverus permits 16,594-17,135 ft); 3-mile offsets direct (DIRECT_BAND 2,500 ft), 2-mile offsets moved on the lateral rule. Williston LOE defaults: fixed $12,000/well/month, water $2.60/bbl (LOE ~20% of revenue in years 1-3). Gas b at the 2.0 cap.",
  "strip": "2026-12-02"
 }
