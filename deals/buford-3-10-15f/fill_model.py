@@ -18,6 +18,7 @@ D = dt.datetime
 NAME, OP, ZONE = "Buford 3-10-15F 2H / 3H / 4H / 5H", "Devon Energy Williston", "Middle Bakken"
 TITLE = f"{NAME} (Kraken Oil & Gas IV WI; {OP}; {ZONE}, Williams & McKenzie Cos ND)"
 WI = 0.0124777                                # Kraken's estimated WI per Devon's ballots (0.01247770), 25.4625 net acres
+LAT15 = 15000                                 # Davis, Dec 3 2026: every well modeled at 15,000 ft (Enverus permits 16,594-17,135 ft)
 LNRI = 0.75                                   # 0.009358 NRI / 0.012478 WI (Davis's deal table, Dec 3 2026)
 COMP = 6604753.87                             # completion column, identical on all four AFEs (tangible $2,412,881.84)
 NET = {"2H": 130889, "3H": 121114, "4H": 120751, "5H": 121226}   # Davis's deal table (net AFE at Kraken's WI)
@@ -49,13 +50,13 @@ for k, (nm, api, lat, afe_no, bhl, gross) in enumerate(WELLS):
     r = 7 + k
     sfx = nm.split()[-1]
     drill = gross - COMP
-    note = (f"DSU Secs 3, 10 & 15 T152N-R104W; {ZONE}; Enverus permit lateral {lat:,} ft (3-mile; BHL {bhl}, Devon letter). "
+    note = (f"DSU Secs 3, 10 & 15 T152N-R104W; {ZONE}; modeled at 15,000 ft (Davis); Enverus permit lateral {lat:,} ft (3-mile; BHL {bhl}, Devon letter). "
             f"AFE {afe_no} ${gross:,.0f} gross" + (" (from the packet)" if sfx == "2H" else " (= Davis's net / WI; completion "
             "column identical to the 2H AFE, drilling = the rest)") + f": drilling ${drill:,.0f}, completion ${COMP:,.0f} "
             f"(incl. $2,412,882 tangible completion: production equipment, tanks, flowlines), so the facility column is 0. "
             f"WI {WI:.6%} (Kraken's estimated WI on Devon's ballot), lease NRI 75% (NRI {WI * LNRI:.6%}). Enverus spud "
             f"{SPUD[sfx]}. {TIMING}")
-    vals = dict(C=nm, D=api, E=lat, F=WI, G=LNRI, I=round(drill, 2), J=COMP, K=0,
+    vals = dict(C=nm, D=api, E=LAT15, F=WI, G=LNRI, I=round(drill, 2), J=COMP, K=0,
                 N=D(2026, 12, 1), O=D(2027, 3, 1), P=D(2027, 4, 1), S=f"Spud {SPUD[sfx]} (Enverus)", T=note)
     for col, v in vals.items():
         W[f"{col}{r}"] = v
@@ -80,8 +81,8 @@ I["C20"] = 0
 I["C21"] = None
 I["D12"] = ("Default child haircut, 0% (fund standard). The Buford DSU has no Middle Bakken producer inside it in Enverus; "
             "Kraken's Foster 4-9-16 wells (Aug 2025) offset it to the west. The 15% haircut case is on Summary")
-I["D13"] = (f"Base = 1: {ZONE} offsets inside 5 mi ({FIT_N} wells, 2022-2025 completions), fitted at the Buford 3-mile "
-            "lateral (3-mile offsets direct, 2- and 4-mile offsets moved on the lateral rule). Enverus EUR fields are blank "
+I["D13"] = (f"Base = 1: {ZONE} offsets inside 5 mi ({FIT_N} wells, 2022-2025 completions), fitted at 15,000 ft "
+            "(3-mile offsets direct, 2- and 4-mile offsets moved on the lateral rule). Enverus EUR fields are blank "
             "on this subscription, so 2 = base")
 I["D38"] = DECK
 I["C37"] = D(2026, 12, 1)
@@ -103,7 +104,7 @@ notes = [
     "- AFEs XX-178481-484.01 (9/14/26): 2H $10,489,841 (incl. pad, mob, road); 3H-5H from Davis's net table ($9.68-9.72MM); "
     "completion $6,604,754 each; overruns not modeled (Inputs C59)",
     "- Timing: closing and drilling capex Dec-26 (spud Oct 11-18, 2026), completion Mar-27, first sales Apr-27 (ASSUMPTION)",
-    "- Type curve fitted at the 3-mile Buford lateral (Davis, Dec 3 2026); gas b fits at the 2.0 cap (offsets' gas nearly flat "
+    "- Laterals: all wells and the type curve at 15,000 ft (Davis, Dec 3 2026; Enverus permits 16,594-17,135 ft); capex per the AFEs; gas b fits at the 2.0 cap (offsets' gas nearly flat "
     "for 2 years), see the b sensitivities",
     "- Price, cost and tax defaults are the Williston (ND) preset, not checked against Devon's JIBs",
 ]
@@ -116,8 +117,8 @@ ops = sorted({dd.WELLS[a][7].title() for a in dd.FIT_SET})
 T["B3"] = (f"5-mile radius comp standard. Enverus Developer API (Enverus connector): {ZONE} horizontals (ND and MT) whose "
            f"lateral midpoint is inside 5 mi of the Buford DSU centroid ({dd.MAP['centroid'][0]:.4f}, {dd.MAP['centroid'][1]:.4f}), "
            f"first production 2019-01..2025-09 (12+ months by Sep 2026), lateral >= 5,000 ft, >= 900 lb/ft: {FIT_N} wells "
-           f"({', '.join(ops)}). Fitted at the Buford average lateral (16,798 ft): the 31 3-mile offsets (14,343-17,347 ft) "
-           "are direct comparisons scaled per foot, the 14 2-mile / short offsets are moved to 16,798 ft on the lateral rule; "
+           f"({', '.join(ops)}). Fitted at 15,000 ft (Davis: model at 15,000 ft): the 31 3-mile offsets (14,343-17,347 ft) "
+           "are direct comparisons scaled per foot, the 14 2-mile / short offsets are moved to 15,000 ft on the lateral rule; "
            "the curve is then moved to this 10,000 ft basis. Partial first months scaled on ProducingDays. Enverus EUR fields "
            "are blank on this subscription, so the guardrail is off.")
 wb.save(f)

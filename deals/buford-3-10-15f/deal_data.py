@@ -57,9 +57,9 @@ LAST_MONTH = "2026-09"
 FIT_SET = ['3310506463', '3310506168', '3310506137', '3310506167', '3310506118', '3310506117', '3310505719', '3310505683', '3305309978', '3305309979', '3310506067', '3310505016', '3310505015', '3310506066', '3305310159', '3310506065', '3305310160', '3310506116', '3305310161', '2508522027', '2508522028', '3305310136', '3310505965', '3305310137', '2508323406', '3305310162', '3310505966', '2508323404', '3305310163', '2508323405', '2508323403', '2508323401', '3310506287', '3310506286', '3305310164', '2508323400', '3310506250', '3305310092', '3310506284', '3310505568', '3310505567', '3310505566', '3310506373', '3310506372', '3310506249']   # 45 wells, lateral midpoint within 5 mi of the DSU centroid
 
 # Fit basis (Davis, Dec 3 2026): the Buford wells are 3-mile laterals (16,594-17,135 ft), so 3-mile offsets are direct
-# comparisons: offsets within 2,500 ft of the Buford average lateral scale linearly (per-foot), 2- and 4-mile offsets are
+# comparisons: offsets within 2,500 ft of 15,000 ft scale linearly (per-foot), 2- and 4-mile offsets are
 # moved to it on the lateral rule; the fitted curve is then moved to the 10,000 ft basis for the workbook.
-MODEL_LATERAL = 16798   # average of the four Buford laterals (Enverus permits)
+MODEL_LATERAL = 15000   # 3-mile basis (Davis, Dec 3 2026: everything in the Buford model at 15,000 ft)
 DIRECT_BAND = 2500
 
 ENV_EUR = {}   # Enverus EUR fields return blank on this subscription; guardrail off
