@@ -17,6 +17,11 @@ The deal model, the scripts that fill it, and a record of every deal evaluated.
      (see `deals/loki-upton`), one entry per zone with its own fit set, in Enverus interval terms. Zone 1 (first) is the TypeCurve tab.
      Radius rule per zone: 5 mi; if fewer than 6 screened wells, widen to 10 / 15 / 20 mi until there are 6+ and record `radius` and a
      `note`; a 5-mile fit under 15 wells also lists `fit_10mi` for the comparison curve. Up to 6 zones.
+   - **Fit at the deal lateral** (Davis, Dec 2026): set `MODEL_LATERAL` (ft, e.g. the deal wells' average lateral) and
+     `DIRECT_BAND` (ft) in `deal_data.py` to build the curve at the deal wells' length instead of 10,000 ft. Offsets within
+     `DIRECT_BAND` of it are direct comparisons (scaled per foot only, e.g. 3-mile offsets for 3-mile wells); 2- and 4-mile
+     offsets are moved to it on the lateral rule. The fitted curve is then moved to the 10,000 ft basis for the workbook,
+     whose 'Lateral Curves' tab moves it back to each well. Example: `deals/buford-3-10-15f`.
 2. `cd toolkit && python3 build_tc.py ../deals/<deal-slug>`
    - If a fit set has fewer than 3 wells with 24+ months (young offsets), `build_tc.py` fits b on the 24+ month wells of the same
      zone's 10-mile set (`fit_10mi` / `FIT_SET_10MI`) and applies it to the 5-mile mean; the summary records `b_borrowed` and `b_source`. (multi-zone: also writes `tc_zones.json` and `tc_zone_curves*.csv`)

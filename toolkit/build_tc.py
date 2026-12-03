@@ -44,6 +44,11 @@ import lateral as LAT
 WELLS, FIT_SET, ENV_EUR, DEAL_DIR, OIL_B_FIXED, GAS_B_FIXED = {}, [], {}, ".", None, None
 ZONES = {}                       # optional: multi-zone fit sets (see above)
 DAYS, FIT_SET_10MI = {}, []      # optional: producing days by month {api: [days]}; 10-mile fit set [apis]
+MODEL_LATERAL = None             # optional deal_data MODEL_LATERAL (ft): fit the curve at the deal wells' lateral instead of
+                                 # 10,000 ft (Davis, Dec 2026: 3-mile offsets are direct comparisons for 3-mile wells), then
+                                 # move it to the 10,000 ft basis on the lateral rule for the workbook ('Lateral Curves' moves it back)
+DIRECT_BAND = None               # optional deal_data DIRECT_BAND (ft): offsets within this of MODEL_LATERAL scale linearly
+                                 # (direct comparisons, volumes x lateral ratio, no reshaping); others move on the lateral rule
 B_SET = []                       # optional: b donor wells [apis] (same formation, 24+ months) for young plays; see main()
 OIL_B_DEAL = GAS_B_DEAL = None   # optional deal_data OIL_B / GAS_B: b set for this deal when Davis asks (qi / De still fitted)
 SHAPE = {}                       # optional deal_data OIL_PEAK_MULT / OIL_DE / GAS_PEAK_MULT / GAS_DE: curve shape set when Davis
@@ -58,6 +63,7 @@ MIN_FIT_WELLS = 15               # below this the 5-mile curve is low confidence
 
 def load_deal(deal_dir):
     global WELLS, FIT_SET, ENV_EUR, DEAL_DIR, DAYS, FIT_SET_10MI, ZONES, B_SET, OIL_B_DEAL, GAS_B_DEAL, WEIGHTS
+    global MODEL_LATERAL, DIRECT_BAND
     spec = importlib.util.spec_from_file_location("deal_data", os.path.join(deal_dir, "deal_data.py"))
     dd = importlib.util.module_from_spec(spec); spec.loader.exec_module(dd)
     ZONES = dict(getattr(dd, "ZONES", {}) or {})
@@ -69,6 +75,7 @@ def load_deal(deal_dir):
     B_SET = list(getattr(dd, "B_SET", None) or [])
     OIL_B_DEAL, GAS_B_DEAL = getattr(dd, "OIL_B", None), getattr(dd, "GAS_B", None)
     WEIGHTS = dict(getattr(dd, "WEIGHTS", {}) or {})     # api -> weight in the monthly mean (default 1)
+    MODEL_LATERAL, DIRECT_BAND = getattr(dd, "MODEL_LATERAL", None), getattr(dd, "DIRECT_BAND", None)
     SHAPE.clear()
     SHAPE.update({k: float(getattr(dd, k)) for k in ("OIL_PEAK_MULT", "OIL_DE", "GAS_PEAK_MULT", "GAS_DE")
                   if getattr(dd, k, None) is not None})
@@ -137,7 +144,7 @@ def prepare_series(apis, lref, ref=None):
         name, lat, first, o, g = WELLS[a][:5]
         o, g = clean(o, g, DAYS.get(a), first)
         ORIG_LEN[a] = len(o)
-        if ref is None or abs(lref - lat) <= LAT.BAND:
+        if ref is None or abs(lref - lat) <= band():
             SERIES[a] = (o * lref / lat, g * lref / lat)
             continue
         out = []
@@ -147,6 +154,11 @@ def prepare_series(apis, lref, ref=None):
         n = min(len(out[0]), len(out[1]))
         SERIES[a] = (out[0][:n], out[1][:n]); shaped.append(a)
     return shaped
+
+
+def band():
+    """Linear (direct-comparison) band around the fit lateral: deal_data DIRECT_BAND when set, else the rule's band."""
+    return LAT.BAND if DIRECT_BAND is None else float(DIRECT_BAND)
 
 
 def to_basis(c, lref=LAT.BASIS):
@@ -276,9 +288,9 @@ def build_set(apis, b_borrow=None, shape=True):
     """Full type-curve build for one fit set. Returns (base_o, base_g, env_o_curve, env_g_curve, summary).
     b_borrow = (oil b, gas b, note): b fitted on another set's 24+ month wells (the same zone's 10-mile set), used when
     this set has fewer than MIN_LONG_WELLS wells with 24+ months. Still fitted from production, never hard-coded."""
-    lref = LAT.BASIS
+    lref = float(MODEL_LATERAL) if MODEL_LATERAL else LAT.BASIS
     shaped = prepare_series(apis, lref)
-    far = [a for a in apis if abs(WELLS[a][1] - lref) > LAT.BAND]
+    far = [a for a in apis if abs(WELLS[a][1] - lref) > band()]
     if far:                            # shaped moves depend on the curve: fit, re-move the far offsets, refit
         for _ in range(3):
             m_o, m_g = mean_curve(apis)[:2]
@@ -308,7 +320,13 @@ def build_set(apis, b_borrow=None, shape=True):
                                           bool(b_borrow[1] <= 0.051 or b_borrow[1] >= 1.999))
         PO["b_fitted_own_set"], PG["b_fitted_own_set"] = PO["b_fitted"], PG["b_fitted"]
         PO["b_fitted"], PG["b_fitted"] = b_borrow[0], b_borrow[1]
-    OFFSETS_BASIS.update({a: SERIES[a] for a in apis})
+    eur_lref = (float(oil_r.sum()), float(gas_r.sum()))
+    if lref != LAT.BASIS:              # fitted at the deal lateral: offsets (charts) and curves moved to the 10,000 ft basis
+        mv = [LAT.scale_curve(c, lref, LAT.BASIS)[1] for c in (oil_r, gas_r)]
+        OFFSETS_BASIS.update({a: (LAT.scale_data(SERIES[a][0], mv[0]), LAT.scale_data(SERIES[a][1], mv[1])) for a in apis})
+        oil_r, gas_r = to_basis(oil_r, lref), to_basis(gas_r, lref)
+    else:
+        OFFSETS_BASIS.update({a: SERIES[a] for a in apis})
     oil_c, gas_c = oil_r, gas_r
     eur_o = oil_c.sum()
 
@@ -332,6 +350,7 @@ def build_set(apis, b_borrow=None, shape=True):
         "wells": len(apis), "long_wells": len(long_wells), "months_in_mean": len(oil), "b_borrowed": bool(b_borrow),
         "lateral": {"model_lateral": lref, "offsets_linear": len(apis) - len(shaped), "offsets_shaped": shaped,
                     "offset_laterals": [float(WELLS[a][1]) for a in apis],
+                    "direct_band_ft": band(), "eur_at_model_lateral": {"oil": eur_lref[0], "gas": eur_lref[1]},
                     "rule": {"band_ft": LAT.BAND, "early_months": LAT.EARLY_MONTHS, "early_pct": LAT.EARLY_PCT, "full_ft": LAT.FULL_AT,
                              "early_pct2": LAT.EARLY_PCT2, "full2_ft": LAT.FULL_AT2}},
         "wells_by_month": cnt,
@@ -439,7 +458,7 @@ def main():
     print(json.dumps(s, indent=1))
     print("wells by month:", out["wells_by_month"])
     lt = out["lateral"]
-    print(f"lateral: offsets normalized to 10,000 ft; {lt['offsets_linear']} linear (within +/- {LAT.BAND:,.0f} ft), "
+    print(f"lateral: offsets normalized to the fit lateral; {lt['offsets_linear']} linear (within +/- {lt.get("direct_band_ft", LAT.BAND):,.0f} ft), "
           f"{len(lt['offsets_shaped'])} shaped")
     if "ten_mile" in out:
         t = out["ten_mile"]
