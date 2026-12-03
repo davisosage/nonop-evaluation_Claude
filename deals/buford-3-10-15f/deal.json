@@ -13,7 +13,7 @@
    "lease_nri": 0.75,
    "mineral_nri": 0.0,
    "first_sales_month_index": 4,
-   "haircut": 0.0,
+   "haircut": 0.15,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -25,7 +25,7 @@
    "lease_nri": 0.75,
    "mineral_nri": 0.0,
    "first_sales_month_index": 4,
-   "haircut": 0.0,
+   "haircut": 0.15,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -37,7 +37,7 @@
    "lease_nri": 0.75,
    "mineral_nri": 0.0,
    "first_sales_month_index": 4,
-   "haircut": 0.0,
+   "haircut": 0.075,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -49,7 +49,7 @@
    "lease_nri": 0.75,
    "mineral_nri": 0.0,
    "first_sales_month_index": 4,
-   "haircut": 0.0,
+   "haircut": 0.05,
    "tc_factor": 1.0,
    "zone": null
   }
@@ -98,12 +98,12 @@
  "net_capex": 493980.089042692,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.3828289896856829,
- "moic": 1.7220165841441175,
- "npv10": 235916.6541458873,
- "payout_months": 19,
- "max_for_20pct_irr": 0.44722080537506753,
- "summary_c7_solved_premium": 0.44722080537506753,
+ "irr": 0.2623063437148516,
+ "moic": 1.514106110186361,
+ "npv10": 142115.63207424156,
+ "payout_months": 25,
+ "max_for_20pct_irr": 0.2886599559078655,
+ "summary_c7_solved_premium": 0.2886599559078655,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 45,
@@ -119,6 +119,6 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "All four wells and the type curve modeled at 15,000 ft (Davis, Dec 3 2026; Enverus permits 16,594-17,135 ft); 3-mile offsets direct (DIRECT_BAND 2,500 ft), 2-mile offsets moved on the lateral rule. Williston LOE defaults: fixed $12,000/well/month, water $2.60/bbl (LOE ~20% of revenue in years 1-3). Gas b at the 2.0 cap.",
+ "notes": "All four wells and the type curve modeled at 15,000 ft (Davis, Dec 3 2026; Enverus permits 16,594-17,135 ft); 3-mile offsets direct (DIRECT_BAND 2,500 ft), 2-mile offsets moved on the lateral rule. Parent-child haircuts 2H/3H 15%, 4H 7.5%, 5H 5% (Buford 10-3 1H 2014 parent inside the DSU; Houston 11-2 1H 2013 to the east). Williston LOE defaults: fixed $12,000/well/month, water $2.60/bbl. Gas b at the 2.0 cap.",
  "strip": "2026-12-02"
 }

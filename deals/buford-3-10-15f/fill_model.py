@@ -28,6 +28,10 @@ WELLS = [  # name, API, lateral (Enverus permit), AFE no., BHL (Devon letter), g
     ("BUFORD 3-10-15F 4H", "33-105-06883", 16594, "XX-178483.01", "153' FSL 1943' FEL Sec 15", NET["4H"] / WI),
     ("BUFORD 3-10-15F 5H", "33-105-06884", 16658, "XX-178484.01", "150' FSL 544' FEL Sec 15", NET["5H"] / WI),
 ]
+# Parent-child haircuts (Davis, Dec 3 2026). Parents (Enverus): Devon BUFORD 10-3 1H (33-105-03409, Middle Bakken, 1st prod
+# Jul 2014, 11,255 ft, 403 lb/ft, Secs 10 & 3, between the 2H and 3H paths; ~330 MBO cum, ~1,000 bbl/month in 2026) and Devon
+# HOUSTON 11-2 1H (33-105-02986, Jul 2013, 10,875 ft, Secs 11 & 2, ~0.5 mi east of the 5H; ~280 MBO cum). Sec 15 has no parent.
+HAIRCUT = {"2H": 0.15, "3H": 0.15, "4H": 0.075, "5H": 0.05}
 SPUD = {"2H": "10/18/26", "3H": "10/16/26", "4H": "10/13/26", "5H": "10/11/26"}   # Enverus (status: spud date only)
 NETCAPEX = sum(w[5] for w in WELLS) * WI
 FIT_N = len(dd.FIT_SET)
@@ -55,9 +59,9 @@ for k, (nm, api, lat, afe_no, bhl, gross) in enumerate(WELLS):
             "column identical to the 2H AFE, drilling = the rest)") + f": drilling ${drill:,.0f}, completion ${COMP:,.0f} "
             f"(incl. $2,412,882 tangible completion: production equipment, tanks, flowlines), so the facility column is 0. "
             f"WI {WI:.6%} (Kraken's estimated WI on Devon's ballot), lease NRI 75% (NRI {WI * LNRI:.6%}). Enverus spud "
-            f"{SPUD[sfx]}. {TIMING}")
+            f"{SPUD[sfx]}. Child haircut {HAIRCUT[sfx]:.1%}: " + {"2H": "Buford 10-3 1H parent (2014) alongside over Secs 3 & 10", "3H": "Buford 10-3 1H parent (2014) alongside over Secs 3 & 10", "4H": "one well removed from the Buford 10-3 1H parent", "5H": "Houston 11-2 1H parent (2013) ~0.5 mi east"}[sfx] + f". {TIMING}")
     vals = dict(C=nm, D=api, E=LAT15, F=WI, G=LNRI, I=round(drill, 2), J=COMP, K=0,
-                N=D(2026, 12, 1), O=D(2027, 3, 1), P=D(2027, 4, 1), S=f"Spud {SPUD[sfx]} (Enverus)", T=note)
+                N=D(2026, 12, 1), O=D(2027, 3, 1), P=D(2027, 4, 1), Q=HAIRCUT[sfx], S=f"Spud {SPUD[sfx]} (Enverus)", T=note)
     for col, v in vals.items():
         W[f"{col}{r}"] = v
     for col in "NOP":
@@ -79,8 +83,9 @@ I["C18"] = "Working interest"
 I["C19"] = "Williston (ND)"
 I["C20"] = 0
 I["C21"] = None
-I["D12"] = ("Default child haircut, 0% (fund standard). The Buford DSU has no Middle Bakken producer inside it in Enverus; "
-            "Kraken's Foster 4-9-16 wells (Aug 2025) offset it to the west. The 15% haircut case is on Summary")
+I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells column Q (Davis, Dec 3 2026): 2H / 3H 15%, 4H 7.5%, 5H 5%. "
+            "Parents: Devon's Buford 10-3 1H (2014, 403 lb/ft, Secs 10 & 3, ~330 MBO cum) inside the DSU between the 2H and 3H, and "
+            "Houston 11-2 1H (2013, ~280 MBO) ~0.5 mi east of the 5H; Sec 15 has no parent. The all-wells 15% case is on Summary")
 I["D13"] = (f"Base = 1: {ZONE} offsets inside 5 mi ({FIT_N} wells, 2022-2025 completions), fitted at 15,000 ft "
             "(3-mile offsets direct, 2- and 4-mile offsets moved on the lateral rule). Enverus EUR fields are blank "
             "on this subscription, so 2 = base")
@@ -106,6 +111,8 @@ notes = [
     "- Timing: closing and drilling capex Dec-26 (spud Oct 11-18, 2026), completion Mar-27, first sales Apr-27 (ASSUMPTION)",
     "- Laterals: all wells and the type curve at 15,000 ft (Davis, Dec 3 2026; Enverus permits 16,594-17,135 ft); capex per the AFEs; gas b fits at the 2.0 cap (offsets' gas nearly flat "
     "for 2 years), see the b sensitivities",
+    "- Parent-child: Buford 10-3 1H (2014) inside the DSU, Houston 11-2 1H (2013) to the east; haircuts 2H / 3H 15%, 4H 7.5%, "
+    "5H 5% (Wells Q). The offsets are mostly infill near 2012-14 wells, so part of the effect may already be in the curve",
     "- Price, cost and tax defaults are the Williston (ND) preset, not checked against Devon's JIBs",
 ]
 for k in range(8):
