@@ -45,7 +45,7 @@ SRC = "Lime Rock Resources bid notice (Dec 4, 2026); AFEs per Chord's well propo
 # CRAIG 5892 31-28H (33-061-02276, 2013, 9,593 ft, Secs 28-29 ~0.5 mi north of the 2B, 185 MBO). Three Forks wells (Freya 44-34T,
 # Manhattan 11-2 2T, Nels 13-3T, Grove 11-36H) are in another bench: listed, no haircut.
 HC0 = os.environ.get("NO_HAIRCUT") == "1"
-HAIRCUT = {"2B": 0.05, "3B": 0.05, "4B": 0.10, "5B": 0.15, "6BX": 0.15}
+HAIRCUT = {"2B": 0.05, "3B": 0.05, "4B": 0.05, "5B": 0.05, "6BX": 0.05}   # Davis 2026-12-04: 5% on every well (check suggested 5/5/10/15/15%)
 WHY = {"2B": "Craig 31-28H (2013) ~0.5 mi north over Secs 33-34; Warren Fed 42-23H crosses in Sec 35",
        "3B": "Banks 44-34H (2010) ~1,900 ft south over Secs 33-34; Warren Fed 42-23H crosses in Sec 35",
        "4B": "Banks 44-34H (2010) ~650 ft south over Secs 33-34; Warren Fed 42-23H crosses in Sec 35",
@@ -97,7 +97,7 @@ I["C19"] = "Williston (ND)"
 I["C20"] = 0
 I["C21"] = None
 I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells column Q from the DSU parent check (Enverus, Dec 4 2026, "
-            "no date cutoff): 2B 5%, 3B 5%, 4B 10%, 5B 15%, 6BX 15%. Middle Bakken parents: Banks 5892 44-34H (2010, plugged) and "
+            "no date cutoff), 5% on every well per Davis (Dec 4 2026; the check suggested 2B / 3B 5%, 4B 10%, 5B / 6BX 15%). Middle Bakken parents: Banks 5892 44-34H (2010, plugged) and "
             "Marit 5892 44-34B (2014) inside the DSU in Secs 33-34; Manhattan Fed 5792 11-2 3B (2014) and 11-2H (2010, plugged) just "
             "south of the 6BX; Warren Fed 5892 42-23H (2013) north-south across Sec 35; Craig 5892 31-28H (2013) ~0.5 mi north")
 I["D13"] = (f"Base = 1: {ZONE} offsets inside 5 mi ({FIT_N} wells with 12+ months, LOW CONFIDENCE; 10-mile comparison curve "
@@ -123,7 +123,7 @@ notes = [
     "- Laterals from the Enverus permits (20,889-21,369 ft, 4-mile); 3B / 4B BHLs interpolated for the map",
     "- Timing: closing Dec-26, completion Apr-27, first sales May-27 (ASSUMPTION); Williston basin defaults for prices, costs, taxes",
     "- Parents (Enverus, no date cutoff): Banks 44-34H, Marit 44-34B in Secs 33-34; Manhattan Fed 11-2 3B / 11-2H south of the "
-    "6BX; Warren Fed 42-23H across Sec 35. Haircuts 2B 5%, 3B 5%, 4B 10%, 5B 15%, 6BX 15%. Craig 3B-6B offsets are infill too",
+    "6BX; Warren Fed 42-23H across Sec 35. Haircut 5% all wells per Davis. Craig 3B-6B offsets are infill too",
     f"- Type curve: 5-mile set of {FIT_N} wells incl. Chord's Craig 3B-6B with 2-3 months (LOW CONFIDENCE); oil b 0.8 per "
     "Davis (10-mile set fits 0.34); ramp to a month-4 peak; oil peak x0.95 and De 0.78 (fitted 0.82) per Davis",
 ]

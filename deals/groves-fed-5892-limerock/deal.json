@@ -37,7 +37,7 @@
    "lease_nri": 0.875,
    "mineral_nri": 0.0,
    "first_sales_month_index": 5,
-   "haircut": 0.1,
+   "haircut": 0.05,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -49,7 +49,7 @@
    "lease_nri": 0.875,
    "mineral_nri": 0.0,
    "first_sales_month_index": 5,
-   "haircut": 0.15,
+   "haircut": 0.05,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -61,7 +61,7 @@
    "lease_nri": 0.875,
    "mineral_nri": 0.0,
    "first_sales_month_index": 5,
-   "haircut": 0.15,
+   "haircut": 0.05,
    "tc_factor": 1.0,
    "zone": null
   }
@@ -117,12 +117,12 @@
  "net_capex": 74862.36402018,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.3161338273692702,
- "moic": 1.6474569237006162,
- "npv10": 29212.74731603018,
- "payout_months": 21,
- "max_for_20pct_irr": 0.36679311454743163,
- "summary_c7_solved_premium": 0.36679311454743163,
+ "irr": 0.36704186168084707,
+ "moic": 1.7404514762793886,
+ "npv10": 35404.067824800586,
+ "payout_months": 19,
+ "max_for_20pct_irr": 0.43519859779367953,
+ "summary_c7_solved_premium": 0.43519859779367953,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 11,
@@ -138,6 +138,6 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Lime Rock Resources bid sale (Dec 4, 2026) of its WI in Chord's Grove 5892 31-33 2B-6BX: WI 0.15625% (2B-5B) / 0.078054% (6BX), NRI 0.136719% / 0.068298% (87.5% lease NRI); net capex $74,862 on the EOG Exhibit A AFEs ($10,648,167/well). Same wells, AFEs and type curve (Davis's Nov 30 overrides: oil b 0.8, peak x0.95, De 0.78) as deals/groves-fed-5892. New: Dec 3 strip, month 0 Dec-26, and parent-child haircuts from the DSU parent check (2B 5%, 3B 5%, 4B 10%, 5B 15%, 6BX 15%: Banks 44-34H, Marit 44-34B, Manhattan Fed 11-2 3B / 11-2H, Warren Fed 42-23H, Craig 31-28H). Max premium for 20% IRR 36.7% with haircuts, 51.2% without. Bid date not given; timing assumed.",
+ "notes": "Lime Rock Resources bid sale (Dec 4, 2026) of its WI in Chord's Grove 5892 31-33 2B-6BX: WI 0.15625% (2B-5B) / 0.078054% (6BX), NRI 0.136719% / 0.068298% (87.5% lease NRI); net capex $74,862 on the EOG Exhibit A AFEs ($10,648,167/well). Same wells, AFEs and type curve (Davis's Nov 30 overrides: oil b 0.8, peak x0.95, De 0.78) as deals/groves-fed-5892. New: Dec 3 strip, month 0 Dec-26, parent check (Banks 44-34H, Marit 44-34B, Manhattan Fed 11-2 3B / 11-2H, Warren Fed 42-23H, Craig 31-28H); child haircut 5% on every well per Davis (check suggested 5/5/10/15/15%). Max premium for 20% IRR 43.5% (51.2% with no haircut). Bid date not given; timing assumed.",
  "strip": "2026-12-03"
 }
