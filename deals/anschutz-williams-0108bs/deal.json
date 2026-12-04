@@ -1,0 +1,32 @@
+{
+ "evaluated": "2026-12-04",
+ "deal": "Anschutz-Williams 5-61-27-0108BS PDP",
+ "type": "PDP (Working interest)",
+ "basin": "DJ (CO)",
+ "operator": "SM ENERGY",
+ "effective": "2027-01",
+ "model": "Anschutz-Williams 5-61-27-0108BS DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512345730",
+   "name": "ANSCHUTZ-WILLIAMS 5-61-27-0108BS",
+   "zone": "NIOBRARA B"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 9598.0,
+ "irr": 0.1999717927275917,
+ "moic": 1.122889440421317,
+ "pv10": 10593.738554644251,
+ "npv10": 995.738554644251,
+ "max_for_20pct_irr": 9597.708646712788,
+ "max_price_target_irr": 9597.708646712788,
+ "net_oil_bbl": 724.401866768748,
+ "net_gas_mcf": 454.79399550075425,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Davis named it Anschutz-Willms; Enverus: ANSCHUTZ-WILLIAMS 5-61-27-0108BS, API 05-123-45730. 3.25% WI / 2.5% NRI (lease NRI 76.9%). Base gas = trailing-12 reported 252 Mcf/mo on the oil shape (reported gas collapsed mid-2025); with gas at the pad mates' median (1,858 Mcf/mo) max price for 20% IRR is $13,820, PV10 $16,261.",
+ "strip": "2026-12-03"
+}
