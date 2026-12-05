@@ -1,0 +1,128 @@
+{
+ "deal": "Cosgriff Brothers 4174-28-33 1NH / 2NH / 3NH (WRC Energy; Niobrara C / B, Converse Co WY)",
+ "model_file": "Cosgriff Brothers Powder River Non-Op Model.xlsx",
+ "evaluated": "2026-12-05",
+ "type": "Working interest",
+ "basin": "Powder River (WY)",
+ "wells": [
+  {
+   "name": "COSGRIFF BROTHERS 4174-28-33-1NH",
+   "api": "4900950777",
+   "lat_ft": 9451.0,
+   "wi": 0.489225,
+   "lease_nri": 0.7667433185139761,
+   "mineral_nri": 0.0,
+   "first_sales_month_index": 7,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "COSGRIFF BROTHERS 4174-28-33-2NH",
+   "api": "4900950776",
+   "lat_ft": 9517.0,
+   "wi": 0.489225,
+   "lease_nri": 0.7667433185139761,
+   "mineral_nri": 0.0,
+   "first_sales_month_index": 7,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "COSGRIFF BROTHERS 4174-28-33-3NH",
+   "api": "4900950775",
+   "lat_ft": 9890.0,
+   "wi": 0.489225,
+   "lease_nri": 0.7667433185139761,
+   "mineral_nri": 0.0,
+   "first_sales_month_index": 7,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  }
+ ],
+ "valuation_month": "2026-12-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 7,
+  "wells": [
+   {
+    "well": "COSGRIFF BROTHERS 4174-28-33-1NH",
+    "lat_ft": 9451.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0282247699347078,
+    "oil_s": 1.0490196895228392
+   },
+   {
+    "well": "COSGRIFF BROTHERS 4174-28-33-2NH",
+    "lat_ft": 9517.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0247476558897373,
+    "oil_s": 1.0460906922289568
+   },
+   {
+    "well": "COSGRIFF BROTHERS 4174-28-33-3NH",
+    "lat_ft": 9890.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0055304172951232,
+    "oil_s": 1.0095403917019405
+   }
+  ]
+ },
+ "net_capex": 17203606.420275003,
+ "asking_price": null,
+ "base_case": "strip, 20% premium",
+ "irr": 0.007193655279265521,
+ "moic": 1.0258115738494629,
+ "npv10": -4400544.48958271,
+ "payout_months": 203,
+ "max_for_20pct_irr": -0.20134265850524857,
+ "summary_c7_solved_premium": -0.20134265850524857,
+ "max_for_20pct_irr_units": "premium, % of net capex",
+ "type_curve": {
+  "fit_wells": 7,
+  "low_confidence": true,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 7,
+    "low_confidence": true,
+    "oil_eur_per_10k": 460021.8635559999,
+    "gas_eur_per_10k": 2405781.1785509996,
+    "oil_b": 1.1424771842576271,
+    "gas_b": 1.6072826043323187,
+    "wells": 1
+   },
+   {
+    "name": "Niobrara C",
+    "radius": "20 mi",
+    "fit_wells": 27,
+    "low_confidence": false,
+    "oil_eur_per_10k": 414870.723254,
+    "gas_eur_per_10k": 2012177.3757229997,
+    "oil_b": 1.1390070348561985,
+    "gas_b": 0.6439577603886468,
+    "wells": 2
+   }
+  ],
+  "oil_eur_per_10k": 460021.8635559999,
+  "gas_eur_per_10k": 2405781.1785509996,
+  "oil_b": 1.1424771842576271,
+  "gas_b": 1.6072826043323187,
+  "ten_mile_wells": 37
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Seller: Citation 2002 Investment (CILP-VI), 48.9225% WI / 37.511% NRI (76.67% lease NRI). WRC Cosgriff Brothers 4174-28-33 1NH (Nio C), 2NH (Nio B), 3NH (Nio C), 2-mile (9,451-9,890 ft permits), gross AFEs $11.70-11.77MM, net $17.20MM. No dates or premium given: Mar-27 drill / Jul-27 first sales and 25% drilling AFE split assumed. Strip Dec 4, 2026: 7.0% IRR at 0% premium, 0.7% at 20%; max premium for 20% IRR -20% (needs a ~20% capex discount). Nio B curve 7 wells 5 mi (low confidence; 10 mi 37 wells); Nio C 27 wells at 20 mi (none inside 15 mi). No parents in or beside the DSU. Same WRC Niobrara economics as the Mystical Fed NH wells dropped 11/23/2026.",
+ "strip": "2026-12-04"
+}
