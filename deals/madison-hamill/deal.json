@@ -1,5 +1,5 @@
 {
- "evaluated": "2026-11-24",
+ "evaluated": "2026-12-06",
  "deal": "Madison-Hamill 36A-36D PDP",
  "type": "PDP (Working interest)",
  "basin": "Permian (TX)",
@@ -29,16 +29,21 @@
   }
  ],
  "asking_price": 0.0,
- "irr": null,
- "moic": null,
- "pv10": 31270.62204495525,
- "npv10": 31270.62204495525,
- "max_for_20pct_irr": 22687.24464556128,
- "max_price_target_irr": 22687.24464556128,
- "net_oil_bbl": 1162.2047980882026,
- "net_gas_mcf": 4152.388318220732,
+ "price_used": 23983.0,
+ "irr": 0.19999484251164823,
+ "moic": 2.576392031753047,
+ "pv10": 33798.48840570292,
+ "npv10": 9815.48840570292,
+ "max_for_20pct_irr": 23982.65787298422,
+ "max_price_target_irr": 23982.65787298422,
+ "net_oil_bbl": 1181.027989408682,
+ "net_gas_mcf": 4225.032276348049,
+ "closing": null,
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": ""
+ "notes": "",
+ "strip": "2026-12-04",
+ "downside_max_price": 19877.814055086666,
+ "downside_pv10": 27197.550971856625
 }
