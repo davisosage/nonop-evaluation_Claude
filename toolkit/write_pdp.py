@@ -62,6 +62,9 @@ def main(deal_dir, out):
     if len(fit["wells"]) > T.NW:
         raise SystemExit(f"{len(fit['wells'])} wells: the template holds {T.NW}")
     wb = openpyxl.load_workbook(TEMPLATE)
+    if getattr(dd, "PRICE_FLAT", None):          # deal priced on a flat deck (WTI, HH) instead of the strip (strip.py)
+        import strip
+        strip.apply_wb(wb, flat=dd.PRICE_FLAT)
     ws = wb["Inputs"]
     setup = dict(name=DEAL.get("name", os.path.basename(deal_dir)), operator=DEAL.get("operator", ""), dtype=DEAL.get("deal_type", "Working interest"),
                  basin=DEAL.get("basin", "DJ (CO)"), eff=d(DEAL["effective"]), price=float(DEAL.get("asking_price", 0) or 0))
@@ -170,6 +173,9 @@ def main(deal_dir, out):
                    "midpoint (mean of surface and bottom-hole location) to the DSU centroid (mean of the deal wells' lateral midpoints), and to "
                    "the nearest deal well's lateral midpoint, in miles. Red = deal wells; blue = offsets; grey dashed = screened out. Source: "
                    "Enverus well headers.", OM.rows(MAP, tab), MAP, os.path.join(deal_dir, "offset_map.png"))
+    if getattr(dd, "PRICE_FLAT", None):          # flat deck in the Strip slot: label it
+        import strip
+        strip.relabel(wb["Summary"], dd.PRICE_FLAT)
     wb.save(out)
 
     # --- deal.json

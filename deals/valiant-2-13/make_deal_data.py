@@ -51,7 +51,7 @@ GAS_MULT = {"Wolfcamp A": 0.82}
 for z in ("Wolfcamp A", "Wolfcamp B Upper", "Wolfcamp B Lower"):
     gm = f", gas_mult={GAS_MULT[z]}" if z in GAS_MULT else ""
     L.append(f'  "{z}": dict(radius="5 mi", note="", fit={sel["zones"][z]}, fit_10mi=[]{gm}),')
-L += ["}", "", "GAS_B = 1.0   # Davis 2026-11-30: gas b 1.0 in every zone (qi / De fitted); Wolfcamp A gas also x0.82 to the offsets' P50", "", "# Enverus ProducingDays by month (production dataset); build_tc.py scales a partial first month",
+L += ["}", "", "PRICE_FLAT = (70.0, 3.25)   # Davis 2026-12-06: $70 WTI / $3.25 HH flat in place of the strip", "", "GAS_B = 1.0   # Davis 2026-11-30: gas b 1.0 in every zone (qi / De fitted); Wolfcamp A gas also x0.82 to the offsets' P50", "", "# Enverus ProducingDays by month (production dataset); build_tc.py scales a partial first month",
       "DAYS = {" + ", ".join(f'"{a}": {d}' for a, d in DAYS.items()) + "}"]
 open(os.path.join(H, "deal_data.py"), "w").write("\n".join(L) + "\n")
 print({z: len(v) for z, v in sel["zones"].items()}, "LAST_MONTH", max(last))

@@ -78,27 +78,37 @@ def short_note(trade, last_y):
     return f"NYMEX settlement strip, {d.strftime('%b')} {d.day}, {d.year}, held flat at the {last_y} average after {last_y}"
 
 
-def apply(model, path=None, out=None):
-    path = path or latest()
-    trade, strip = read(path)
-    price, last_y, flat = deck(strip, trade)
-    wb = openpyxl.load_workbook(model)
+def flat_note(flat):
+    return f"Flat ${flat[0]:.2f} WTI / ${flat[1]:.2f} HH, every month (Davis), in place of the NYMEX strip"
+
+
+def apply_wb(wb, path=None, flat=None):
+    """Load the newest strip (or path) into an open workbook's Prices tab; flat=(wti, hh) loads a flat deck instead (the
+    'Strip' deck slot then carries the flat deck, so the solved premium / max price and the grid's base row use it)."""
+    if flat:
+        flat = (float(flat[0]), float(flat[1]))
+        price, label = (lambda m: flat), f"flat {flat[0]:.2f} / {flat[1]:.2f}"
+        long_note = short = flat_note(flat)
+    else:
+        path = path or latest()
+        trade, strip = read(path)
+        price, last_y, fl = deck(strip, trade)
+        label, long_note, short = f"strip {trade}", note(trade, last_y, fl), short_note(trade, last_y)
     P = wb["Prices"]
     if str(P["B5"].value).startswith("Month #"):          # Non-Op: row 6 = month 0 = the valuation month (Inputs C37)
         v = wb["Inputs"]["C37"].value
-        m0 = ym(v) if isinstance(v, dt.datetime) else min(strip)
+        m0 = ym(v) if isinstance(v, dt.datetime) else (min(strip) if not flat else ym(dt.date.today()))
         r = 6
         while P.cell(r, 2).value is not None:
             w, h = price(add(m0, P.cell(r, 2).value))
             P.cell(r, 4, round(w, 4)); P.cell(r, 5, round(h, 4))
             r += 1
-        P["B3"] = note(trade, last_y, flat) + f" Row 0 = {m0} (Inputs C37)."
-        short = short_note(trade, last_y)
+        P["B3"] = long_note + f" Row 0 = {m0} (Inputs C37)."
         wb["Summary"]["D6"] = f'=IF(C6="Strip","{short}","Flat "&C6&" (oil / gas)")'
         wb["Inputs"]["D38"] = short
         kind = f"Non-Op, month 0 = {m0}, {r - 6} months"
-    else:                                                  # PDP: column B = calendar month, from the trade month
-        m0 = trade[:7]
+    else:                                                  # PDP: column B = calendar month
+        m0 = (ym(P["B6"].value) if isinstance(P["B6"].value, dt.datetime) else ym(dt.date.today())) if flat else trade[:7]
         r = 6
         while P.cell(r, 2).value is not None:
             m = add(m0, r - 6)
@@ -106,13 +116,37 @@ def apply(model, path=None, out=None):
             w, h = price(m)
             P.cell(r, 3, round(w, 4)); P.cell(r, 4, round(h, 4))
             r += 1
-        P["B3"] = note(trade, last_y, flat) + " Extended flat to 600 months; the Package looks each month up by date."
-        wb["Summary"]["D5"] = f"Strip = {short_note(trade, last_y)} (Prices tab); flat decks hold WTI / HH flat"
+        P["B3"] = long_note + " Extended to 600 months; the Package looks each month up by date."
+        wb["Summary"]["D5"] = f"Strip slot = {short} (Prices tab); the other decks hold WTI / HH flat"
         kind = f"PDP, from {m0}, {r - 6} months"
+    return label, kind
+
+
+def relabel(ws, flat, col=2):
+    """With a flat deck in the Strip slot, say so in the labels of a Summary sheet (column B text, not the dropdown)."""
+    tag = f"${float(flat[0]):g}/${float(flat[1]):.2f} flat"
+    for row in ws.iter_rows(min_col=col, max_col=col):
+        c = row[0]
+        if isinstance(c.value, str) and not c.value.startswith("="):
+            v = c.value
+            if v.strip() == "Strip":
+                v = f"{tag} (base)"
+            v = v.replace(", strip,", f", {tag},").replace(", strip", f", {tag}").replace(" strip ", f" {tag} ")
+            if v != c.value:
+                c.value = v
+
+
+def apply(model, path=None, out=None, flat=None):
+    wb = openpyxl.load_workbook(model)
+    label, kind = apply_wb(wb, path, flat)
     wb.save(out or model)
-    print(f"{os.path.basename(out or model)}: strip {trade} loaded ({kind}); flat after {last_y} at WTI {flat[0]:.2f} / HH {flat[1]:.3f}")
-    return trade
+    print(f"{os.path.basename(out or model)}: {label} loaded ({kind})")
+    return label
 
 
 if __name__ == "__main__":
-    apply(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else None)
+    a = sys.argv[1:]
+    if "--flat" in a:                                     # strip.py <model> --flat 70 3.25
+        k = a.index("--flat"); apply(a[0], flat=(a[k + 1], a[k + 2]))
+    else:
+        apply(a[0], a[1] if len(a) > 1 else None)

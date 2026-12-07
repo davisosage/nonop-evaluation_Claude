@@ -1,5 +1,5 @@
 {
- "evaluated": "2026-11-30",
+ "evaluated": "2026-12-06",
  "deal": "Papagiorgio Thelma / Louise PDP",
  "type": "PDP (Working interest)",
  "basin": "Permian (TX)",
@@ -29,23 +29,24 @@
   }
  ],
  "asking_price": 0.0,
- "price_used": 128186.0,
- "irr": 0.20000062137644026,
- "moic": 1.9325882943961576,
- "pv10": 167525.12131181746,
- "npv10": 39339.121311817464,
- "max_for_20pct_irr": 128186.17513700247,
- "max_price_target_irr": 128186.17513700247,
- "net_oil_bbl": 5556.322251027817,
- "net_gas_mcf": 17836.0604978891,
+ "price_used": 123448.0,
+ "irr": 0.20000086535436856,
+ "moic": 2.048036065350013,
+ "pv10": 165646.60201491322,
+ "npv10": 42198.602014913224,
+ "max_for_20pct_irr": 123448.25886413574,
+ "max_price_target_irr": 123448.25886413574,
+ "net_oil_bbl": 5573.182450754286,
+ "net_gas_mcf": 17907.67915088444,
  "closing": {
   "revenue_from": "2026-04",
   "capex_owed": 205978.0,
-  "prior_period_net": 172537.7130439136,
-  "month0_adjustment": -33440.28695608639
+  "prior_period_net": 173472.26065684616,
+  "month0_adjustment": -32505.73934315383
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from the Valiant DUCs). No asking price. Buyer pays the unpaid net capex ($205,978) and receives revenue from first production (Apr-26); both sit in month 0 of the cash flow (prior-period net $172,538, month-0 adjustment $-33,440). Max cash to the seller for a 20% IRR $128,186. Base (Davis 11/29): b 1.0 oil and gas, Da re-solved to the offsets' P50 60-month cumulative; as fitted (oil b 1.23) $138,056. Only 5 months in Enverus (through Aug-26). Strip = NYMEX settlements Nov 27, 2026 (prices/strip_2026-11-27.csv), flat after 2030 at the 2030 average."
+ "notes": "Seller: Platform Energy Fund, LLC et al. (well list 53883, split from the Valiant DUCs). No asking price. Buyer pays the unpaid net capex ($205,978) and receives revenue from first production (Apr-26); both sit in month 0 (prior-period net $173,472 at actual monthly prices Apr-Nov 26, EIA WTI / Henry Hub; month-0 adjustment $-32,506). Max cash to the seller for a 20% IRR $123,448 on $70 WTI / $3.25 HH flat (Davis 12/6; was $128,186 on the Nov 27 strip). Forecast x0.85 $99,099. Base (Davis 11/29): b 1.0 oil and gas, Da re-solved to the offsets' P50 60-month cumulative. Only 5 months in Enverus (through Aug-26).",
+ "price_deck": "$70 WTI / $3.25 HH flat (Davis 2026-12-06)"
 }

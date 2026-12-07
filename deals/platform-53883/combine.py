@@ -20,7 +20,8 @@ DEALS = os.path.dirname(H)
 RECALC = "/mnt/skills/public/xlsx/scripts/recalc.py"
 PAP = os.path.join(DEALS, "papagiorgio", "Papagiorgio Thelma-Louise Permian PDP Model.xlsx")
 VAL = os.path.join(DEALS, "valiant-2-13", "Valiant 2-13 Permian Non-Op Model.xlsx")
-DECKS = ["Strip", "$65/$3.00", "$75/$3.50", "$85/$4.00"]
+DECKS = ["Strip", "$65/$3.00", "$75/$3.50", "$85/$4.00"]      # model dropdown values
+DLAB = ["$70/$3.25 flat (base)", "$65/$3.00", "$75/$3.50", "$85/$4.00"]   # the Strip slot carries the $70 / $3.25 flat deck (Davis 12/6)
 NM = 480
 OUT = os.path.join(H, "Platform 53883 Package Model.xlsx")
 
@@ -75,7 +76,7 @@ def main():
                "Valiant = Non-Op model Package N with the premium at 0 (capex + operating cash flow). Values from combine.py for each "
                "deck; the deck and prices on Summary drive columns K:R.")
     M["B3"].alignment = W; M.merge_cells("B3:R3"); M.row_dimensions[3].height = 45
-    heads = ["Month", "Date"] + [f"Papagiorgio, {d}" for d in DECKS] + [f"Valiant (before premium), {d}" for d in DECKS] + \
+    heads = ["Month", "Date"] + [f"Papagiorgio, {d}" for d in DLAB] + [f"Valiant (before premium), {d}" for d in DLAB] + \
             ["Papagiorgio (deck used)", "Valiant (deck used)", "Package before price", "Price / premium paid", "Package net cash flow",
              "Cumulative", "Discount factor 10% (mid-month)", "Discount factor, target IRR", "Year"]
     for j, h in enumerate(heads):
@@ -109,19 +110,20 @@ def main():
     S["B2"] = "Platform Energy Fund well list 53883: Papagiorgio PDP + Valiant 2-13 DUCs, combined package"; S["B2"].font = T
     S["B3"] = (f"Papagiorgio: 4 SM Energy Wolfcamp A PDP wells, Howard Co TX (0.305-0.382% WI); buyer pays ${pj['closing']['capex_owed']:,.0f} unpaid "
                f"capex and receives revenue from first production (Apr-26). Valiant 2-13: 7 Double Eagle DUCs, Reagan Co TX (0.413-0.426% WI, "
-               f"${vS['C9'].value:,.0f} net capex, none paid); frac Mar-27, first sales Jul-27. Closing / month 0 Dec 2026. Strip: NYMEX "
-               f"settlements Nov 27, 2026. Each deal's own model holds the detail; this file adds them month by month (combine.py).")
+               f"${vS['C9'].value:,.0f} net capex, none paid); frac Mar-27, first sales Jul-27. Closing / month 0 Dec 2026. Base deck: $70 WTI / "
+               f"$3.25 HH flat from Dec-26 (Davis, Dec 6, 2026); Papagiorgio's revenue owed Apr-Nov 26 at actual monthly prices (EIA). Each "
+               f"deal's own model holds the detail; this file adds them month by month (combine.py).")
     S["B3"].alignment = W; S.merge_cells("B3:H3"); S.row_dimensions[3].height = 62
     S.column_dimensions["A"].width = 2; S.column_dimensions["B"].width = 52
     for c in "CDEFGH":
         S.column_dimensions[c].width = 15
     S["B5"] = "Inputs"; S["B5"].font = B; S["B5"].fill = HF
     inputs = [
-        (6, "Price deck (1 Strip, 2 $65/$3.00, 3 $75/$3.50, 4 $85/$4.00)", 1, "0", "Picks the deck columns on Monthly"),
+        (6, "Price deck (1 $70/$3.25 flat, 2 $65/$3.00, 3 $75/$3.50, 4 $85/$4.00)", 1, "0", "Picks the deck columns on Monthly"),
         (7, "Papagiorgio price to the seller ($, at closing)", round(pv(pap["Strip"], 0.2)), "$#,##0",
-         "Default = its max for a 20% IRR on the strip"),
+         "Default = its max for a 20% IRR on the $70/$3.25 flat deck"),
         (8, "Valiant premium (% of net capex, at closing)", round(pv(val["Strip"], 0.2) / vS["C9"].value, 4), "0.0%",
-         "Default = its max for a 20% IRR on the strip"),
+         "Default = its max for a 20% IRR on the $70/$3.25 flat deck"),
         (9, "Valiant net capex ($, seller well list)", round(vS["C9"].value, 2), "$#,##0", "Paid on the AFE schedule; in the Valiant cash flow"),
         (10, "Valiant premium ($)", "=C8*C9", "$#,##0", ""),
         (11, "Package price paid at closing ($)", "=C7+C10", "$#,##0", "Papagiorgio price + Valiant premium"),
@@ -132,7 +134,7 @@ def main():
         if not (isinstance(v, str) and v.startswith("=")):
             c.font = BL; c.fill = IF
     dv = DataValidation(type="list", formula1='"1,2,3,4"'); S.add_data_validation(dv); dv.add("C6")
-    S["E6"] = '=CHOOSE(C6,"Strip","$65/$3.00","$75/$3.50","$85/$4.00")'; S["E6"].font = B
+    S["E6"] = '=CHOOSE(C6,"$70/$3.25 flat","$65/$3.00","$75/$3.50","$85/$4.00")'; S["E6"].font = B
     S["B14"] = "Package results (deck and prices above)"; S["B14"].font = B; S["B14"].fill = HF
     res = [
         (15, "Package IRR", f'=IFERROR((1+IRR({rng("O")},0.01))^12-1,"n/a")', "0.0%", "Monthly cash flows, annualized"),
@@ -143,9 +145,9 @@ def main():
         (20, "Undiscounted net cash flow", f"=SUM({rng('O')})", "$#,##0", ""),
         (22, "Max package price for the target IRR (at closing)", f"=SUMPRODUCT({rng('M')},{rng('R')})", "$#,##0",
          "Paying this in total gives exactly the target IRR on the package"),
-        (23, "   Papagiorgio stand-alone max price", f"=SUMPRODUCT({rng('K')},{rng('R')})", "$#,##0", "Ties to its model (Summary C11 on the strip)"),
+        (23, "   Papagiorgio stand-alone max price", f"=SUMPRODUCT({rng('K')},{rng('R')})", "$#,##0", "Ties to its model (Summary C11, base deck)"),
         (24, "   Valiant stand-alone max premium ($)", f"=SUMPRODUCT({rng('L')},{rng('R')})", "$#,##0", ""),
-        (25, "   Valiant stand-alone max premium (% of net capex)", "=C24/C9", "0.0%", "Ties to its model (Summary C56 on the strip)"),
+        (25, "   Valiant stand-alone max premium (% of net capex)", "=C24/C9", "0.0%", "Ties to its model (Summary C56, base deck)"),
         (26, "Headroom: max package price - package price paid", "=C22-C11", "$#,##0", "Positive = the package clears the target IRR"),
     ]
     for r, lab, f, fmt, note in res:
@@ -166,11 +168,11 @@ def main():
         flows = [a + b for a, b in zip(pap[dk], val[dk])]
         flows[0] -= base_price
         irr = irr_annual(flows)
-        vals = [dk, round(pv(pap[dk], .2) + pv(val[dk], .2)), round(pv(pap[dk], .2)), round(pv(val[dk], .2)),
+        vals = [DLAB[i], round(pv(pap[dk], .2) + pv(val[dk], .2)), round(pv(pap[dk], .2)), round(pv(val[dk], .2)),
                 pv(val[dk], .2) / vS["C9"].value, irr]
         for j, v in enumerate(vals):
             c = S.cell(r, 2 + j, v); c.number_format = ["@", "$#,##0", "$#,##0", "$#,##0", "0.0%", "0.0%"][j]
-    S["B35"] = ("Single-deal downsides at the strip (each deal's own model): Valiant fixed b 1.0 "
+    S["B35"] = ("Single-deal downsides on the $70/$3.25 flat deck (each deal's own model): Valiant fixed b 1.0 "
                 f"{vS['C60'].value:.1%}, b -0.3 {vS['C61'].value:.1%}, +3 mo delay {vS['C62'].value:.1%}, type curve 80% {vS['C63'].value:.1%} "
                 f"of net capex; Papagiorgio forecast x0.85 ${pS['C49'].value:,.0f}.")
     S["B35"].alignment = W; S.merge_cells("B35:H35"); S.row_dimensions[35].height = 32
@@ -189,9 +191,9 @@ def main():
     for j, col in enumerate("KLMNO"):
         S.cell(r, 3 + j, f"=SUM({rng(col)})").number_format = "#,##0"
     S["B56"] = "Checks"; S["B56"].font = B; S["B56"].fill = HF
-    S["B57"] = "Papagiorgio stand-alone (strip) ties to its model"
+    S["B57"] = "Papagiorgio stand-alone (base deck) ties to its model"
     S["C57"] = f'=IF(AND(C6=1,ABS(C23-{pS["C11"].value:.2f})>1),"CHECK","OK")'
-    S["B58"] = "Valiant stand-alone premium (strip) ties to its model"
+    S["B58"] = "Valiant stand-alone premium (base deck) ties to its model"
     S["C58"] = f'=IF(AND(C6=1,ABS(C25-{vS["C56"].value:.6f})>0.001),"CHECK","OK")'
     S["B59"] = "Formula errors"; S["C59"] = f'=IF(SUMPRODUCT(--ISERROR(Monthly!$A${R0}:$S${R1}))=0,"OK","ERRORS")'
     S["B60"] = "All checks"; S["C60"] = '=IF(AND(C57="OK",C58="OK",C59="OK"),"All checks OK","CHECK")'; S["C60"].font = B
@@ -209,7 +211,7 @@ def main():
             ("Revenue timing", "Owed from first production Apr-26 (in month 0), then the forecast", "First sales Jul-27"),
             ("Forecast", "Decline per well, b 1.0, matched to the offsets' P50 (60-month cumulative)",
              "Three zone type curves at 5 mi; gas b 1.0, Wolfcamp A gas x0.82 to the offsets' P50"),
-            ("Max for 20% IRR, strip", f"${pS['C11'].value:,.0f}", f"{vS['C56'].value:.1%} of net capex (${vS['C56'].value * vS['C9'].value:,.0f})"),
+            ("Max for 20% IRR, $70/$3.25 flat", f"${pS['C11'].value:,.0f}", f"{vS['C56'].value:.1%} of net capex (${vS['C56'].value * vS['C9'].value:,.0f})"),
             ("Notes", pj.get("notes", ""), vj.get("notes", ""))]
     for i, row in enumerate(rows):
         for j, v in enumerate(row):
@@ -234,7 +236,7 @@ def main():
           f"IRR at default prices {v['C15'].value:.1%}; payout {v['C18'].value} months; peak cash out ${v['C19'].value:,.0f}; {v['C60'].value}")
     rec = dict(evaluated=dt.date.today().isoformat(), deal="Platform 53883 package (Papagiorgio PDP + Valiant 2-13 DUCs)",
                type="Package (PDP + WI DUCs)", basin="Permian (TX)", operator="SM Energy / Double Eagle", model=os.path.basename(OUT),
-               components=["papagiorgio", "valiant-2-13"], strip="2026-11-27",
+               components=["papagiorgio", "valiant-2-13"], strip="flat 70.00 / 3.25", price_deck="$70 WTI / $3.25 HH flat (Davis 2026-12-06)",
                max_for_20pct_irr=v["C22"].value, papagiorgio_max=v["C23"].value, valiant_max_premium=v["C24"].value,
                valiant_max_premium_pct=v["C25"].value, payout_months=v["C18"].value, peak_cash_out=v["C19"].value)
     dj = os.path.join(H, "deal.json")

@@ -87,5 +87,5 @@ TC["B3"] = ("5-mile radius comp standard (Nov 29, 2026). Enverus Developer API (
 wb.save(out)
 sys.path.insert(0, os.path.join(ROOT, "toolkit"))
 import strip                          # the newest NYMEX strip in prices/, aligned to the valuation month (Inputs C37)
-strip.apply(out)
+strip.apply(out, flat=getattr(dd, "PRICE_FLAT", None))   # flat deck if deal_data sets PRICE_FLAT
 print("filled", out)

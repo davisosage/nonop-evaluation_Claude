@@ -380,6 +380,9 @@ OM.write_sheet(wb, f"{_deal_name}: offset wells used for the type curve",
                "bottom-hole location) to the DSU centroid (mean of the deal wells' lateral midpoints), and to the nearest deal well's lateral "
                "midpoint, in miles. Red = deal wells; colored = fit wells by zone; grey dashed = screened out. Source: Enverus well headers.",
                OM.rows(_MAP, _sets), _MAP, os.path.join(deal, "offset_map.png"), _radii)
+if getattr(_dd, "PRICE_FLAT", None):            # flat deck in the Strip slot: label it
+    import strip as _strip
+    _strip.relabel(wb["Summary"], _dd.PRICE_FLAT)
 wb.save(out)
 
 # ---- deal record for the deal log and later lookbacks (<deal_dir>/deal.json); the decision fields are kept on rebuilds
