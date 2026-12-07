@@ -134,9 +134,7 @@ price for the target IRR, a deck table and annual cash flow; Monthly; Deals; Off
 ## Basin defaults from revenue statements (Dec 2026)
 
 The Basins tab (both templates) is calibrated on Davis's revenue statements: OMEF III (Oxy, Bison IV, Anschutz, Petro-Hunt) and other
-Williston projects (Kraken, ConocoPhillips, Iron Oil) and the Permian (XTO Madison-Hamill WI, Diamondback Interstate 8-32 royalty),
-2025-2026 production, owner-level, every check tied to its Check Total (`parse_statements.tie(<folder>)`; XTO's column layout is read by
-`parse_xto`).
+Williston projects (Kraken, ConocoPhillips, Iron Oil), 2025-2026 production, owner-level, every check tied to its Check Total.
 
 1. Put the statements (PDF and `pdftotext -layout` text) in `calibration/statements/` (or a new folder), run
    `python3 calibration/parse_statements.py <folder> <lines.json>` and confirm every check ties.
@@ -153,13 +151,3 @@ and no NGL stream (the "DJ wet gas (CO)" column). PRB (Anschutz) oil -$2.87, gas
 -$4.50 to -$5.90 at the wellhead (Kraken -$5.09, Petro-Hunt -$5.86; ConocoPhillips -$2.61 plus $4.13 transport), shrink ~40%, gas
 -$1.00, NGL ~110 bbl/MMcf. Royalties bear their share of gas / NGL G&P on every statement, not oil transport: Non-Op Minerals
 Inputs C61 and PDP Inputs C43 (default 1).
-
-Permian (Dec 2026, `toolkit/upgrade_template_permian.py`): oil WTI +$0.25 with no oil deducts (Diamondback +$0.29 over Sep-Dec 2025;
-XTO prices on a lag, -$1.70 to +$5.91 by month), residue 63% of wellhead gas at HH -$1.00 (Waha; transport takes most of the residue
-value), NGL 125 bbl/MMcf at 30% of WTI, G&P $1.50/Mcf, taxes 6.5% (4.6% oil severance on the stubs plus ~2% ad valorem). The
-Diamondback Midland royalty is cost-free (no deducts to the royalty): set the royalty G&P switch to 0 for leases like it.
-
-Operating costs from JIBs: `python3 calibration/jib_loe.py <folder> [deals/<deal>/pdp_data.py]` ties every venture to its Total
-Venture line and gives 8/8 LOE by well and month (and $/BOE with Enverus volumes). XTO Madison-Hamill (Wolfcamp A, 5 years old,
-~1,800 bbl oil and ~6,800 Mcf per well-month): $16,100/well-month over Jun-Nov 2026 ($14,500 and $4.95/BOE in Jun-Aug), vs $19,900
-from the Permian LOE defaults at the same volumes. Treat JIBs from older wells as late-life LOE only.
