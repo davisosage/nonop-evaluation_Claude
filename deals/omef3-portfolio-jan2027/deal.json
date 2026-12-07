@@ -1,6 +1,6 @@
 {
  "evaluated": "2026-12-07",
- "deal": "OMEF III Portfolio (owned assets, eff Jan 2027)",
+ "deal": "OMEF III Portfolio PDP (113 wells, eff Jan 2027)",
  "type": "PDP (Working interest)",
  "basin": "Multiple: DJ (CO), Powder River (WY), Williston (ND)",
  "operator": "Multiple (SM, Oxy, Bison, Chevron, Anschutz, Devon, Petro-Hunt)",
@@ -574,19 +574,18 @@
   }
  ],
  "asking_price": 0.0,
- "price_used": 328999.0,
- "irr": 0.1999997525270989,
- "moic": 2.5128709618706258,
- "pv10": 459860.1029856654,
- "npv10": 130861.10298566538,
- "max_for_20pct_irr": 328998.7780201823,
- "max_price_target_irr": 328998.7780201823,
- "net_oil_bbl": 6692.92521546542,
- "net_gas_mcf": 147141.5969480623,
+ "price_used": 296294.0,
+ "irr": 0.1999996368311754,
+ "moic": 2.5720352766475765,
+ "pv10": 415239.3538696626,
+ "npv10": 118945.35386966262,
+ "max_for_20pct_irr": 296293.7067474907,
+ "max_price_target_irr": 296293.7067474907,
+ "net_oil_bbl": 6732.571817312084,
+ "net_gas_mcf": 151081.0758040805,
  "closing": null,
  "decision": "Owned (portfolio valuation)",
  "price_paid": null,
  "closed": null,
- "notes": "Portfolio valuation of Davis's OMEF III list at flat $70/$3.25, eff 1/1/2027, Sullivan's 10 wells removed (Davis 12/7). Nelson / Carson priced on realized terms from Oxy revenue statements (Jul-Sep 2026 production; revenue_terms.py): Nelson gas sold wet at HH +$0.36 less 25.3% processing, no NGL stream, oil tax 13.4%. Total PV10 $493,863 (PDP $459,860 on 113 wells; DUC $14,723; 3PUD $19,280); PV0 $874K; PV20 $349K. 01_04_NELSON $292,920 (was $384,334 on DJ defaults). Not valued: Huett Parsnip 11 DUCs (NRI blank), Gravity / HLR 3PUDs (NRI 0), Torch Feds Parkman / Shannon / Sussex / Muddy. Riley Fed valued as 3PUD. Summary C7 price is the solver's max for 20% IRR, not an offer.",
- "valuation_file": "OMEF III Portfolio Valuation.xlsx"
+ "notes": "Portfolio valuation of Davis's OMEF III list at flat $70/$3.25, eff 1/1/2027, Sullivan's 10 wells removed (Davis 12/7). Re-run Dec 7 on the statement calibration: 86 statement wells (Oxy wet gas / residue + NGL, Bison IV, Anschutz, Petro-Hunt) on their group's realized terms (revenue_terms.py, back-tests within 4% of the statements), every other well on the recalibrated basin defaults, royalties bearing gas G&P (Inputs C43). Riley Fed 15 MH moved to producing (Anschutz statements; not in Enverus yet). Total PV10 $446,375 (PDP $415,851 incl. Riley; DUC $12,886; 3PUD $17,638); PV0 $804,741; $60/$2.75 $352,850 to $80/$3.75 $537,751. Was $493,863 before the calibration."
 }

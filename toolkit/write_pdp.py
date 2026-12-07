@@ -30,7 +30,7 @@ import pdp_engine as E
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATE = os.path.join(ROOT, "PDP Evaluation Template.xlsx")
-SETUP_KEYS = {"name", "operator", "dtype", "basin", "eff", "price", "tirr", "anchor", "mult", "life_yr", "dmin", "econ", "tol", "roy", "disc"}
+SETUP_KEYS = {"name", "operator", "dtype", "basin", "eff", "price", "tirr", "anchor", "mult", "life_yr", "dmin", "econ", "tol", "roy", "disc", "rgp"}
 
 
 def d(ym):
@@ -75,10 +75,10 @@ def main(deal_dir, out):
             ws[T.I[k]] = v
         else:
             ws["E" + T.I[k][1:]] = v
-    bnames = [wb["Basins"].cell(4, c).value for c in range(4, 9)]
+    bnames = [wb["Basins"].cell(4, c).value for c in range(4, 10)]
     for bn, ov in IBB.items():
         for k, v in ov.items():
-            ws.cell(int(T.I[k][1:]), 13 + bnames.index(bn), v)
+            ws.cell(int(T.I[k][1:]), 14 + bnames.index(bn), v)
 
     # --- Wells, History, Offset Data
     W, H, OD = wb["Wells"], wb["History"], wb["Offset Data"]
@@ -213,13 +213,13 @@ def anchor_wells(wells, fit, OVR, anc):
 def engine_inputs(wb, dd, fit, setup, INP, OVR, LOE, WB=None, IBB=None):
     ws, B = wb["Inputs"], wb["Basins"]
     WB, IBB = WB or {}, IBB or {}
-    basins = [B.cell(4, c).value for c in range(4, 9)]
+    basins = [B.cell(4, c).value for c in range(4, 10)]
 
     def bvals(bn):
         col = 4 + basins.index(bn); ov = IBB.get(bn, {})
         return {k: float(ov[k]) if k in ov else float(INP[k]) if k in INP else float(B.cell(br, col).value) for k, br in T.BASIN_ROW.items()}
     inp = bvals(setup["basin"])
-    for k in ("tirr", "anchor", "mult", "life_yr", "dmin", "econ", "tol", "roy", "disc"):
+    for k in ("tirr", "anchor", "mult", "life_yr", "dmin", "econ", "tol", "roy", "disc", "rgp"):
         inp[k] = INP.get(k, ws[T.I[k]].value)
     inp["price"] = setup["price"]; inp["eff"] = f"{setup['eff'].year:04d}-{setup['eff'].month:02d}"
     inp["dm"] = -np.log(1 - inp["dmin"]); inp["life_m"] = min(T.NM, inp["life_yr"] * 12)

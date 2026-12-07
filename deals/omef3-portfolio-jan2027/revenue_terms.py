@@ -1,26 +1,90 @@
-"""Realized pricing terms for the Nelson / Carson wells (deal 01_04_NELSON), from Oxy (Anadarko E&P Onshore) revenue statements
-to OMEF III, checks 2156942 (Jul 2026) to 2217801 (Nov 2026), production months Jul-Sep 2026 (revenue_statements/; parsed by
-revenue_statements/parse_oxy.py, every check ties to its Check Total). Benchmarks: EIA monthly WTI Cushing spot Jul / Aug / Sep 2026
-$80.46 / $83.90 / $97.31, Henry Hub $2.89 / $2.78 / $2.95.
+"""Realized pricing terms for the OMEF III wells paid on the revenue statements Davis supplied (Dec 2026), applied per well in the
+PDP model (Wells p_* columns, run_write_pdp.py). Source: calibration/calibration.json (calibration/calibrate.py over the parsed
+EnergyLink statements, every check ties to its Check Total; Oxy Jul-Sep 2026 production, Bison IV / Anschutz / Petro-Hunt the fully
+paid months on the Sep-Nov 2026 checks; benchmarks EIA monthly WTI Cushing and Henry Hub spot).
 
-What the statements show (owner level, royalty / NPRI / ORRI interests):
-  Owner decimals equal Davis's list for every well (e.g. Nelson 35-19HZ 0.01384278). Statement volumes equal Enverus volumes.
-  NELSON oil: $84.70/bbl vs WTI $87.08 (-$2.38); no transportation charged to the royalty; severance / ad valorem 13.36%.
-  NELSON gas: sold as wet gas (1.35 BTU), $3.23/Mcf vs HH $2.87 (+$0.36), no separate NGL or condensate; processing fee 25.27%
-     of value charged to the royalty; no tax withheld on gas.
-  CARSON oil: -$2.28 to WTI, tax 10.13%. Gas: residue is 83% of the wellhead (Enverus) volume, $2.33/Mcf vs HH (-$0.55),
-     gathering + processing 53.9% of residue value; NGL 131.3 bbl per MMcf of residue at 34.8% of WTI (1.0% fee, 9.9% tax);
-     plant condensate 8.8 bbl/MMcf at 66.6% of WTI (11.3% fee, 10.1% tax).
+Each statement group's terms are taken as one set (operator x gas contract), not well by well, so a single odd month on one well
+does not move its forecast:
+  Oxy wet gas (Nelson, Burge Fed, FL Greens Fed, Speak Fed; 23 wells): gas sold wet, liquids in the gas price, processing fee per Mcf.
+  Oxy residue + NGL (Carson, Carter, Tedford, Thermo; 13 wells).
+  Bison IV residue + NGL (Barracuda, Benelli, Dittmer, Triggerfish, Whitetail Fed; 44 wells).
+  Anschutz residue + NGL (Gracie Fee, PRB; 5 wells).   Petro-Hunt (Lee 158-94-15A-27-1HS, Williston; 1 well, gas from one month).
 
-The PDP engine applies one tax rate to all revenue and no deducts to royalty interests, so each well's terms are expressed in
-its own parameters (Wells p_* columns) to give the same net revenue per wellhead bbl / Mcf:
-  Nelson: tax 13.36%; gas (1 - shrink) x (HH + 0.36) x (1 - 13.36%) = 74.73% x (HH + 0.36)  ->  shrink 13.75%, gas diff +$0.36,
-          NGL yield 0 (liquids are in the wet-gas price).
-  Carson: tax 10.13%; gas 83% x 46.1% x (HH - 0.55) -> shrink 57.42%, diff -$0.55; NGL + condensate -> 120.6 bbl/MMcf at 34.8% WTI.
+How the statement terms map onto the PDP engine (pdp_engine.well_cf), royalty wells with Inputs C43 = 1 (royalty bears gas G&P):
+  odiff  = oil differential to WTI less any oil transport charged to the royalty (the engine charges royalties no oil gathering)
+  shrink = 1 - residue / wellhead gas;  gdiff = residue price - HH;  ngly = NGL bbl per wellhead MMcf;  nglp = NGL price / WTI
+  gp     = gas + NGL deducts per wellhead Mcf (borne by the royalty through C43)
+  tax    = one rate on all revenue: the oil and gas / NGL statement rates blended by each group's revenue mix.
 """
-NELSON = dict(odiff=-2.38, gdiff=0.36, shrink=0.1375, ngly=0.0, nglp=0.30, tax1=0.1336, tax2=0.1336)
-CARSON = dict(odiff=-2.28, gdiff=-0.55, shrink=0.5742, ngly=120.6, nglp=0.348, tax1=0.1013, tax2=0.1013)
-NELSON_APIS = ["0512351242", "0512351243", "0512351244", "0512351246", "0512351249", "0512351250", "0512351251", "0512351252",
-               "0512351253", "0512351254"]          # Nelson 35-19, -8, -13, -16, -5, -17, -2, -15, -11, -3
-CARSON_APIS = ["0512348110", "0512348121"]          # Carson 1-4HZ, 1-2HZ
-REALIZED = {**{a: NELSON for a in NELSON_APIS}, **{a: CARSON for a in CARSON_APIS}}
+import json
+import os
+
+import numpy as np
+
+_CAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "calibration", "calibration.json")
+CAL = json.load(open(_CAL))
+
+GROUP_NAMES = {("Oxy (Anadarko)", "wet gas (liquids in the gas price)"): "Oxy wet gas",
+               ("Oxy (Anadarko)", "residue + NGL"): "Oxy residue + NGL",
+               ("Bison IV", "residue + NGL"): "Bison IV residue + NGL",
+               ("Anschutz", "residue + NGL"): "Anschutz residue + NGL",
+               ("Petro-Hunt", "residue + NGL"): "Petro-Hunt residue + NGL"}
+
+
+def _blend_tax(wells, g):
+    """Revenue-weighted tax: oil rate and gas / NGL rate, each well's streams per paid month."""
+    o = sum(w["oil_gross"] / max(1, len(w["months"].split(","))) for w in wells)
+    gn = sum((w["res_gross"] + w["ngl_gross"]) / max(1, len(w["gas_months"].split(","))) for w in wells if w["gas_months"])
+    return (g["oil_tax"] * o + g["tax"] * gn) / (o + gn)
+
+
+def group_terms():
+    out = {}
+    for g in CAL["by_operator"]:
+        key = (g["operator"], g["contract"])
+        if key not in GROUP_NAMES:
+            continue
+        ws = [w for w in CAL["wells"] if (w["operator"], w["contract"]) == key]
+        t = _blend_tax(ws, g)
+        ngly = 0.0 if not g["ngly"] or np.isnan(g["ngly"]) else g["ngly"]
+        nglp = 0.30 if g["nglp"] is None or np.isnan(g["nglp"]) else g["nglp"]
+        out[GROUP_NAMES[key]] = dict(odiff=round(g["odiff"] - (g["ogath"] or 0.0), 2), gdiff=round(g["gdiff"], 2), shrink=round(g["shrink"], 4),
+                                     ngly=round(ngly, 1), nglp=round(nglp, 3), gp=round(g["gp"], 2), tax1=round(t, 4), tax2=round(t, 4))
+    return out
+
+
+TERMS = group_terms()
+REALIZED, WELL_GROUP = {}, {}
+for w in CAL["wells"]:
+    gname = GROUP_NAMES.get((w["operator"], w["contract"]))
+    if gname:
+        api = w["api"][-10:]
+        REALIZED[api] = TERMS[gname]
+        WELL_GROUP[api] = (w["well"], gname)
+
+
+def backtest():
+    """Model net vs statement net per group (statement volumes, each month's benchmark prices)."""
+    rows = []
+    for gname, t in TERMS.items():
+        stmt = mod = 0.0
+        for w in CAL["wells"]:
+            if WELL_GROUP.get(w["api"][-10:], (None, None))[1] != gname:
+                continue
+            no, ng = max(1, len(w["months"].split(","))), max(1, len(w["gas_months"].split(","))) if w["gas_months"] else 0
+            stmt += (w["oil_gross"] - w["oil_ded"] - w["oil_tax"]) / no
+            mod += w["oil_vol"] / no * (w["oil_wti"] + t["odiff"]) * (1 - t["tax1"])
+            if ng:
+                stmt += (w["res_gross"] - w["res_ded"] - w["res_tax"] + w["ngl_gross"] - w["ngl_ded"] - w["ngl_tax"]) / ng
+                g = w["gas_wh"] / ng
+                wti = w["ngl_wti"] if w["ngl_wti"] and not np.isnan(w["ngl_wti"]) else w["oil_wti"]
+                mod += g * ((1 - t["shrink"]) * (w["res_hh"] + t["gdiff"]) + t["ngly"] / 1000 * wti * t["nglp"]) * (1 - t["tax1"]) - g * t["gp"]
+        rows.append((gname, stmt, mod))
+    return rows
+
+
+if __name__ == "__main__":
+    for k, v in TERMS.items():
+        print(f"{k:28s} {v}")
+    for g, s, m in backtest():
+        print(f"back-test {g:28s} statements ${s:>10,.0f}/mo  model ${m:>10,.0f}/mo  {m / s - 1:+.1%}")

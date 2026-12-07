@@ -1,0 +1,78 @@
+                                                                                                                                                                              EnergyLink Revenue Statement
+  Owner                                                                                   Operator                                                                                  Check
+
+  000577                                                                                  IRON OIL OPERATING LLC                                                                    Check Number                                                  8000000452
+  OSAGE MANKA ENERGY FUND II, LLC                                                         2507 MONTANA AVE                                                                          Check Amount                                                        33.68
+  2142 LOWELL BLVD                                                                        BILLINGS, MT 59101-2339
+                                                                                                                                                                                    Check Date                                                   June 26, 2026
+  DENVER, CO 80211                                                                        (406) 318-8015
+                                                                                                                                                                                    Check Type                                                           ACH
+
+
+
+
+Copyright Notice
+© 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+Data, reports, user interface, software and other content which is accessed by users through EnergyLink constitutes copyright protected content owned by Enverus. Any unauthorized copying, scraping, downloading,
+retransmission, redistribution, reproduction, republishing or other duplication or modification of copyright protected content is a violation of Canadian and US federal copyright laws and may be subject to legal action. Other than
+PDF copies for use in an unmodified format by authorized users, no one has permission to copy, scrape, download, retransmit, redistribute, reproduce, republish, duplicate, modify or make public for commercial use this copyright
+protected content, in any form, without the express written permission of Enverus.
+
+                                                                                                                                              Property Values                                                          Owner Share
+                                                                                                   Production                                                                                    Owner       Distribution
+                                       Type                                                                                BTU         Volume              Price               Value                                                 Volume              Value
+                                                                                                        Date                                                                                    Interest         Interest
+
+
+  Property:           00003.01                                              PATTEN 2-27-22H, SECTION: 34 TOWNSHIP: 153-N RANGE: 089-W, State: ND, County: MOUNTRAIL
+
+  GAS
+                                       WB                                                               Apr 26          1.1100         2,367.15              2.63          6,231.47         0.00228516       0.00228516                   5.41          14.24
+                                          SEVERANCE TAX                                                 Apr 26                                                              (165.90)        0.00228516       0.00228516                                  (0.38)
+                                                                                                                                                                                                               Total GAS                  5.41          13.86
+  PLANT PRODUCTS
+                                       WB                                                               Apr 26                       21,394.00               0.93         19,890.25         0.00228516       0.00228516                  48.89          45.45
+                                          TRANSPORTATION                                                Apr 26                                                            (3,749.12)        0.00228516       0.00228516                                  (8.57)
+                                          SEVERANCE TAX                                                 Apr 26                                                              (619.76)        0.00228516       0.00228516                                  (1.42)
+                                          PROCESSING                                                    Apr 26                                                           (12,732.61)        0.00228516       0.00228516                                (29.10)
+                                                                                                                                                                                              Total PLANT PRODUCTS                       48.89            6.36
+                                                                                                                                                                                                           Total Property                               20.22
+
+
+  Property:           00004.01                                              PATTEN 3-27-15H, SECTION: 34 TOWNSHIP: 153-N RANGE: 089-W, State: ND, County: MOUNTRAIL
+
+  GAS
+                                       WB                                                               Apr 26          1.1100         2,362.14              2.63          6,218.30         0.00152344       0.00152344                   3.60           9.47
+                                          SEVERANCE TAX                                                 Apr 26                                                              (165.55)        0.00152344       0.00152344                                  (0.25)
+                                                                                                                                                                                                               Total GAS                  3.60            9.22
+  PLANT PRODUCTS
+                                       WB                                                               Apr 26                       21,348.78               0.93         19,848.20         0.00152344       0.00152344                  32.52          30.24
+                                          SEVERANCE TAX                                                 Apr 26                                                              (618.44)        0.00152344       0.00152344                                  (0.94)
+                                          PROCESSING                                                    Apr 26                                                           (12,705.70)        0.00152344       0.00152344                                (19.36)
+                                          TRANSPORTATION                                                Apr 26                                                            (3,741.20)        0.00152344       0.00152344                                  (5.70)
+                                                                                                                                                                                              Total PLANT PRODUCTS                       32.52            4.24
+                                                                                                                                                                                                           Total Property                               13.46
+
+                                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                                     Generated on Tuesday, June 16, 2026 7:42 PM                                                                                                   Page 1 of 2
+                                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number     8000000452                Owner   000577 OSAGE MANKA ENERGY FUND II, LLC                                                 Operator IRON OIL OPERATING LLC
+
+                                                                                                                      Property Values                                                     Owner Share
+                                                                           Production                                                                                 Owner      Distribution
+                              Type                                                                 BTU         Volume               Price               Value                                       Volume       Value
+                                                                                Date                                                                                 Interest        Interest
+
+
+
+                                             Owner Gross Value            Owner Deductions                         Owner Taxes          Non Revenue Deductions                  Owner Net Value
+                              Check Total               99.40                          (62.73)                             (2.99)                                                         33.68
+                              Year to Date          18,723.42                                                                                                                        17,344.26
+
+
+
+
+                                                                Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                             Generated on Tuesday, June 16, 2026 7:42 PM                                                                                   Page 2 of 2
+                                                                          © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

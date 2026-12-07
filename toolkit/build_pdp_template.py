@@ -25,7 +25,7 @@ Layout (all live formulas; blue = input, grey = written by pdp_fit.py / write_pd
   Offset Data    the offsets' anchored P25 / P50 / P75 by forecast month (from pdp_fit.py)
 """
 import os, sys, datetime as dt
-AREA0 = 95     # first Summary 'By area' row (names written by write_pdp.py)
+AREA0 = 96     # first Summary 'By area' row (names written by write_pdp.py)
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter as L
@@ -37,6 +37,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 NW, NM, NK, NH = 150, 480, 120, 360         # wells, cash-flow months, forecast months checked, history months
 W0 = 7                                       # first Wells row
+NB = 6                                       # basin columns on the Basins tab (D:I)
 M0, M1 = 39, 39 + NM - 1                     # matrix data rows (helper rows 5-36 above, header M0 - 1)
 P0, P1 = 6, 6 + NM - 1                       # Package data rows (totals row 4, header row 5); Package row = matrix row - (M0 - P0)
 NA_ROWS = 40                                 # Summary 'By area' rows
@@ -128,7 +129,7 @@ def wref(key, row, absolute=True):
 I = dict(name="C6", operator="C7", dtype="C8", basin="C9", eff="C10", price="C11", tirr="C12", anchor="C13", mult="C14",
          life_yr="C15", dmin="C16", econ="C17", tol="C18", deck="C19", flat_oil="C20", flat_gas="C21", rev_from="C22",
          odiff="C24", ogath="C25", gdiff="C26", shrink="C27", ngly="C28", nglp="C29", gp="C30",
-         tax1="C33", tax2="C34", loe_fix="C35", loe_mcf="C36", loe_bbl="C37", wor="C38", swd="C39", pa="C40", roy="C41", disc="C42",
+         tax1="C33", tax2="C34", loe_fix="C35", loe_mcf="C36", loe_bbl="C37", wor="C38", swd="C39", pa="C40", roy="C41", disc="C42", rgp="C43",
          dm="C45", life_m="C46")
 IA = {k: f"Inputs!${v[0]}${v[1:]}" for k, v in I.items()}
 BASIN_ROW = dict(odiff=5, ogath=6, gdiff=7, shrink=8, ngly=9, nglp=10, gp=11, tax1=12, tax2=13, loe_fix=14, loe_mcf=15, loe_bbl=16,
@@ -148,24 +149,24 @@ def build(out):
 
     # ------------------------------------------------------------ Basins (copied)
     sb, b = src["Basins"], wb["Basins"]
-    for row in sb.iter_rows(min_row=1, max_row=sb.max_row, max_col=9):
+    for row in sb.iter_rows(min_row=1, max_row=sb.max_row, max_col=10):
         for c in row:
             if c.value is not None:
                 n = b.cell(c.row, c.column, c.value)
                 n.number_format = c.number_format
                 if c.row == 4:
                     n.font = HDR_FONT; n.fill = HDR_FILL; n.alignment = WRAP
-                elif c.column >= 4 and c.column <= 8 and c.row >= 5:
+                elif c.column >= 4 and c.column <= 9 and c.row >= 5:
                     n.font = BLUE
     b["B2"].font = TITLE
-    b["B3"].alignment = WRAP; b.merge_cells("B3:I3"); b.row_dimensions[3].height = 60
-    for col, w in zip("BCDEFGHI", [34, 9, 13, 11, 12, 15, 17, 90]):
+    b["B3"].alignment = WRAP; b.merge_cells("B3:J3"); b.row_dimensions[3].height = 60
+    for col, w in zip("BCDEFGHIJ", [34, 9, 13, 11, 12, 15, 17, 14, 90]):
         b.column_dimensions[col].width = w
     b["C4"] = "Inputs cell"
     for p, r in BASIN_ROW.items():
         b.cell(r, 3, I[p])
     for r in range(5, 20):
-        b.cell(r, 9).alignment = WRAP
+        b.cell(r, 10).alignment = WRAP
 
     # ------------------------------------------------------------ Inputs
     ws = wb["Inputs"]
@@ -181,7 +182,7 @@ def build(out):
         ("operator", "Operator", "", ""),
         ("dtype", "Deal type", "Working interest", "Working interest = we pay our WI share of LOE, deducts and P&A and receive our NRI. Minerals = royalty / ORRI: "
          "our NRI (Wells column K) of revenue less production taxes only. Either way a well stops when it is uneconomic to the operator (8/8 basis)."),
-        ("basin", "Basin (sets pricing, cost and tax defaults)", "DJ (CO)", "Defaults on the Basins tab; override any one in column E (all basins) or by basin in columns M:Q. A well with its own basin on Wells uses that basin's column G:K."),
+        ("basin", "Basin (sets pricing, cost and tax defaults)", "DJ (CO)", "Defaults on the Basins tab; override any one in column E (all basins) or by basin in columns N:S. A well with its own basin on Wells uses that basin's column G:L."),
         ("eff", "Effective date (first cash-flow month, price paid)", dt.datetime(2026, 12, 1), "Month 0 of the Package. Production between the last reported month (Wells G) and this date is forecast and belongs to the seller."),
         ("price", "Asking / offered price ($, total)", 0, "Paid in month 0. Summary also solves the max price for the target IRR (C12)"),
         ("tirr", "Target IRR", 0.20, "Fund screen 20%"),
@@ -218,32 +219,35 @@ def build(out):
                   loe_bbl="Variable LOE ($/bbl oil)", wor="Water-oil ratio (bbl/bbl)", swd="Water disposal ($/bbl)", pa="Plugging and abandonment, 8/8 ($/well)")
     fmts = dict(odiff='"$"0.00', ogath='"$"0.00', gdiff='"$"0.00', shrink="0.0%", ngly="0", nglp="0.0%", gp='"$"0.00', tax1="0.0%", tax2="0.0%",
                 loe_fix="$#,##0", loe_mcf='"$"0.00', loe_bbl='"$"0.00', wor="0.00", swd='"$"0.00', pa="$#,##0")
-    # per-basin values used (G:K) and per-basin overrides (M:Q): a well uses the column of its basin (Wells 'Basin used')
+    # per-basin values used (G:L) and per-basin overrides (N:S): a well uses the column of its basin (Wells 'Basin used')
     ws["G21"] = "Values used by basin (wells in that basin use this column)"; ws["G21"].font = BOLD
-    ws["M21"] = "Per-basin override (blank = column E, then the basin default)"; ws["M21"].font = BOLD
-    for j in range(5):
+    ws["N21"] = "Per-basin override (blank = column E, then the basin default)"; ws["N21"].font = BOLD
+    for j in range(NB):
         bc = L(4 + j)
-        hdr(ws, 22, 7 + j, f"=Basins!{bc}$4", 13); hdr(ws, 22, 13 + j, f"=Basins!{bc}$4", 13)
-    ws.column_dimensions["F"].width = 3; ws.column_dimensions["L"].width = 3
+        hdr(ws, 22, 7 + j, f"=Basins!{bc}$4", 13); hdr(ws, 22, 14 + j, f"=Basins!{bc}$4", 13)
+    ws.column_dimensions["F"].width = 3; ws.column_dimensions["M"].width = 3
     for k, br in BASIN_ROW.items():
         r = int(I[k][1:])
         ws.cell(r, 2, labels[k])
-        for j in range(5):
-            bc, oc_ = L(4 + j), L(13 + j)
+        for j in range(NB):
+            bc, oc_ = L(4 + j), L(14 + j)
             ws.cell(r, 7 + j, f"=IF(ISNUMBER({oc_}{r}),{oc_}{r},IF(ISNUMBER($E{r}),$E{r},Basins!{bc}{br}))").number_format = fmts[k]
-            x = ws.cell(r, 13 + j); x.font = BLUE; x.fill = INP_FILL; x.number_format = fmts[k]
-        ws.cell(r, 3, f'=INDEX($G{r}:$K{r},MATCH({IA["basin"]},$G$22:$K$22,0))').number_format = fmts[k]
-        ws.cell(r, 4, f'=IF(ISNUMBER(INDEX($M{r}:$Q{r},MATCH({IA["basin"]},$M$22:$Q$22,0))),"Per-basin override",IF(ISNUMBER($E{r}),"Override for this deal (all basins)","Basin default ("&{IA["basin"]}&"); see the Basins tab"))')
+            x = ws.cell(r, 14 + j); x.font = BLUE; x.fill = INP_FILL; x.number_format = fmts[k]
+        ws.cell(r, 3, f'=INDEX($G{r}:$L{r},MATCH({IA["basin"]},$G$22:$L$22,0))').number_format = fmts[k]
+        ws.cell(r, 4, f'=IF(ISNUMBER(INDEX($N{r}:$S{r},MATCH({IA["basin"]},$N$22:$S$22,0))),"Per-basin override",IF(ISNUMBER($E{r}),"Override for this deal (all basins)","Basin default ("&{IA["basin"]}&"); see the Basins tab"))')
         ws.cell(r, 5).font = BLUE; ws.cell(r, 5).fill = INP_FILL; ws.cell(r, 5).number_format = fmts[k]
     ws["B41"] = "Royalty owners bear deducts (1 = yes, 0 = no)"; ws["C41"] = 0; ws["C41"].font = BLUE
     ws["D41"] = "0 = the WI pays 100% of gathering / processing (conservative). Check the leases and check stubs."
+    ws["B43"] = "Minerals / royalty: bears gas G&P (1 = yes, 0 = no)"; ws["C43"] = 1; ws["C43"].font = BLUE; ws["C43"].fill = INP_FILL
+    ws["D43"] = ("Wells with WI 0 (royalty, ORRI, minerals): 1 = the royalty bears its NRI share of the gas gathering / processing fee "
+                 "(Inputs C30 by basin) but not oil gathering, as seen on the DJ, PRB and Williston check stubs (Dec 2026). 0 = cost-free royalty.")
     ws["B42"] = "Discount rate (PV)"; ws["C42"] = 0.10; ws["C42"].font = BLUE; ws["C42"].number_format = "0.0%"
     ws["D42"] = "Mid-month discounting from the effective date; PV15 and PV20 also shown"
     sub(ws, 44, "Derived")
     ws["B45"] = "Terminal decline, nominal (1/yr)"; ws["C45"] = f"=-LN(1-{I['dmin']})"; ws["C45"].number_format = "0.0000"
     ws["B46"] = "Maximum life (months)"; ws["C46"] = f"=MIN({NM},{I['life_yr']}*12)"
     dv = DataValidation(type="list", formula1='"Working interest,Minerals"'); ws.add_data_validation(dv); dv.add(I["dtype"])
-    dv = DataValidation(type="list", formula1="=Basins!$D$4:$H$4"); ws.add_data_validation(dv); dv.add(I["basin"])
+    dv = DataValidation(type="list", formula1="=Basins!$D$4:$I$4"); ws.add_data_validation(dv); dv.add(I["basin"])
     dv = DataValidation(type="list", formula1='"Fit,Actual"'); ws.add_data_validation(dv); dv.add(I["anchor"])
     dv = DataValidation(type="list", formula1='"0,1"'); ws.add_data_validation(dv); dv.add(I["econ"])
 
@@ -275,7 +279,7 @@ def build(out):
     w["B3"].alignment = WRAP; w.merge_cells("B3:N3"); w.row_dimensions[3].height = 45
     groups = [("num", "lnri", "Well"), ("loe_ovr", "mult", "Inputs"), ("o_qfit", "o_note", "Oil: fitted"), ("o_q_ovr", "o_b_ovr", "Oil: overrides"),
               ("o_q", "o_qsw", "Oil: used"), ("g_qfit", "g_note", "Gas: fitted"), ("g_q_ovr", "g_b_ovr", "Gas: overrides"), ("g_q", "g_qsw", "Gas: used"),
-              ("k0", "basin_u", "Timing and interests used"), ("p_odiff", "p_pa", "Pricing and costs used (the well's basin, Inputs G:K)"),
+              ("k0", "basin_u", "Timing and interests used"), ("p_odiff", "p_pa", "Pricing and costs used (the well's basin, Inputs G:L)"),
               ("o_start", "g_sh", "Fit parameters (Well Review chart)"), ("pv10", "boed", "Results"),
               ("cap_owe", "close", "Closing: capex owed and revenue owed before the effective date (Inputs C22), both in month 0")]
     for a, z, t in groups:
@@ -298,7 +302,7 @@ def build(out):
         f["basin_u"] = f'=IF({WL["name"]}{r}="","",IF(LEN({WL["basin"]}{r})>0,{WL["basin"]}{r},{IA["basin"]}))'
         for k in PARAMS:
             ir = I[k][1:]
-            f[f"p_{k}"] = f'=IF({WL["name"]}{r}="",0,INDEX(Inputs!$G${ir}:$K${ir},MATCH({WL["basin_u"]}{r},Inputs!$G$22:$K$22,0)))'
+            f[f"p_{k}"] = f'=IF({WL["name"]}{r}="",0,INDEX(Inputs!$G${ir}:$L${ir},MATCH({WL["basin_u"]}{r},Inputs!$G$22:$L$22,0)))'
         for s in ("o", "g"):
             q, da, bb = WL[f"{s}_q"], WL[f"{s}_dau"], WL[f"{s}_bu"]
             f[f"{s}_q"] = (f'=IF(ISNUMBER({WL[s + "_q_ovr"]}{r}),{WL[s + "_q_ovr"]}{r},IF({IA["anchor"]}="Actual",N({WL[s + "_qact"]}{r}),'
@@ -414,7 +418,7 @@ def build(out):
                             f"=IF({X}$6=0,0,IF({IA['econ']}=0,IF({o}+{g}>0,1,0),IF(AND({prev}=1,{op8}>0),1,0)))")
             ev = f"({X}$6-'M On'!{X}{r})" if j == 0 else f"('M On'!{X}{r - 1}-'M On'!{X}{r})"
             wb["M Net"].cell(r, MC0 + i - 1,
-                             f"='M On'!{X}{r}*({X}$15*'M RevAT'!{X}{r}-{X}$17*{ded}-{X}$16*({X}$21+{loe_var}))-{X}$16*{P_['pa']}*{ev}"
+                             f"='M On'!{X}{r}*({X}$15*'M RevAT'!{X}{r}-{X}$17*{ded}-{X}$16*({X}$21+{loe_var})-IF({X}$16=0,{IA['rgp']}*{X}$15*{g}*{P_['gp']},0))-{X}$16*{P_['pa']}*{ev}"
                              + (f"+{X}$37" if j == 0 else ""))
 
     # ------------------------------------------------------------ Offset Map (filled by write_pdp.py via offset_map.py)
@@ -454,7 +458,8 @@ def build(out):
             13: f"=J{pr}+K{pr}+L{pr}",
             14: f"=M{pr}-SUMPRODUCT({rng('M RevAT', r)},{rng('M On', r)},{hrow('M On', 15)})",
             15: (f"=SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 17)},{hrow('M On', PR['gp'])})"
-                 f"+SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 17)},{hrow('M On', PR['ogath'])})"),
+                 f"+SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 17)},{hrow('M On', PR['ogath'])})"
+                 f"+{IA['rgp']}*SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},({hrow('M On', 16)}=0)*{hrow('M On', 15)},{hrow('M On', PR['gp'])})"),
             16: (f"=SUMPRODUCT({rng('M On', r)},{hrow('M On', 18)})+SUMPRODUCT({rng('M Gas', r)},{rng('M On', r)},{hrow('M On', 16)},{hrow('M On', PR['loe_mcf'])})"
                  f"+SUMPRODUCT({rng('M Oil', r)},{rng('M On', r)},{hrow('M On', 16)},{hrow('M On', PR['voil'])})"),
             17: (f"=SUMPRODUCT({hrow('M On', 6)}-{rng('M On', r)},{hrow('M On', 16)},{hrow('M On', PR['pa'])})" if j == 0 else
@@ -814,10 +819,10 @@ def build(out):
             x = S.cell(rt, c_, f"=SUM({L(c_)}{r0 + 2}:{L(c_)}{rt - 1})"); x.font = BOLD
             x.number_format = S.cell(r0 + 2, c_).number_format
         return rt
-    basins = [f"=Basins!{L(4 + j)}$4" for j in range(5)]
+    basins = [f"=Basins!{L(4 + j)}$4" for j in range(NB)]
     rt = roll(77, "By basin", basins, "basin_u")
     rt = roll(rt + 2, "By interest type", ["WI", "Royalty"], "itype")
-    assert rt == 90, rt
+    assert rt == 91, rt
     S.cell(rt + 2, 2, "Total ties to C11 / C12 when every well is in a row above; area names are written by write_pdp.py (Wells 'Area / pad').").font = Font(italic=True, color="808080")
     roll(AREA0 - 2, "By area", [None] * NA_ROWS, "area")
     wb.calculation.fullCalcOnLoad = True

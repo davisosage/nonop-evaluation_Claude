@@ -36,7 +36,8 @@ cols = ["Deal Name", "Project", "Lease", "Well", "API (as listed)", "Operator", 
 header(ad, 4, cols, [22, 10, 20, 20, 17, 22, 9, 9, 10, 11, 12, 9, 34, 11, 11, 11, 11, 11, 11, 11, 12, 12, 70])
 ad["A1"] = "OMEF III portfolio: remaining value by asset"; ad["A1"].font = T
 ad["A2"] = "Effective 1/1/2027; flat $70.00 WTI / $3.25 HH; mid-month discounting. Values are outputs of the PDP model and type-curve engine (portfolio_value.py). WI / NRI in percent, as listed."; ad["A2"].font = I
-from revenue_terms import REALIZED as REAL
+from revenue_terms import REALIZED as REAL, WELL_GROUP, TERMS, backtest
+import portfolio_value as PV
 mult0 = {a for a, v in pdd.OVERRIDES.items() if v.get("mult") == 0}
 r = 5
 for _, x in lst.sort_values(["DEAL_NAME", "RES_CAT", "LEASE", "WELL_NO"]).iterrows():
@@ -48,13 +49,17 @@ for _, x in lst.sort_values(["DEAL_NAME", "RES_CAT", "LEASE", "WELL_NO"]).iterro
         f = fit[key]; zone = pdd.SUBJECT[key][5]; lat = pdd.SUBJECT[key][1]
         method = "PDP: hyperbolic fit to own history (PDP model)"
         if key in mult0: note = "Inactive / shut in (few producing days in the last 6 reported months): no value; confirm status with the operator. "
-        if key in REAL: note = "Pricing, deducts and taxes from Oxy revenue statements (Jul-Sep 2026 production), not basin defaults. "
+        if key in REAL: note = f"Pricing, deducts and taxes from the {WELL_GROUP[key][1]} revenue statements (Jul-Nov 2026 checks), not basin defaults. "
         if key == "3306105494": note = "Oil set to the offsets' P50 (12 months, loose fit), carried from the Nov 24 package. "
         cat = "1PDP"
+    elif sp and x.LEASE == "RILEY FED":
+        zone, lat, cat = sp["zone"], sp["lat"], "1PDP"
+        method = "Producing (Anschutz statements), not yet in Enverus: Torch Feds Mowry type curve from first production Jun 2026"
+        note = ("Listed 1PDP with no API. Anschutz statements show it producing (Aug 13,749 / Sep 12,778 bbl gross, decimal 0.00004058), "
+                "matching curve months 3-4; not in Enverus yet. Lateral 9,567 ft from its sister Riley Fed 16 MH (49-005-79267). ")
     elif sp:
         zone, lat, cat = sp["zone"], sp["lat"], sp["cat"]
         method = f"Type curve: {sp['curve']} moved to the lateral; first production {'Jan 2028' if cat == '2DUC' else 'Jan 2029'}"
-        if x.LEASE == "RILEY FED": note = "Listed 1PDP with no API; Enverus 49-005-79263 is a pending Mowry permit with no production, so valued as a 3PUD on the Torch Feds Mowry curve. "
         if x.LEASE == "ACACIA" and x.WELL_NO == "17-1HZ": note = "Permit lateral 21,792 ft exceeds the well's 18,294 ft MD: 10,500 ft used (sibling laterals). "
         if x.LEASE == "TORCH FEDS": note = "Non-op WI 0.04%, NRI 0.032% (0.04% x 80%, per Davis). Net D&C 3 months before first production: " + ("$14.13MM gross (Anschutz Overtime Fed MH AFE, Nov 2026). " if zone == "MOWRY" else "$12.0MM gross (assumed). ")
         if x.LEASE == "SLUICE" and x.WELL_NO.endswith("2TH"): note = "Enverus: permit expired (Rockies Resources); valued as a 3PUD per Davis. "
@@ -180,7 +185,7 @@ one("mountain-view", "Mountain View: Niobrara A/B/C", "10_STEINBOCK: 10 DUC + 12
 one("ruh-state", "Ruh State: Niobrara A/B/C", "11_OMEF II MINERALS: 8 DUC (Verdad)", "Only 5 of 21 offsets have 24+ months (2024-25 Purcell / Whitetail Fed wells): b less certain.")
 zones("acacia", ["11_OMEF II MINERALS: 5 Niobrara 3PUD (Oxy)", "11_OMEF II MINERALS: 3 Codell 3PUD (Oxy)"], ["", "gas b near the 2.0 cap; older (2019) Oxy Codell completions dominate the 10-mile set"])
 one("sluice", "Sluice: Turner", "11_OMEF II MINERALS: 2 3PUD")
-zones("torch-feds", ["11_OMEF II MINERALS: Torch Feds 14 MH (WI) and Riley Fed 15W MH", "11_OMEF II MINERALS: Torch Feds 15 NH (WI)"],
+zones("torch-feds", ["11_OMEF II MINERALS: Torch Feds 14 MH (WI) and Riley Fed 15 MH (producing)", "11_OMEF II MINERALS: Torch Feds 15 NH (WI)"],
       ["only 16 months in the mean; gas b near the 2.0 cap", "only 18 months in the mean; oil b 1.5 (young Anschutz wells)"])
 for i, row_ in enumerate(rows):
     for c, v in enumerate(row_, 1):
@@ -206,11 +211,12 @@ items = [
  ("Sullivan", "The 10 Sullivan wells (SM Energy, 11_OMEF II MINERALS) are on the list but were included by mistake (Davis, 12/7/2026): removed from the valuation."),
  ("Inactive producers", "Will Trust 6-62-10-3230B2 had few producing days in their last 6 reported months: no value (multiplier 0), as in the Nov 24 package. Confirm status with SM."),
  ("DUC timing", "First production Jan 2028 (Davis: producing 12/31/2027)."),
- ("3PUD timing", "First production Jan 2029 (Davis: producing 12/31/2028). Riley Fed (listed 1PDP, no API) is a pending permit in Enverus with no production: valued as a 3PUD."),
+ ("3PUD timing", "First production Jan 2029 (Davis: producing 12/31/2028)."),
+ ("Riley Fed 15 MH", "Listed 1PDP with no API and not yet in Enverus, but producing on the Anschutz statements (Aug 2026 13,749 bbl, Sep 12,778 bbl gross; decimal 0.00004058). Valued as producing on the Torch Feds Mowry curve from first production Jun 2026 (the statement months match curve months 3-4), at its sister Riley Fed 16 MH's 9,567 ft lateral."),
  ("Not valued", "Huett / Parsnip Fed 11 DUCs (NRI blank; Davis: leave at zero); Gravity (EOG, 4) and HLR 3769-17-8 (Finley, 3) 3PUDs (NRI 0); Torch Feds Parkman, Shannon, Sussex and Muddy wells (too few offsets for a type curve)."),
  ("Sluice", "Valued as 3PUDs at the listed NRI (Davis), although Enverus shows the 2TH permit expired and the 1TH pending (EMEP II)."),
- ("Nelson / Carson realized terms", "From Oxy revenue statements to OMEF III (checks Jul-Nov 2026, production Jul-Sep 2026; owner decimals and volumes match the list and Enverus): Nelson oil WTI -$2.38, 13.36% tax, no transport to the royalty; Nelson gas sold wet (1.35 BTU) at HH +$0.36/Mcf less a 25.3% processing fee, no separate NGLs, no gas tax. Carson oil WTI -$2.28, 10.1% tax; residue 83% of wellhead gas at HH -$0.55 less 53.9% gathering / processing; NGL 131 bbl/MMcf of residue at 34.8% of WTI plus condensate. Entered per well in the PDP model (Wells p_* columns, blue) as the equivalent shrink / differential / NGL / tax; at Jul-Sep 2026 prices they reproduce the statements' $17,694 within 0.1% (basin defaults gave $23,897). Source file: revenue_terms.py."),
- ("Pricing and costs", "Per-basin defaults from the model's Basins table (DJ: oil -$2.50, gas -$0.60, 25% shrink, 110 bbl/MMcf NGL at 30% of WTI, 8% production taxes; PRB: oil -$3.00, gas -$0.60, 20% shrink, 95 bbl/MMcf NGL at 27% of WTI, 12.5% taxes). Royalty and mineral interests bear no gathering / processing deducts or LOE (as in the Nov 24 package)."),
+ ("Statement terms", "Wells paid on Davis's revenue statements (Oxy, Bison IV, Anschutz, Petro-Hunt; checks Jul-Nov 2026; every check ties) use their statement group's realized terms in the PDP model (Wells p_* columns, blue; revenue_terms.py, calibration/calibrate.py): " + "; ".join(f"{g}: oil {t['odiff']:+.2f} to WTI (net of oil transport), residue {1 - t['shrink']:.0%} of wellhead at HH {t['gdiff']:+.2f}, NGL {t['ngly']:.0f} bbl/MMcf at {t['nglp']:.0%} of WTI, G&P ${t['gp']:.2f}/Mcf, taxes {t['tax1']:.1%}" for g, t in TERMS.items()) + ". Back-test at each month's actual prices: " + ", ".join(f"{g} {m / s_ - 1:+.1%}" for g, s_, m in backtest()) + " vs the statements."),
+ ("Pricing and costs", f"Wells without statements: the model's basin defaults, recalibrated on the statements (Dec 2026). DJ: oil {PV.P_DJ['odiff']:+.2f}, gas {PV.P_DJ['gdiff']:+.2f}, {PV.P_DJ['shrink']:.0%} shrink, {PV.P_DJ['ngly']:.0f} bbl/MMcf NGL at {PV.P_DJ['nglp']:.0%} of WTI, G&P ${PV.P_DJ['gp']:.2f}/Mcf, {PV.P_DJ['tax1']:.0%} taxes. PRB: oil {PV.P_PRB['odiff']:+.2f}, gas {PV.P_PRB['gdiff']:+.2f}, {PV.P_PRB['shrink']:.0%} shrink, {PV.P_PRB['ngly']:.0f} bbl/MMcf at {PV.P_PRB['nglp']:.0%} of WTI, G&P ${PV.P_PRB['gp']:.2f}/Mcf, {PV.P_PRB['tax1']:.1%} taxes. Royalty and mineral interests bear their NRI share of gas gathering / processing (as on every statement) but no oil transport or LOE (Inputs C43 = 1)."),
  ("Torch Feds WI costs", "Its share of deducts, LOE ($8,500/well/month fixed + variable, PRB defaults), P&A ($175,000 8/8) and D&C 3 months before first production: Mowry $14.13MM gross (Anschutz Overtime Fed 4676-35-14-15 MH AFE, Nov 2026), Niobrara $12.0MM gross (assumed). Both are negative at PV10 at 0.04% WI."),
  ("Economic limit", "A well stops the first month its 8/8 operating cash flow at an 80% lease NRI is not positive (royalty wells too, since the operator plugs them). 40-year cap."),
  ("Laterals", "Enverus permit laterals. Acacia 17-1HZ permit lateral (21,792 ft) exceeds its 18,294 ft MD: 10,500 ft used."),

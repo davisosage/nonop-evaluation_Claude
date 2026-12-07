@@ -13,7 +13,7 @@ P["B3"] = (f"Davis's flat deck for the OMEF III portfolio evaluation (Dec 7, 202
 wb["Summary"]["D5"] = f"Strip = Davis's flat deck (${OIL:.2f} WTI / ${GAS:.2f} HH every month, Prices tab); flat decks hold WTI / HH flat"
 wb.save(tpl)
 import write_pdp, openpyxl.workbook.workbook as OW
-sys.path.insert(0, H); from revenue_terms import REALIZED          # per-well realized terms from Oxy statements
+sys.path.insert(0, H); from revenue_terms import REALIZED, WELL_GROUP   # realized terms by statement group
 import build_pdp_template as T
 from openpyxl.comments import Comment
 _ei = write_pdp.engine_inputs
@@ -32,7 +32,7 @@ def _save_with_terms(self, filename):                                 # workbook
             if api in REALIZED:
                 for k, v in REALIZED[api].items():
                     c = W.cell(r, T.WC["p_" + k]); c.value = v; c.font = openpyxl.styles.Font(name="Arial", color="0000FF")
-                c = W.cell(r, T.WC["p_odiff"]); c.comment = Comment("Realized terms from Oxy revenue statements Jul-Nov 2026 (revenue_terms.py)", "Claude")
+                c = W.cell(r, T.WC["p_odiff"]); c.comment = Comment(f"Realized terms, {WELL_GROUP[api][1]} revenue statements Jul-Nov 2026 (revenue_terms.py)", "Claude")
     return _save(self, filename)
 OW.Workbook.save = _save_with_terms
 write_pdp.TEMPLATE = tpl

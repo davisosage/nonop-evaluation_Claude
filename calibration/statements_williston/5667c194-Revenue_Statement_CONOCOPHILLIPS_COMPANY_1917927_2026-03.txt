@@ -1,0 +1,101 @@
+                                                                                                                                                                                                              Revenue Statement
+
+  Owner                                                                                   Operator                                                                                  Check
+
+  1168185443                                                                              CONOCOPHILLIPS COMPANY                                                                    Check Number                                                      1917927
+  OSAGE MANKA ENERGY FUND II LLC                                                          22295 NETWORK PLACE CHICAGO, IL 60673-1222                                                Check Amount                                                    17,861.82
+  2142 LOWELL BLVD
+                                                                                                                                                                                    Check Date                                                   April 01, 2026
+  DENVER, CO 80211                                                                        A-F CALL (918) 661-0903 or EMAIL A-FORU@COP.COM
+                                                                                          G-N CALL (918) 661-0904 or EMAIL G-NORU@COP.COM                                           Check Type                                                          Check
+                                                                                          O-Z CALL (918) 661-0905 or EMAIL O-ZORU@COP.COM
+                                                                                          www.conocophillips.com/us-interest-owners
+
+
+Copyright Notice
+© 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+Data, reports, user interface, software and other content which is accessed by users through EnergyLink constitutes copyright protected content owned by Enverus. Any unauthorized copying, scraping, downloading,
+retransmission, redistribution, reproduction, republishing or other duplication or modification of copyright protected content is a violation of Canadian and US federal copyright laws and may be subject to legal action. Other than
+PDF copies for use in an unmodified format by authorized users, no one has permission to copy, scrape, download, retransmit, redistribute, reproduce, republish, duplicate, modify or make public for commercial use this copyright
+protected content, in any form, without the express written permission of Enverus.
+
+                                                                                                                                              Property Values                                                          Owner Share
+                                                                                                   Production            BTU /                                                                   Owner       Distribution
+                                       Type                                                                                            Volume              Price               Value                                                 Volume              Value
+                                                                                                        Date            Gravity                                                                 Interest         Interest
+
+
+  Property:           791435                                                BJORGE 41-18H, State: ND, County: DUNN
+
+  OIL
+                                       WORKING INTEREST                                                 Nov 25                       43,172.37              57.58     2,485,916.44          0.00241001       0.00241001              104.05           5,991.09
+                                              Net Price: 47.5555
+                                          TRANSPORTATION                                                Nov 25                                                         (204,712.52)         0.00241001       0.00241001                                (493.34)
+                                          TAX                                                           Nov 25                                                         (228,120.20)         0.00241001       0.00241001                                (549.74)
+                                       WORKING INTEREST                                                 Dec 25                       10,955.21              55.17       604,392.13          0.00241001       0.00241001                  26.40        1,456.61
+                                              Net Price: 46.4706
+                                          TRANSPORTATION                                                Dec 25                                                           (38,732.79)        0.00241001       0.00241001                                 (93.32)
+                                          TAX                                                           Dec 25                                                           (56,565.64)        0.00241001       0.00241001                                (136.30)
+                                       WORKING INTEREST                                                 Jan 26                       21,704.64              57.58     1,249,749.97          0.00241001       0.00241001                  52.31        3,011.91
+                                              Net Price: 47.9996
+                                          TRANSPORTATION                                                Jan 26                                                           (92,180.46)        0.00241001       0.00241001                                (222.14)
+                                          TAX                                                           Jan 26                                                          (115,756.34)        0.00241001       0.00241001                                (278.94)
+                                       WORKING INTEREST                                                 Feb 26                              0.00                                0.00        0.00241001       0.00241001                   0.00            0.00
+                                              Net Price: 0.0000; PPA1: PRICE CHANGE
+                                          TAX                                                           Feb 26                                                             5,082.88         0.00241001       0.00241001                                  12.30
+                                                                                                                                                                                                                Total OIL            182.76           8,698.13
+                                                                                                                                                                                                           Total Property                             8,698.13
+
+
+  Property:           791897                                                SUNELL 11-17H, State: ND, County: DUNN
+
+  OIL
+                                       WORKING INTEREST                                                 Nov 25                       16,377.52              57.58       943,039.68          0.00271066       0.00271066                  44.39        2,556.26
+                                              Net Price: 47.5555
+                                          TRANSPORTATION                                                Nov 25                                                           (77,658.32)        0.00271066       0.00271066                                (210.50)
+
+                                                                                           Represented Unit of Measure: Gas = MCFs, NGL = GALs, Oil = BBLs
+www.energylink.com                                                                                    Generated on Tuesday, March 31, 2026 6:58 PM                                                                                                   Page 1 of 2
+                                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number     1917927                                 Owner    1168185443 OSAGE MANKA ENERGY FUND II LLC                                          Operator CONOCOPHILLIPS COMPANY
+
+                                                                                                                                    Property Values                                                     Owner Share
+                                                                                         Production             BTU /                                                              Owner       Distribution
+                                  Type                                                                                       Volume              Price                Value                                       Volume          Value
+                                                                                              Date             Gravity                                                            Interest         Interest
+                                   TAX                                                        Nov 25                                                             (86,538.08)   0.00271066      0.00271066                      (231.90)
+                                  WORKING INTEREST                                            Dec 25                       39,733.36              55.17        2,192,069.28    0.00271066      0.00271066         107.70      5,941.96
+                                         Net Price: 46.4705
+                                   TRANSPORTATION                                             Dec 25                                                            (140,479.76)   0.00271066      0.00271066                      (380.79)
+                                   TAX                                                        Dec 25                                                            (205,159.04)   0.00271066      0.00271066                      (549.96)
+                                  WORKING INTEREST                                            Jan 26                       31,557.12              57.58        1,817,058.48    0.00271066      0.00271066             85.54   4,925.43
+                                         Net Price: 47.9996
+                                   TRANSPORTATION                                             Jan 26                                                            (134,024.40)   0.00271066      0.00271066                      (363.30)
+                                   TAX                                                        Jan 26                                                            (168,303.20)   0.00271066      0.00271066                      (450.84)
+                                  WORKING INTEREST                                            Feb 26                       25,204.08              61.72        1,555,477.92    0.00271066      0.00271066             68.32   4,216.37
+                                         Net Price: 52.1669
+                                   TRANSPORTATION                                             Feb 26                                                             (94,568.24)   0.00271066      0.00271066                      (256.34)
+                                   TAX                                                        Feb 26                                                            (146,090.88)   0.00271066      0.00271066                      (392.08)
+                                                                                                                                                                                                  Total OIL       305.95      14,804.31
+                                                                                                                                                                                             Total Property                   14,804.31
+
+
+ Property:            FED_WH                                            FEDERAL BACKUP WITHHOLDING, State: DE, County: KENT
+
+ OIL
+                                    FEDERAL WITHHOLDING TAX                                   Apr 26                                                                   0.00    1.00000000      1.00000000                     (5,640.62)
+                                                                                                                                                                                                  Total OIL                   (5,640.62)
+                                                                                                                                                                                             Total Property                   (5,640.62)
+
+
+
+                                                              Owner Gross Value         Owner Deductions                         Owner Taxes          Non Revenue Deductions                 Owner Net Value
+                                  Check Total                        28,099.63                    (2,019.73)                        (8,218.08)                                                      17,861.82
+
+
+
+
+                                                                                   Represented Unit of Measure: Gas = MCFs, NGL = GALs, Oil = BBLs
+www.energylink.com                                                                          Generated on Tuesday, March 31, 2026 6:58 PM                                                                                      Page 2 of 2
+                                                                                        © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

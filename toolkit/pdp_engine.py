@@ -89,7 +89,8 @@ def well_cf(w, inp, wti, hh, mult=1.0, econ=None):
                 on[jj] = 1.0 if (prev == 1.0 and op8[jj] > 0) else 0.0
                 prev = on[jj]
     ev = np.r_[w["active"] - on[0], on[:-1] - on[1:]]
-    net = on * (w["nri"] * rev_at - w["wiu"] * w["dfac"] * ded - w["wiu"] * loe) - w["wiu"] * P["pa"] * ev
+    rgp = w["nri"] * g * P["gp"] * inp.get("rgp", 0) if w["wiu"] == 0 else 0.0   # royalty bears its share of gas G&P (Inputs C43)
+    net = on * (w["nri"] * rev_at - w["wiu"] * w["dfac"] * ded - w["wiu"] * loe - rgp) - w["wiu"] * P["pa"] * ev
     if w["active"]:
         net[0] += w.get("close", 0.0)      # closing adjustment: revenue owed before the effective date less capex owed
     return net, on, o, g
@@ -126,6 +127,8 @@ def prior_period(w, inp, prices, rev_from, realized=None):
         rate = P["tax2"] if w["age"] + k > 36 else P["tax1"]
         tax = (orev + grev + nrev) * rate
         ded = w["wiu"] * w["dfac"] * (g * P["gp"] + o * P["ogath"])
+        if w["wiu"] == 0:
+            ded += w["nri"] * g * P["gp"] * inp.get("rgp", 0)
         loe = w["wiu"] * (w["loe"] + g * P["loe_mcf"] + o * (P["loe_bbl"] + P["wor"] * P["swd"]))
         for kk, v in (("pp_orev", orev), ("pp_grev", grev), ("pp_nrev", nrev), ("pp_tax", tax), ("pp_ded", ded), ("pp_loe", loe)):
             out[kk] += v

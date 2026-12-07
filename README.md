@@ -4,10 +4,11 @@ The deal model, the scripts that fill it, and a record of every deal evaluated.
 
 | Path | What it is |
 |---|---|
-| `Non-Op Evaluation Template.xlsx` | The model. Up to 10 wells; Working interest or Minerals (Inputs C18); basin defaults (Inputs C19, Basins tab: Williston, DJ, Permian, Powder River, Anadarko / Midcon); up to 6 zone type curves ('Zone Curves' tab, Wells column X). Carries the Sun 5899 example. |
+| `Non-Op Evaluation Template.xlsx` | The model. Up to 10 wells; Working interest or Minerals (Inputs C18); basin defaults (Inputs C19, Basins tab: Williston, DJ, Permian, Powder River, Anadarko / Midcon, DJ wet gas; calibrated on revenue statements, see "Basin defaults from revenue statements"); Minerals: royalty bears gas G&P (Inputs C61); up to 6 zone type curves ('Zone Curves' tab, Wells column X). Carries the Sun 5899 example. |
 | `PDP Evaluation Template.xlsx` | Producing-property model: up to 150 wells across basins (each well can carry its own basin and area / pad), hyperbolic decline per well from its own history, offset check over the forecast months, max price for the target IRR, rollup by basin, interest type and area. Built by `toolkit/build_pdp_template.py`, filled by `toolkit/write_pdp.py`. See "Evaluate a PDP package". |
 | `examples/pdp-example/` | Worked PDP example (King 3-65 28-29 pad, DJ; hypothetical interests). |
 | `Deal Log.xlsx` | One row per deal evaluated, plus lookbacks of actual production vs the type curve. Rebuilt by `toolkit/deal_log.py`. |
+| `calibration/` | Revenue statements (EnergyLink PDFs / text), `parse_statements.py` (lines; every check ties to its Check Total), `calibrate.py` (realized terms by operator / gas contract and by basin vs EIA WTI / HH spot, `calibration.json`). Source of the basin defaults. |
 | `toolkit/` | `build_tc.py` (type curves), `engine.py` (cash flows, ties to the workbook), `write_model.py` (fills a model), `plot_tc.py` (TypeCurve charts and table), `lookback.py`, `deal_log.py`, `lateral.py` (lateral length rule), `upgrade_template.py` / `upgrade_template_zones.py` / `upgrade_template_lateral.py` / `_phase.py` / `_steps.py` / `upgrade_template_anadarko.py` (one-time template upgrades, kept for the record). |
 | `deals/<deal>/` | Per deal: `deal_data.py` (Enverus production and fit sets), `tc_summary.json`, `tc_curves.csv`, `deal.json` (terms, results, decision), charts, the finished model, and later `actuals.py` / `lookback.json`. |
 
@@ -38,8 +39,8 @@ For producing wells: each well's own history is fitted with a hyperbolic decline
 forecast is checked against what offset wells actually did over the same months of life. Up to 150 wells; Working interest
 or Minerals; same Basins table, strip and price-deck dropdown as the non-op template. Mixed packages (royalty and WI wells, several
 basins) run in one model: leave the deal type at Working interest (a well with WI 0 is a royalty / ORRI), give each well its basin in
-`WELL_BASIN` (pricing, costs and taxes come from that basin's column on Inputs G:K; per-basin overrides in Inputs M:Q or
-`INPUTS_BY_BASIN`), its area / pad in `WELL_AREA` (Summary rollup by basin, interest type and area, rows 77+), and map each offset to
+`WELL_BASIN` (pricing, costs and taxes come from that basin's column on Inputs G:L; per-basin overrides in Inputs N:S or
+`INPUTS_BY_BASIN`), its area / pad in `WELL_AREA` (Summary rollup by basin, interest type and area, rows 77+; royalty wells bear their NRI share of gas G&P when Inputs C43 = 1, the default), and map each offset to
 the areas whose radius it sits in with `OFFSET_AREAS` so a well is only checked against its own area's offsets. Worked multi-basin
 example: `deals/pdp-package-jan2027` (127 wells; `make_pdp_data.py`, `downside.py`). Worked example: `examples/pdp-example`
 (the King 3-65 28-29 pad priced as if offered as PDP; hypothetical interests).
@@ -129,3 +130,24 @@ then flat at that year's average. Record the strip date in deal.json (`strip`).
 the monthly cash flows (PDP: Package R, incl. the month-0 closing adjustments; Non-Op: Package N with the premium at 0),
 and writes one package workbook (Summary with a price per deal and live package IRR / MOIC / NPV10 / payout, the max package
 price for the target IRR, a deck table and annual cash flow; Monthly; Deals; Offset Maps). Re-run it after either model changes.
+
+## Basin defaults from revenue statements (Dec 2026)
+
+The Basins tab (both templates) is calibrated on Davis's revenue statements: OMEF III (Oxy, Bison IV, Anschutz, Petro-Hunt) and other
+Williston projects (Kraken, ConocoPhillips, Iron Oil), 2025-2026 production, owner-level, every check tied to its Check Total.
+
+1. Put the statements (PDF and `pdftotext -layout` text) in `calibration/statements/` (or a new folder), run
+   `python3 calibration/parse_statements.py <folder> <lines.json>` and confirm every check ties.
+2. `python3 calibration/calibrate.py` gives, by operator and gas contract and by basin: oil differential to WTI and oil transport
+   charged, shrink (residue / wellhead gas, Enverus volumes), residue differential to HH, NGL yield per wellhead MMcf and % of WTI,
+   gas + NGL G&P per wellhead Mcf, and taxes. Only fully paid months are used (prior-period catch-ups dropped), gas only in months
+   where residue is at least half the wellhead gas.
+3. Set the Basins columns from the results (`toolkit/upgrade_template_statements.py` is the Dec 2026 change), rebuild the Sun 5899
+   example and the PDP template / example, recalculate, and confirm "All checks OK" and "engine ties".
+
+Statement findings (Dec 2026): DJ oil about WTI -$2.00 (Bison -$1.68, Oxy -$2.39), residue + NGL 22% shrink, 105 bbl/MMcf NGL at ~31%
+of WTI, G&P ~$2.15/Mcf; Oxy's wet-gas contract (Nelson, Burge, Speak, FL Greens) sells the gas wet at HH +$0.36 with a $0.81/Mcf fee
+and no NGL stream (the "DJ wet gas (CO)" column). PRB (Anschutz) oil -$2.87, gas -$0.49, NGL ~44% of WTI, G&P ~$0.90. Williston oil
+-$4.50 to -$5.90 at the wellhead (Kraken -$5.09, Petro-Hunt -$5.86; ConocoPhillips -$2.61 plus $4.13 transport), shrink ~40%, gas
+-$1.00, NGL ~110 bbl/MMcf. Royalties bear their share of gas / NGL G&P on every statement, not oil transport: Non-Op Minerals
+Inputs C61 and PDP Inputs C43 (default 1).

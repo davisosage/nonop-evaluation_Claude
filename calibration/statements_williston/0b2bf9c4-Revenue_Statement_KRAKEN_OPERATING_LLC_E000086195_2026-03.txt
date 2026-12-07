@@ -1,0 +1,473 @@
+                                                                                                                                                                                                             Revenue Statement
+
+  Owner                                                                                   Operator                                                                                  Check
+
+  5125                                                                                    KRAKEN OPERATING LLC                                                                      Check Number                                                    E000086195
+  OSAGE MANKA ENERGY FUND II LLC                                                          945 BUNKER HILL RD, SUITE 1200                                                            Check Amount                                                        2,409.21
+  2142 LOWELL BLVD                                                                        HOUSTON, TX 77024
+                                                                                                                                                                                    Check Date                                                    March 31, 2026
+  DENVER, CO 80211                                                                        346-739-8303
+                                                                                                                                                                                    Check Type                                                             ACH
+
+
+
+
+Copyright Notice
+© 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+Data, reports, user interface, software and other content which is accessed by users through EnergyLink constitutes copyright protected content owned by Enverus. Any unauthorized copying, scraping, downloading,
+retransmission, redistribution, reproduction, republishing or other duplication or modification of copyright protected content is a violation of Canadian and US federal copyright laws and may be subject to legal action. Other than
+PDF copies for use in an unmodified format by authorized users, no one has permission to copy, scrape, download, retransmit, redistribute, reproduce, republish, duplicate, modify or make public for commercial use this copyright
+protected content, in any form, without the express written permission of Enverus.
+
+                                                                                                                                              Property Values                                                          Owner Share
+                                                                                                   Production                                                                                    Owner      Distribution
+                                       Type                                                                                BTU         Volume              Price               Value                                                 Volume                Value
+                                                                                                        Date                                                                                    Interest        Interest
+
+
+  Property:           10208                                                 STORVIK LW 18-7-6 #1H, State: MT, County: RICHLAND
+
+  GAS
+                                       WORKING INTEREST                                                  Jul 25                        4,168.17              1.98          8,235.36         0.00010156       0.00010156                  0.42              0.84
+                                          GAS PROCESSING FEES                                            Jul 25                                                           (7,300.20)        0.00010156       0.00010156                                    (0.77)
+                                          GAS PRODUCTION TAX - MT WI                                     Jul 25                                                               (54.21)       0.00010156       0.00010156                                    (0.01)
+                                       WORKING INTEREST                                                  Jul 25                       (4,163.26)             1.98         (8,225.47)        0.00010156       0.00010156                  (0.42)            (0.84)
+                                          GAS PROCESSING FEES                                            Jul 25                                                            7,261.46         0.00010156       0.00010156                                    0.77
+                                          GAS PRODUCTION TAX - MT WI                                     Jul 25                                                                54.15        0.00010156       0.00010156                                    0.01
+                                       WORKING INTEREST                                                 Jan 26                         2,705.82              1.58          4,284.01         0.00010156       0.00010156                  0.27              0.44
+                                          GAS PRODUCTION TAX - MT WI                                    Jan 26                                                                (28.20)       0.00010156       0.00010156                                    (0.01)
+                                       WORKING INTEREST                                                 Jan 26                         6,054.69              4.90         29,660.77         0.00010156       0.00010156                  0.61              3.01
+                                          GAS PROCESSING FEES                                           Jan 26                                                            (9,732.87)        0.00010156       0.00010156                                    (1.03)
+                                          GAS PRODUCTION TAX - MT WI                                    Jan 26                                                              (195.25)        0.00010156       0.00010156                                    (0.02)
+                                                                                                                                                                                                              Total GAS                   0.88              2.39
+  OIL
+                                       WORKING INTEREST                                                 Jan 26                       10,480.26              55.67       583,401.40          0.00010156       0.00010156                  1.06             59.25
+                                          OIL PRODUCTION TAX-WI                                         Jan 26                                                            (3,840.42)        0.00010156       0.00010156                                    (0.47)
+                                                                                                                                                                                                                Total OIL                 1.06             58.78
+  PRODUCTS
+                                       WORKING INTEREST                                                  Jul 25                      56,149.22               0.39         22,123.99         0.00010156       0.00010156                  5.70              2.25
+                                          PROCESSING FEES - NGL                                          Jul 25                                                           (7,300.20)        0.00010156       0.00010156                                    (0.77)
+                                          NGL PRODUCTION TAX - MT WI                                     Jul 25                                                             (145.64)        0.00010156       0.00010156                                    (0.02)
+                                       WORKING INTEREST                                                  Jul 25                     (56,114.29)              0.39        (22,105.90)        0.00010156       0.00010156                  (5.70)            (2.25)
+                                          PROCESSING FEES - NGL                                          Jul 25                                                            7,261.46         0.00010156       0.00010156                                    0.77
+                                          NGL PRODUCTION TAX - MT WI                                     Jul 25                                                              145.52         0.00010156       0.00010156                                    0.02
+                                       WORKING INTEREST                                                 Jan 26                       73,487.57               0.29         21,119.19         0.00010156       0.00010156                  7.46              2.14
+                                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                                    Generated on Thursday, March 26, 2026 9:05 AM                                                                                                    Page 1 of 9
+                                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E000086195                    Owner    5125 OSAGE MANKA ENERGY FUND II LLC                                                 Operator KRAKEN OPERATING LLC
+
+                                                                                                                            Property Values                                                     Owner Share
+                                                                                 Production                                                                                Owner       Distribution
+                                  Type                                                                   BTU         Volume              Price                Value                                       Volume           Value
+                                                                                      Date                                                                                Interest         Interest
+                                      PROCESSING FEES - NGL                           Jan 26                                                              (9,732.87)   0.00010156      0.00010156                          (1.03)
+                                      NGL PRODUCTION TAX - MT WI                      Jan 26                                                                (139.02)   0.00010156      0.00010156                          (0.01)
+                                  WORKING INTEREST                                    Jan 26                         6,820.02              1.28            8,763.55    0.00010156      0.00010156              0.69        0.89
+                                      NGL PRODUCTION TAX - MT WI                      Jan 26                                                                 (57.69)   0.00010156      0.00010156                          (0.01)
+                                                                                                                                                                               Total PRODUCTS                  8.15         1.98
+                                                                                                                                                                                     Total Property                       63.15
+
+
+ Property:            10214                                    SHIRLEY 24-13-12 #2H, State: MT, County: RICHLAND
+
+ GAS
+                                  WORKING INTEREST                                     Jul 25                        2,299.02              1.98            4,542.33    0.00020313      0.00020313              0.47        0.92
+                                      GAS PROCESSING FEES                              Jul 25                                                             (4,026.63)   0.00020313      0.00020313                          (0.84)
+                                      GAS PRODUCTION TAX - MT WI                       Jul 25                                                                (30.06)   0.00020313      0.00020313                          0.00
+                                  WORKING INTEREST                                     Jul 25                       (2,296.25)             1.98           (4,536.76)   0.00020313      0.00020313             (0.47)       (0.92)
+                                      GAS PROCESSING FEES                              Jul 25                                                              4,005.39    0.00020313      0.00020313                          0.82
+                                      GAS PRODUCTION TAX - MT WI                       Jul 25                                                                 30.02    0.00020313      0.00020313                          0.01
+                                  WORKING INTEREST                                    Jan 26                         3,635.80              1.56            5,654.98    0.00020313      0.00020313              0.74        1.15
+                                      GAS PRODUCTION TAX - MT WI                      Jan 26                                                                (435.07)   0.00020313      0.00020313                          (0.11)
+                                  WORKING INTEREST                                    Jan 26                         8,135.24              4.90           39,852.95    0.00020313      0.00020313              1.65        8.10
+                                      GAS PROCESSING FEES                             Jan 26                                                             (13,078.08)   0.00020313      0.00020313                          (2.69)
+                                      GAS PRODUCTION TAX - MT WI                      Jan 26                                                              (3,066.11)   0.00020313      0.00020313                          (0.76)
+                                                                                                                                                                                         Total GAS             2.39         5.68
+ OIL
+                                  WORKING INTEREST                                    Jan 26                       11,377.34              55.67          633,338.88    0.00020313      0.00020313              2.31      128.65
+                                      OIL PRODUCTION TAX-WI                           Jan 26                                                             (48,726.31)   0.00020313      0.00020313                         (11.96)
+                                                                                                                                                                                          Total OIL            2.31      116.69
+ PRODUCTS
+                                  WORKING INTEREST                                     Jul 25                      30,972.58               0.39           12,203.91    0.00020313      0.00020313              6.29        2.48
+                                      PROCESSING FEES - NGL                            Jul 25                                                             (4,026.63)   0.00020313      0.00020313                          (0.83)
+                                      NGL PRODUCTION TAX - MT WI                       Jul 25                                                                (80.77)   0.00020313      0.00020313                          (0.02)
+                                  WORKING INTEREST                                     Jul 25                     (30,949.75)              0.39          (12,192.44)   0.00020313      0.00020313             (6.29)       (2.48)
+                                      PROCESSING FEES - NGL                            Jul 25                                                              4,005.39    0.00020313      0.00020313                          0.83
+                                      NGL PRODUCTION TAX - MT WI                       Jul 25                                                                 80.69    0.00020313      0.00020313                          0.02
+                                  WORKING INTEREST                                    Jan 26                       98,739.91               0.29           28,376.76    0.00020313      0.00020313             20.06        5.76
+                                      PROCESSING FEES - NGL                           Jan 26                                                             (13,078.08)   0.00020313      0.00020313                          (2.70)
+                                      NGL PRODUCTION TAX - MT WI                      Jan 26                                                              (2,183.18)   0.00020313      0.00020313                          (0.53)
+                                  WORKING INTEREST                                    Jan 26                         9,164.03              1.28           11,775.53    0.00020313      0.00020313              1.86        2.39
+                                      NGL PRODUCTION TAX - MT WI                      Jan 26                                                                (905.96)   0.00020313      0.00020313                          (0.22)
+                                                                                                                                                                               Total PRODUCTS                 21.92         4.70
+                                                                                                                                                                                     Total Property                      127.07
+
+
+ Property:            10215                                    SHIRLEY 24-13-12 #3H, State: MT, County: RICHLAND
+
+ GAS
+                                  WORKING INTEREST                                     Jul 25                        4,513.04              1.98            8,916.74    0.00020313      0.00020313              0.92        1.81
+                                      GAS PROCESSING FEES                              Jul 25                                                             (7,904.00)   0.00020313      0.00020313                          (1.63)
+                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                  Generated on Thursday, March 26, 2026 9:05 AM                                                                                      Page 2 of 9
+                                                                                © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E000086195                    Owner    5125 OSAGE MANKA ENERGY FUND II LLC                                                  Operator KRAKEN OPERATING LLC
+
+                                                                                                                             Property Values                                                     Owner Share
+                                                                                  Production                                                                                Owner       Distribution
+                                  Type                                                                    BTU         Volume              Price                Value                                       Volume            Value
+                                                                                       Date                                                                                Interest         Interest
+                                      GAS PRODUCTION TAX - MT WI                        Jul 25                                                                (59.01)   0.00020313      0.00020313                           (0.01)
+                                  WORKING INTEREST                                      Jul 25                       (4,507.52)             1.98           (8,905.62)   0.00020313      0.00020313              (0.92)       (1.81)
+                                      GAS PROCESSING FEES                               Jul 25                                                              7,862.04    0.00020313      0.00020313                           1.62
+                                      GAS PRODUCTION TAX - MT WI                        Jul 25                                                                 58.94    0.00020313      0.00020313                           0.02
+                                  WORKING INTEREST                                     Jan 26                         2,047.98              1.56            3,185.35    0.00020313      0.00020313               0.42        0.65
+                                      GAS PRODUCTION TAX - MT WI                       Jan 26                                                                (245.07)   0.00020313      0.00020313                           (0.06)
+                                  WORKING INTEREST                                     Jan 26                         4,582.41              4.90           22,448.38    0.00020313      0.00020313               0.93        4.56
+                                      GAS PROCESSING FEES                              Jan 26                                                              (7,366.51)   0.00020313      0.00020313                           (1.52)
+                                      GAS PRODUCTION TAX - MT WI                       Jan 26                                                              (1,727.08)   0.00020313      0.00020313                           (0.42)
+                                                                                                                                                                                          Total GAS              1.35         3.21
+ OIL
+                                  WORKING INTEREST                                     Jan 26                         7,406.43             55.67          412,291.46    0.00020313      0.00020313               1.50       83.75
+                                      OIL PRODUCTION TAX-WI                            Jan 26                                                             (31,719.89)   0.00020313      0.00020313                           (7.79)
+                                                                                                                                                                                           Total OIL             1.50       75.96
+ PRODUCTS
+                                  WORKING INTEREST                                      Jul 25                      60,794.40               0.39           23,954.02    0.00020313      0.00020313             12.35         4.87
+                                      PROCESSING FEES - NGL                             Jul 25                                                             (7,904.00)   0.00020313      0.00020313                           (1.63)
+                                      NGL PRODUCTION TAX - MT WI                        Jul 25                                                               (158.53)   0.00020313      0.00020313                           (0.04)
+                                  WORKING INTEREST                                      Jul 25                     (60,756.49)              0.39          (23,934.70)   0.00020313      0.00020313             (12.34)       (4.86)
+                                      PROCESSING FEES - NGL                             Jul 25                                                              7,862.04    0.00020313      0.00020313                           1.62
+                                      NGL PRODUCTION TAX - MT WI                        Jul 25                                                               158.40     0.00020313      0.00020313                           0.04
+                                  WORKING INTEREST                                     Jan 26                       55,619.71               0.29           15,984.47    0.00020313      0.00020313              11.30        3.25
+                                      PROCESSING FEES - NGL                            Jan 26                                                              (7,366.51)   0.00020313      0.00020313                           (1.51)
+                                      NGL PRODUCTION TAX - MT WI                       Jan 26                                                              (1,229.78)   0.00020313      0.00020313                           (0.31)
+                                  WORKING INTEREST                                     Jan 26                         5,161.93              1.28            6,632.95    0.00020313      0.00020313               1.05        1.35
+                                      NGL PRODUCTION TAX - MT WI                       Jan 26                                                                (510.31)   0.00020313      0.00020313                           (0.13)
+                                                                                                                                                                                Total PRODUCTS                  12.36         2.65
+                                                                                                                                                                                      Total Property                        81.82
+
+
+ Property:            10258                                    NATE 6-7-18-19 #1H, State: MT, County: RICHLAND
+
+ GAS
+                                  ROYALTY INTEREST                                      Jul 25                        7,759.98              1.98           15,331.93    0.00020930      0.00020930               1.62        3.21
+                                      GAS PROCESSING FEES                               Jul 25                                                            (18,681.01)   0.00020930      0.00020930                           (3.91)
+                                      GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               (408.63)   0.00020930      0.00020930                           (0.49)
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           0.07
+                                  ROYALTY INTEREST                                      Jul 25                       (7,741.66)             1.98          (15,295.39)   0.00020930      0.00020930              (1.62)       (3.20)
+                                      GAS PROCESSING FEES                               Jul 25                                                             18,615.22    0.00020930      0.00020930                           3.90
+                                      GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               407.65     0.00020930      0.00020930                           0.48
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           (0.07)
+                                  WORKING INTEREST                                      Jul 25                        7,759.98              1.98           15,331.93    0.00083721      0.00083721               6.50       12.84
+                                      GAS PROCESSING FEES                               Jul 25                                                            (18,681.01)   0.00083721      0.00083721                         (15.71)
+                                      GAS PRODUCTION TAX - MT WI                        Jul 25                                                               (100.55)   0.00083721      0.00083721                           (0.11)
+                                  WORKING INTEREST                                      Jul 25                       (7,741.66)             1.98          (15,295.39)   0.00083721      0.00083721              (6.48)     (12.81)
+                                      GAS PROCESSING FEES                               Jul 25                                                             18,615.22    0.00083721      0.00083721                          15.65
+
+                                                                       Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                   Generated on Thursday, March 26, 2026 9:05 AM                                                                                       Page 3 of 9
+                                                                                 © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number   E000086195                     Owner   5125 OSAGE MANKA ENERGY FUND II LLC                                                  Operator KRAKEN OPERATING LLC
+
+                                                                                                                          Property Values                                                     Owner Share
+                                                                               Production                                                                                Owner       Distribution
+                               Type                                                                    BTU         Volume              Price                Value                                       Volume            Value
+                                                                                    Date                                                                                Interest         Interest
+                                   GAS PRODUCTION TAX - MT WI                        Jul 25                                                               100.31     0.00083721      0.00083721                            0.11
+                               ROYALTY INTEREST                                     Jan 26                         9,118.13              0.20            1,823.63    0.00020930      0.00020930               1.91        0.38
+                                   GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                 (48.60)   0.00020930      0.00020930                           (0.06)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (0.02)
+                               ROYALTY INTEREST                                     Jan 26                         7,179.08              4.90           35,168.92    0.00020930      0.00020930               1.50        7.36
+                                   GAS PROCESSING FEES                              Jan 26                                                             (15,962.58)   0.00020930      0.00020930                           (3.34)
+                                   GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                (937.32)   0.00020930      0.00020930                           (1.11)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (0.17)
+                               WORKING INTEREST                                     Jan 26                         9,118.13              0.20            1,823.63    0.00083721      0.00083721               7.63        1.53
+                                   GAS PRODUCTION TAX - MT WI                       Jan 26                                                                 (11.96)   0.00083721      0.00083721                           (0.02)
+                               WORKING INTEREST                                     Jan 26                         7,179.08              4.90           35,168.92    0.00083721      0.00083721               6.01       29.44
+                                   GAS PROCESSING FEES                              Jan 26                                                             (15,962.58)   0.00083721      0.00083721                         (13.43)
+                                   GAS PRODUCTION TAX - MT WI                       Jan 26                                                                (230.65)   0.00083721      0.00083721                           (0.23)
+                                                                                                                                                                                       Total GAS             17.07       20.29
+ OIL
+                               ROYALTY INTEREST                                     Jan 26                         9,405.82             55.04          517,672.61    0.00020930      0.00020930               1.97      108.35
+                                   OIL PRODUCTION TAX-RI & OR                       Jan 26                                                             (13,797.01)   0.00020930      0.00020930                         (16.36)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (5.52)
+                               WORKING INTEREST                                     Jan 26                         9,405.82             55.04          517,672.61    0.00083721      0.00083721               7.87      433.40
+                                   OIL PRODUCTION TAX-WI                            Jan 26                                                              (3,395.01)   0.00083721      0.00083721                           (3.47)
+                                                                                                                                                                                        Total OIL             9.84      516.40
+ PRODUCTS
+                               ROYALTY INTEREST                                      Jul 25                     118,306.25               0.38           45,025.88    0.00020930      0.00020930             24.76         9.42
+                                   PROCESSING FEES - NGL                             Jul 25                                                            (18,681.01)   0.00020930      0.00020930                           (3.91)
+                                   NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                             (1,200.03)   0.00020930      0.00020930                           (1.42)
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           (0.25)
+                               ROYALTY INTEREST                                      Jul 25                    (118,232.48)              0.38          (44,989.05)   0.00020930      0.00020930             (24.75)       (9.42)
+                                   PROCESSING FEES - NGL                             Jul 25                                                             18,615.22    0.00020930      0.00020930                           3.89
+                                   NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                              1,199.05    0.00020930      0.00020930                           1.43
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           0.25
+                               WORKING INTEREST                                      Jul 25                     118,306.25               0.38           45,025.88    0.00083721      0.00083721             99.05        37.70
+                                   PROCESSING FEES - NGL                             Jul 25                                                            (18,681.01)   0.00083721      0.00083721                         (15.71)
+                                   NGL PRODUCTION TAX - MT WI                        Jul 25                                                               (295.29)   0.00083721      0.00083721                           (0.31)
+                               WORKING INTEREST                                      Jul 25                    (118,232.48)              0.38          (44,989.05)   0.00083721      0.00083721             (98.99)     (37.67)
+                                   PROCESSING FEES - NGL                             Jul 25                                                             18,615.22    0.00083721      0.00083721                          15.65
+                                   NGL PRODUCTION TAX - MT WI                        Jul 25                                                               295.05     0.00083721      0.00083721                           0.31
+                               ROYALTY INTEREST                                     Jan 26                       83,036.02               0.32           26,562.04    0.00020930      0.00020930             17.38         5.56
+                                   PROCESSING FEES - NGL                            Jan 26                                                             (15,962.58)   0.00020930      0.00020930                           (3.34)
+                                   NGL PRODUCTION TAX-MT RI &OR                     Jan 26                                                                (707.93)   0.00020930      0.00020930                           (0.84)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (0.08)
+                               WORKING INTEREST                                     Jan 26                       83,036.02               0.32           26,562.04    0.00083721      0.00083721             69.52        22.24
+                                   PROCESSING FEES - NGL                            Jan 26                                                             (15,962.58)   0.00083721      0.00083721                         (13.42)
+                                   NGL PRODUCTION TAX - MT WI                       Jan 26                                                                (174.20)   0.00083721      0.00083721                           (0.18)
+                                                                                                                                                                             Total PRODUCTS                  86.97         9.90
+                                                                                                                                                                                   Total Property                       546.59
+                                                                    Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                Generated on Thursday, March 26, 2026 9:05 AM                                                                                       Page 4 of 9
+                                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E000086195                     Owner    5125 OSAGE MANKA ENERGY FUND II LLC                                                 Operator KRAKEN OPERATING LLC
+
+                                                                                                                             Property Values                                                   Owner Share
+                                                                                  Production                                                                                Owner     Distribution
+                                  Type                                                                    BTU         Volume              Price                Value                                     Volume            Value
+                                                                                       Date                                                                                Interest       Interest
+
+
+ Property:            10259                                     NATE 6-7-18-19 #2H, State: MT, County: RICHLAND
+
+ GAS
+                                  ROYALTY INTEREST                                      Jul 25                        6,863.32              1.98           13,560.34    0.00020930    0.00020930               1.44        2.84
+                                      GAS PROCESSING FEES                               Jul 25                                                            (16,522.43)   0.00020930    0.00020930                           (3.46)
+                                      GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               (361.41)   0.00020930    0.00020930                           (0.43)
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000    0.06000000                           0.06
+                                  ROYALTY INTEREST                                      Jul 25                       (6,847.11)             1.98          (13,528.01)   0.00020930    0.00020930              (1.43)       (2.83)
+                                      GAS PROCESSING FEES                               Jul 25                                                             16,464.24    0.00020930    0.00020930                           3.44
+                                      GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               360.55     0.00020930    0.00020930                           0.43
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000    0.06000000                           (0.06)
+                                  WORKING INTEREST                                      Jul 25                        6,863.32              1.98           13,560.34    0.00083721    0.00083721               5.75       11.35
+                                      GAS PROCESSING FEES                               Jul 25                                                            (16,522.43)   0.00083721    0.00083721                         (13.89)
+                                      GAS PRODUCTION TAX - MT WI                        Jul 25                                                                (88.93)   0.00083721    0.00083721                           (0.09)
+                                  WORKING INTEREST                                      Jul 25                       (6,847.11)             1.98          (13,528.01)   0.00083721    0.00083721              (5.73)      (11.33)
+                                      GAS PROCESSING FEES                               Jul 25                                                             16,464.24    0.00083721    0.00083721                          13.85
+                                      GAS PRODUCTION TAX - MT WI                        Jul 25                                                                 88.72    0.00083721    0.00083721                           0.09
+                                  ROYALTY INTEREST                                     Jan 26                         5,145.46              0.20            1,029.09    0.00020930    0.00020930               1.08        0.22
+                                      GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                 (27.43)   0.00020930    0.00020930                           (0.04)
+                                      MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000    0.06000000                           (0.01)
+                                  ROYALTY INTEREST                                     Jan 26                         4,051.23              4.90           19,846.19    0.00020930    0.00020930               0.85        4.15
+                                      GAS PROCESSING FEES                              Jan 26                                                              (9,007.85)   0.00020930    0.00020930                           (1.89)
+                                      GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                (528.94)   0.00020930    0.00020930                           (0.62)
+                                      MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000    0.06000000                           (0.10)
+                                  WORKING INTEREST                                     Jan 26                         5,145.46              0.20            1,029.09    0.00083721    0.00083721               4.31        0.86
+                                      GAS PRODUCTION TAX - MT WI                       Jan 26                                                                  (6.75)   0.00083721    0.00083721                           (0.01)
+                                  WORKING INTEREST                                     Jan 26                         4,051.23              4.90           19,846.19    0.00083721    0.00083721               3.39       16.62
+                                      GAS PROCESSING FEES                              Jan 26                                                              (9,007.85)   0.00083721    0.00083721                           (7.57)
+                                      GAS PRODUCTION TAX - MT WI                       Jan 26                                                                (130.16)   0.00083721    0.00083721                           (0.14)
+                                                                                                                                                                                       Total GAS               9.66        11.44
+ OIL
+                                  ROYALTY INTEREST                                     Jan 26                         8,940.92             55.04          492,085.96    0.00020930    0.00020930               1.87      102.99
+                                      OIL PRODUCTION TAX-RI & OR                       Jan 26                                                             (13,115.08)   0.00020930    0.00020930                         (15.55)
+                                      MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000    0.06000000                           (5.25)
+                                  WORKING INTEREST                                     Jan 26                         8,940.92             55.04          492,085.96    0.00083721    0.00083721               7.49      411.98
+                                      OIL PRODUCTION TAX-WI                            Jan 26                                                              (3,227.21)   0.00083721    0.00083721                           (3.30)
+                                                                                                                                                                                        Total OIL              9.36      490.87
+ PRODUCTS
+                                  ROYALTY INTEREST                                      Jul 25                     104,636.01               0.38           39,823.15    0.00020930    0.00020930             21.90         8.33
+                                      PROCESSING FEES - NGL                             Jul 25                                                            (16,522.43)   0.00020930    0.00020930                           (3.46)
+                                      NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                             (1,061.37)   0.00020930    0.00020930                           (1.25)
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000    0.06000000                           (0.22)
+                                  ROYALTY INTEREST                                      Jul 25                    (104,570.77)              0.38          (39,790.58)   0.00020930    0.00020930             (21.89)       (8.33)
+                                      PROCESSING FEES - NGL                             Jul 25                                                             16,464.24    0.00020930    0.00020930                           3.45
+
+                                                                       Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                   Generated on Thursday, March 26, 2026 9:05 AM                                                                                     Page 5 of 9
+                                                                                 © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number      E000086195                    Owner    5125 OSAGE MANKA ENERGY FUND II LLC                                                  Operator KRAKEN OPERATING LLC
+
+                                                                                                                          Property Values                                                     Owner Share
+                                                                               Production                                                                                Owner       Distribution
+                               Type                                                                    BTU         Volume              Price                Value                                       Volume            Value
+                                                                                    Date                                                                                Interest         Interest
+                                   NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                              1,060.50    0.00020930      0.00020930                           1.26
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           0.22
+                               WORKING INTEREST                                      Jul 25                     104,636.01               0.38           39,823.15    0.00083721      0.00083721             87.60        33.34
+                                   PROCESSING FEES - NGL                             Jul 25                                                            (16,522.43)   0.00083721      0.00083721                         (13.89)
+                                   NGL PRODUCTION TAX - MT WI                        Jul 25                                                               (261.17)   0.00083721      0.00083721                           (0.27)
+                               WORKING INTEREST                                      Jul 25                    (104,570.77)              0.38          (39,790.58)   0.00083721      0.00083721             (87.55)     (33.31)
+                                   PROCESSING FEES - NGL                             Jul 25                                                             16,464.24    0.00083721      0.00083721                          13.85
+                                   NGL PRODUCTION TAX - MT WI                        Jul 25                                                               260.96     0.00083721      0.00083721                           0.26
+                               ROYALTY INTEREST                                     Jan 26                       46,858.08               0.32           14,989.23    0.00020930      0.00020930               9.81        3.14
+                                   PROCESSING FEES - NGL                            Jan 26                                                              (9,007.85)   0.00020930      0.00020930                           (1.88)
+                                   NGL PRODUCTION TAX-MT RI &OR                     Jan 26                                                                (399.49)   0.00020930      0.00020930                           (0.48)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (0.05)
+                               WORKING INTEREST                                     Jan 26                       46,858.08               0.32           14,989.23    0.00083721      0.00083721             39.23        12.55
+                                   PROCESSING FEES - NGL                            Jan 26                                                              (9,007.85)   0.00083721      0.00083721                           (7.58)
+                                   NGL PRODUCTION TAX - MT WI                       Jan 26                                                                 (98.30)   0.00083721      0.00083721                           (0.10)
+                                                                                                                                                                             Total PRODUCTS                  49.10         5.58
+                                                                                                                                                                                   Total Property                       507.89
+
+
+ Property:         10260                                    NATE 6-7-18-19 #3H, State: MT, County: RICHLAND
+
+ GAS
+                               ROYALTY INTEREST                                      Jul 25                        7,348.96              1.98           14,519.85    0.00020930      0.00020930               1.54        3.04
+                                   GAS PROCESSING FEES                               Jul 25                                                            (17,691.54)   0.00020930      0.00020930                           (3.70)
+                                   GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               (386.98)   0.00020930      0.00020930                           (0.46)
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           0.07
+                               ROYALTY INTEREST                                      Jul 25                       (7,331.61)             1.98          (14,485.24)   0.00020930      0.00020930              (1.53)       (3.03)
+                                   GAS PROCESSING FEES                               Jul 25                                                             17,629.23    0.00020930      0.00020930                           3.69
+                                   GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               386.06     0.00020930      0.00020930                           0.46
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           (0.07)
+                               WORKING INTEREST                                      Jul 25                        7,348.96              1.98           14,519.85    0.00083721      0.00083721               6.15       12.16
+                                   GAS PROCESSING FEES                               Jul 25                                                            (17,691.54)   0.00083721      0.00083721                         (14.88)
+                                   GAS PRODUCTION TAX - MT WI                        Jul 25                                                                (95.22)   0.00083721      0.00083721                           (0.10)
+                               WORKING INTEREST                                      Jul 25                       (7,331.61)             1.98          (14,485.24)   0.00083721      0.00083721              (6.14)     (12.13)
+                                   GAS PROCESSING FEES                               Jul 25                                                             17,629.23    0.00083721      0.00083721                          14.83
+                                   GAS PRODUCTION TAX - MT WI                        Jul 25                                                                 95.00    0.00083721      0.00083721                           0.10
+                               ROYALTY INTEREST                                     Jan 26                         7,469.88              0.20            1,493.98    0.00020930      0.00020930               1.56        0.31
+                                   GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                 (39.82)   0.00020930      0.00020930                           (0.04)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (0.02)
+                               ROYALTY INTEREST                                     Jan 26                         5,881.36              4.90           28,811.62    0.00020930      0.00020930               1.23        6.03
+                                   GAS PROCESSING FEES                              Jan 26                                                             (13,077.11)   0.00020930      0.00020930                           (2.74)
+                                   GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                (767.89)   0.00020930      0.00020930                           (0.91)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (0.14)
+                               WORKING INTEREST                                     Jan 26                         7,469.88              0.20            1,493.98    0.00083721      0.00083721               6.25        1.25
+                                   GAS PRODUCTION TAX - MT WI                       Jan 26                                                                  (9.80)   0.00083721      0.00083721                           (0.01)
+                               WORKING INTEREST                                     Jan 26                         5,881.36              4.90           28,811.62    0.00083721      0.00083721               4.92       24.12
+
+                                                                    Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                Generated on Thursday, March 26, 2026 9:05 AM                                                                                       Page 6 of 9
+                                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E000086195                     Owner    5125 OSAGE MANKA ENERGY FUND II LLC                                                 Operator KRAKEN OPERATING LLC
+
+                                                                                                                             Property Values                                                     Owner Share
+                                                                                  Production                                                                                Owner       Distribution
+                                  Type                                                                    BTU         Volume              Price                Value                                       Volume            Value
+                                                                                       Date                                                                                Interest         Interest
+                                      GAS PROCESSING FEES                              Jan 26                                                             (13,077.11)   0.00083721      0.00083721                          (11.00)
+                                      GAS PRODUCTION TAX - MT WI                       Jan 26                                                                (188.95)   0.00083721      0.00083721                           (0.19)
+                                                                                                                                                                                          Total GAS             13.98       16.64
+ OIL
+                                  ROYALTY INTEREST                                     Jan 26                         9,094.17             55.04          500,520.57    0.00020930      0.00020930               1.90      104.76
+                                      OIL PRODUCTION TAX-RI & OR                       Jan 26                                                             (13,339.88)   0.00020930      0.00020930                         (15.82)
+                                      MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (5.34)
+                                  WORKING INTEREST                                     Jan 26                         9,094.17             55.04          500,520.57    0.00083721      0.00083721               7.61      419.04
+                                      OIL PRODUCTION TAX-WI                            Jan 26                                                              (3,282.52)   0.00083721      0.00083721                           (3.35)
+                                                                                                                                                                                           Total OIL             9.51      499.29
+ PRODUCTS
+                                  ROYALTY INTEREST                                      Jul 25                     112,039.97               0.38           42,641.01    0.00020930      0.00020930             23.45         8.92
+                                      PROCESSING FEES - NGL                             Jul 25                                                            (17,691.54)   0.00020930      0.00020930                           (3.71)
+                                      NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                             (1,136.47)   0.00020930      0.00020930                           (1.34)
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           (0.23)
+                                  ROYALTY INTEREST                                      Jul 25                    (111,970.11)              0.38          (42,606.13)   0.00020930      0.00020930             (23.44)       (8.92)
+                                      PROCESSING FEES - NGL                             Jul 25                                                             17,629.23    0.00020930      0.00020930                           3.69
+                                      NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                              1,135.54    0.00020930      0.00020930                           1.35
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           0.23
+                                  WORKING INTEREST                                      Jul 25                     112,039.97               0.38           42,641.01    0.00083721      0.00083721             93.80        35.70
+                                      PROCESSING FEES - NGL                             Jul 25                                                            (17,691.54)   0.00083721      0.00083721                         (14.87)
+                                      NGL PRODUCTION TAX - MT WI                        Jul 25                                                               (279.65)   0.00083721      0.00083721                           (0.29)
+                                  WORKING INTEREST                                      Jul 25                    (111,970.11)              0.38          (42,606.13)   0.00083721      0.00083721             (93.74)     (35.67)
+                                      PROCESSING FEES - NGL                             Jul 25                                                             17,629.23    0.00083721      0.00083721                          14.82
+                                      NGL PRODUCTION TAX - MT WI                        Jul 25                                                               279.42     0.00083721      0.00083721                           0.29
+                                  ROYALTY INTEREST                                     Jan 26                       68,026.03               0.32           21,760.56    0.00020930      0.00020930             14.24         4.55
+                                      PROCESSING FEES - NGL                            Jan 26                                                             (13,077.11)   0.00020930      0.00020930                           (2.74)
+                                      NGL PRODUCTION TAX-MT RI &OR                     Jan 26                                                                (579.96)   0.00020930      0.00020930                           (0.68)
+                                      MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000      0.06000000                           (0.07)
+                                  WORKING INTEREST                                     Jan 26                       68,026.03               0.32           21,760.56    0.00083721      0.00083721             56.95        18.22
+                                      PROCESSING FEES - NGL                            Jan 26                                                             (13,077.11)   0.00083721      0.00083721                          (11.00)
+                                      NGL PRODUCTION TAX - MT WI                       Jan 26                                                                (142.71)   0.00083721      0.00083721                           (0.15)
+                                                                                                                                                                                Total PRODUCTS                  71.26         8.10
+                                                                                                                                                                                      Total Property                       524.03
+
+
+ Property:            10261                                     NATE 6-7-18-19 #4H, State: MT, County: RICHLAND
+
+ GAS
+                                  ROYALTY INTEREST                                      Jul 25                        7,985.91              1.98           15,778.33    0.00020930      0.00020930               1.67        3.30
+                                      GAS PROCESSING FEES                               Jul 25                                                            (19,224.91)   0.00020930      0.00020930                           (4.02)
+                                      GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               (420.52)   0.00020930      0.00020930                           (0.50)
+                                      MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000      0.06000000                           0.07
+                                  ROYALTY INTEREST                                      Jul 25                       (7,967.06)             1.98          (15,740.72)   0.00020930      0.00020930              (1.67)       (3.29)
+                                      GAS PROCESSING FEES                               Jul 25                                                             19,157.20    0.00020930      0.00020930                           4.01
+                                      GAS PRODUCTION TAX- MT RI & OR                    Jul 25                                                               419.52     0.00020930      0.00020930                           0.49
+
+                                                                       Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                   Generated on Thursday, March 26, 2026 9:05 AM                                                                                       Page 7 of 9
+                                                                                 © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number   E000086195                     Owner   5125 OSAGE MANKA ENERGY FUND II LLC                                                  Operator KRAKEN OPERATING LLC
+
+                                                                                                                          Property Values                                                   Owner Share
+                                                                               Production                                                                                Owner     Distribution
+                               Type                                                                    BTU         Volume              Price                Value                                     Volume            Value
+                                                                                    Date                                                                                Interest       Interest
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000    0.06000000                           (0.07)
+                               WORKING INTEREST                                      Jul 25                        7,985.91              1.98           15,778.33    0.00083721    0.00083721               6.69       13.21
+                                   GAS PROCESSING FEES                               Jul 25                                                            (19,224.91)   0.00083721    0.00083721                         (16.16)
+                                   GAS PRODUCTION TAX - MT WI                        Jul 25                                                               (103.48)   0.00083721    0.00083721                           (0.11)
+                               WORKING INTEREST                                      Jul 25                       (7,967.06)             1.98          (15,740.72)   0.00083721    0.00083721              (6.67)     (13.18)
+                                   GAS PROCESSING FEES                               Jul 25                                                             19,157.20    0.00083721    0.00083721                          16.11
+                                   GAS PRODUCTION TAX - MT WI                        Jul 25                                                               103.23     0.00083721    0.00083721                            0.11
+                               ROYALTY INTEREST                                     Jan 26                         8,410.16              0.20            1,682.03    0.00020930    0.00020930               1.76        0.35
+                                   GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                 (44.83)   0.00020930    0.00020930                           (0.05)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000    0.06000000                           (0.02)
+                               ROYALTY INTEREST                                     Jan 26                         6,621.66              4.90           32,438.25    0.00020930    0.00020930               1.39        6.79
+                                   GAS PROCESSING FEES                              Jan 26                                                             (14,723.17)   0.00020930    0.00020930                           (3.08)
+                                   GAS PRODUCTION TAX- MT RI & OR                   Jan 26                                                                (864.54)   0.00020930    0.00020930                           (1.03)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000    0.06000000                           (0.16)
+                               WORKING INTEREST                                     Jan 26                         8,410.16              0.20            1,682.03    0.00083721    0.00083721               7.04        1.41
+                                   GAS PRODUCTION TAX - MT WI                       Jan 26                                                                 (11.03)   0.00083721    0.00083721                           (0.01)
+                               WORKING INTEREST                                     Jan 26                         6,621.66              4.90           32,438.25    0.00083721    0.00083721               5.54       27.16
+                                   GAS PROCESSING FEES                              Jan 26                                                             (14,723.17)   0.00083721    0.00083721                         (12.38)
+                                   GAS PRODUCTION TAX - MT WI                       Jan 26                                                                (212.74)   0.00083721    0.00083721                           (0.22)
+                                                                                                                                                                                    Total GAS              15.75       18.73
+ OIL
+                               ROYALTY INTEREST                                     Jan 26                         9,668.08             55.04          532,106.66    0.00020930    0.00020930               2.02      111.37
+                                   OIL PRODUCTION TAX-RI & OR                       Jan 26                                                             (14,181.71)   0.00020930    0.00020930                         (16.82)
+                                   MONTANA STATE WITHHOLDING TAX                    Jan 26                                                                   0.00    0.06000000    0.06000000                           (5.67)
+                               WORKING INTEREST                                     Jan 26                         9,668.08             55.04          532,106.66    0.00083721    0.00083721               8.09      445.49
+                                   OIL PRODUCTION TAX-WI                            Jan 26                                                              (3,489.67)   0.00083721    0.00083721                           (3.57)
+                                                                                                                                                                                     Total OIL             10.11      530.80
+ PRODUCTS
+                               ROYALTY INTEREST                                      Jul 25                     121,750.75               0.38           46,336.81    0.00020930    0.00020930             25.48         9.70
+                                   PROCESSING FEES - NGL                             Jul 25                                                            (19,224.91)   0.00020930    0.00020930                           (4.02)
+                                   NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                             (1,234.97)   0.00020930    0.00020930                           (1.47)
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000    0.06000000                           (0.25)
+                               ROYALTY INTEREST                                      Jul 25                    (121,674.84)              0.38          (46,298.91)   0.00020930    0.00020930             (25.47)       (9.69)
+                                   PROCESSING FEES - NGL                             Jul 25                                                             19,157.20    0.00020930    0.00020930                           4.01
+                                   NGL PRODUCTION TAX-MT RI &OR                      Jul 25                                                              1,233.96    0.00020930    0.00020930                           1.46
+                                   MONTANA STATE WITHHOLDING TAX                     Jul 25                                                                  0.00    0.06000000    0.06000000                           0.25
+                               WORKING INTEREST                                      Jul 25                     121,750.75               0.38           46,336.81    0.00083721    0.00083721         101.93           38.79
+                                   PROCESSING FEES - NGL                             Jul 25                                                            (19,224.91)   0.00083721    0.00083721                         (16.16)
+                                   NGL PRODUCTION TAX - MT WI                        Jul 25                                                               (303.89)   0.00083721    0.00083721                           (0.31)
+                               WORKING INTEREST                                      Jul 25                    (121,674.84)              0.38          (46,298.91)   0.00083721    0.00083721         (101.87)        (38.76)
+                                   PROCESSING FEES - NGL                             Jul 25                                                             19,157.20    0.00083721    0.00083721                          16.11
+                                   NGL PRODUCTION TAX - MT WI                        Jul 25                                                               303.64     0.00083721    0.00083721                           0.31
+                               ROYALTY INTEREST                                     Jan 26                       76,588.72               0.32           24,499.64    0.00020930    0.00020930             16.03         5.13
+                                   PROCESSING FEES - NGL                            Jan 26                                                             (14,723.17)   0.00020930    0.00020930                           (3.08)
+
+
+                                                                    Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                Generated on Thursday, March 26, 2026 9:05 AM                                                                                     Page 8 of 9
+                                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number     E000086195                    Owner    5125 OSAGE MANKA ENERGY FUND II LLC                                                     Operator KRAKEN OPERATING LLC
+
+                                                                                                                            Property Values                                                     Owner Share
+                                                                                 Production                                                                                Owner       Distribution
+                              Type                                                                       BTU         Volume              Price                Value                                       Volume          Value
+                                                                                      Date                                                                                Interest         Interest
+                                  NGL PRODUCTION TAX-MT RI &OR                        Jan 26                                                                (652.96)   0.00020930      0.00020930                         (0.78)
+                                  MONTANA STATE WITHHOLDING TAX                       Jan 26                                                                   0.00    0.06000000      0.06000000                         (0.08)
+                              WORKING INTEREST                                        Jan 26                       76,588.72               0.32           24,499.64    0.00083721      0.00083721             64.12      20.51
+                                  PROCESSING FEES - NGL                               Jan 26                                                             (14,723.17)   0.00083721      0.00083721                       (12.38)
+                                  NGL PRODUCTION TAX - MT WI                          Jan 26                                                                (160.67)   0.00083721      0.00083721                         (0.16)
+                                                                                                                                                                               Total PRODUCTS                 80.22        9.13
+                                                                                                                                                                                     Total Property                     558.66
+
+
+
+                                                 Owner Gross Value              Owner Deductions                         Owner Taxes          Non Revenue Deductions                 Owner Net Value
+                              Check Total                  2,662.89                         (121.88)                          (131.80)                                                       2,409.21
+
+
+
+
+                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                  Generated on Thursday, March 26, 2026 9:05 AM                                                                                     Page 9 of 9
+                                                                                © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

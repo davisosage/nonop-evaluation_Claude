@@ -1,0 +1,217 @@
+                                                                                                                                                                              EnergyLink Revenue Statement
+  Owner                                                                                   Operator                                                                                  Check
+
+  701281                                                                                  KRAKEN OPERATING LLC                                                                      Check Number                                                        73318
+  OSAGE MANKA ENERGY FUND II LLC                                                          945 BUNKER HILL RD, SUITE 1200                                                            Check Amount                                                      8,904.31
+  2142 LOWELL BLVD                                                                        HOUSTON, TX 77024
+                                                                                                                                                                                    Check Date                                                   April 30, 2026
+  DENVER, CO 80211                                                                        346-739-8303
+                                                                                                                                                                                    Check Type                                                          Check
+
+
+
+
+Copyright Notice
+© 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+Data, reports, user interface, software and other content which is accessed by users through EnergyLink constitutes copyright protected content owned by Enverus. Any unauthorized copying, scraping, downloading,
+retransmission, redistribution, reproduction, republishing or other duplication or modification of copyright protected content is a violation of Canadian and US federal copyright laws and may be subject to legal action. Other than
+PDF copies for use in an unmodified format by authorized users, no one has permission to copy, scrape, download, retransmit, redistribute, reproduce, republish, duplicate, modify or make public for commercial use this copyright
+protected content, in any form, without the express written permission of Enverus.
+
+                                                                                                                                              Property Values                                                          Owner Share
+                                                                                                   Production                                                                                    Owner      Distribution
+                                       Type                                                                                BTU         Volume              Price               Value                                                 Volume              Value
+                                                                                                        Date                                                                                    Interest        Interest
+
+
+  Property:           810063                                                BOXCAR 4-9-16 #2H, State: ND, County: MC KENZIE
+
+  GAS
+                                       WORKING INTEREST                                                 Nov 25                       10,992.23               2.40         26,327.01         0.00069666       0.00069666                   7.66           18.34
+                                          GAS PROCESSING FEES                                           Nov 25                                                           (16,246.72)        0.00069666       0.00069666                                 (12.20)
+                                          GAS TRANSPORTATION                                            Nov 25                                                              (412.90)        0.00069666       0.00069666                                  (0.31)
+                                          PRODUCTION TAX                                                Nov 25                                                              (909.37)        0.00069666       0.00069666                                  (0.69)
+                                       WORKING INTEREST                                                 Dec 25                         9,726.86              4.23         41,170.57         0.00069666       0.00069666                   6.78           28.69
+                                          GAS PROCESSING FEES                                           Dec 25                                                           (13,895.67)        0.00069666       0.00069666                                 (10.43)
+                                          GAS TRANSPORTATION                                            Dec 25                                                              (414.77)        0.00069666       0.00069666                                  (0.31)
+                                          PRODUCTION TAX                                                Dec 25                                                              (913.47)        0.00069666       0.00069666                                  (0.69)
+                                       WORKING INTEREST                                                 Feb 26                         6,912.82              3.06         21,182.61         0.00104695       0.00104695                   7.24           22.18
+                                          GAS PROCESSING FEES                                           Feb 26                                                            (8,597.89)        0.00104695       0.00104695                                  (9.69)
+                                          GAS TRANSPORTATION                                            Feb 26                                                              (262.77)        0.00104695       0.00104695                                  (0.30)
+                                          PRODUCTION TAX                                                Feb 26                                                              (578.70)        0.00104695       0.00104695                                  (0.66)
+                                                                                                                                                                                                              Total GAS                  21.68           33.93
+  OIL
+                                       WORKING INTEREST                                                 Nov 25                       19,428.18              54.67     1,062,192.95          0.00069666       0.00069666                  13.53         739.99
+                                          PRODUCTION TAX                                                Nov 25                                                           (98,421.87)        0.00069666       0.00069666                                 (73.99)
+                                       WORKING INTEREST                                                 Dec 25                       19,935.08              52.89     1,054,280.54          0.00069666       0.00069666                  13.89         734.47
+                                          PRODUCTION TAX                                                Dec 25                                                           (97,688.71)        0.00069666       0.00069666                                 (73.44)
+                                       WORKING INTEREST                                                 Feb 26                       10,396.69              59.62       619,798.93          0.00104695       0.00104695                  10.88         648.90
+                                          PRODUCTION TAX                                                Feb 26                                                           (57,430.03)        0.00104695       0.00104695                                 (64.89)
+                                                                                                                                                                                                                Total OIL                38.30        1,911.04
+  PRODUCTS
+                                       WORKING INTEREST                                                 Nov 25                       79,104.54               0.70         55,123.58         0.00069666       0.00069666                  55.11           38.40
+                                          TRANSPORTATION FEES - NGL                                     Nov 25                                                              (412.90)        0.00069666       0.00069666                                  (0.31)
+                                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                                      Generated on Monday, April 27, 2026 9:51 AM                                                                                                  Page 1 of 4
+                                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      73318                      Owner    701281 OSAGE MANKA ENERGY FUND II LLC                                               Operator KRAKEN OPERATING LLC
+
+                                                                                                                         Property Values                                                      Owner Share
+                                                                              Production                                                                                 Owner       Distribution
+                                 Type                                                                 BTU         Volume              Price                 Value                                       Volume          Value
+                                                                                   Date                                                                                 Interest         Interest
+                                   PROCESSING FEES - NGL                           Nov 25                                                              (16,246.72)   0.00069666      0.00069666                       (12.19)
+                                 WORKING INTEREST                                  Dec 25                       78,679.34               0.72           56,472.41     0.00069666      0.00069666             54.81      39.34
+                                  TRANSPORTATION FEES - NGL                        Dec 25                                                                 (414.77)   0.00069666      0.00069666                         (0.31)
+                                   PROCESSING FEES - NGL                           Dec 25                                                              (13,895.67)   0.00069666      0.00069666                       (10.43)
+                                 WORKING INTEREST                                  Feb 26                       34,367.98               0.69           23,807.19     0.00104695      0.00104695             35.98      24.92
+                                  TRANSPORTATION FEES - NGL                        Feb 26                                                                 (262.77)   0.00104695      0.00104695                         (0.29)
+                                   PROCESSING FEES - NGL                           Feb 26                                                               (8,597.89)   0.00104695      0.00104695                         (9.70)
+                                                                                                                                                                             Total PRODUCTS             145.90         69.43
+                                                                                                                                                                                   Total Property                   2,014.40
+
+
+ Property:            810064                                BOXCAR 4-9-16 #3H, State: ND, County: MC KENZIE
+
+ GAS
+                                 WORKING INTEREST                                  Nov 25                       13,916.89               2.40           33,331.36     0.00069666      0.00069666              9.70      23.22
+                                   GAS PROCESSING FEES                             Nov 25                                                              (20,569.20)   0.00069666      0.00069666                       (15.43)
+                                   GAS TRANSPORTATION                              Nov 25                                                                 (522.76)   0.00069666      0.00069666                         (0.39)
+                                   PRODUCTION TAX                                  Nov 25                                                               (1,151.29)   0.00069666      0.00069666                         (0.87)
+                                 WORKING INTEREST                                  Dec 25                         6,283.95              4.23           26,597.16     0.00069666      0.00069666              4.38      18.53
+                                   GAS PROCESSING FEES                             Dec 25                                                               (8,976.93)   0.00069666      0.00069666                         (6.74)
+                                   GAS TRANSPORTATION                              Dec 25                                                                 (267.95)   0.00069666      0.00069666                         (0.21)
+                                   PRODUCTION TAX                                  Dec 25                                                                 (590.13)   0.00069666      0.00069666                         (0.44)
+                                 WORKING INTEREST                                  Feb 26                       12,165.03               3.06           37,277.93     0.00104695      0.00104695             12.74      39.03
+                                   GAS PROCESSING FEES                             Feb 26                                                              (15,130.89)   0.00104695      0.00104695                       (17.06)
+                                   GAS TRANSPORTATION                              Feb 26                                                                 (462.42)   0.00104695      0.00104695                         (0.53)
+                                   PRODUCTION TAX                                  Feb 26                                                               (1,018.43)   0.00104695      0.00104695                         (1.15)
+                                                                                                                                                                                       Total GAS            26.82      37.96
+ OIL
+                                 WORKING INTEREST                                  Nov 25                       24,630.84              54.67         1,346,637.06    0.00069666      0.00069666             17.16     938.15
+                                   PRODUCTION TAX                                  Nov 25                                                            (124,778.21)    0.00069666      0.00069666                       (93.81)
+                                 WORKING INTEREST                                  Dec 25                       14,820.57              52.89          783,796.17     0.00069666      0.00069666             10.32     546.04
+                                   PRODUCTION TAX                                  Dec 25                                                              (72,625.87)   0.00069666      0.00069666                       (54.60)
+                                 WORKING INTEREST                                  Feb 26                       18,055.24              59.61         1,076,363.10    0.00104695      0.00104695             18.90   1,126.90
+                                   PRODUCTION TAX                                  Feb 26                                                              (99,734.86)   0.00104695      0.00104695                      (112.69)
+                                                                                                                                                                                        Total OIL           46.38   2,349.99
+ PRODUCTS
+                                 WORKING INTEREST                                  Nov 25                      100,150.50               0.70           69,789.26     0.00069666      0.00069666             69.77      48.62
+                                  TRANSPORTATION FEES - NGL                        Nov 25                                                                 (522.76)   0.00069666      0.00069666                         (0.39)
+                                   PROCESSING FEES - NGL                           Nov 25                                                              (20,569.20)   0.00069666      0.00069666                       (15.43)
+                                 WORKING INTEREST                                  Dec 25                       50,828.72               0.72           36,482.52     0.00069666      0.00069666             35.41      25.41
+                                  TRANSPORTATION FEES - NGL                        Dec 25                                                                 (267.95)   0.00069666      0.00069666                         (0.21)
+                                   PROCESSING FEES - NGL                           Dec 25                                                               (8,976.93)   0.00069666      0.00069666                         (6.74)
+                                 WORKING INTEREST                                  Feb 26                       60,482.03               0.69           41,896.74     0.00104695      0.00104695             63.32      43.86
+                                  TRANSPORTATION FEES - NGL                        Feb 26                                                                 (462.42)   0.00104695      0.00104695                         (0.52)
+                                   PROCESSING FEES - NGL                           Feb 26                                                              (15,130.89)   0.00104695      0.00104695                       (17.06)
+                                                                                                                                                                             Total PRODUCTS             168.50         77.54
+
+                                                                   Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Monday, April 27, 2026 9:51 AM                                                                                      Page 2 of 4
+                                                                             © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      73318                      Owner    701281 OSAGE MANKA ENERGY FUND II LLC                                               Operator KRAKEN OPERATING LLC
+
+                                                                                                                         Property Values                                                      Owner Share
+                                                                              Production                                                                                 Owner       Distribution
+                                 Type                                                                 BTU         Volume              Price                 Value                                       Volume          Value
+                                                                                   Date                                                                                 Interest         Interest
+                                                                                                                                                                                   Total Property                   2,465.49
+
+
+ Property:            810065                                BOXCAR 4-9-16 #4H, State: ND, County: MC KENZIE
+
+ GAS
+                                 WORKING INTEREST                                  Nov 25                       15,099.74               2.40           36,164.18     0.00069666      0.00069666             10.52      25.20
+                                   GAS PROCESSING FEES                             Nov 25                                                              (22,317.38)   0.00069666      0.00069666                       (16.74)
+                                   GAS TRANSPORTATION                              Nov 25                                                                 (567.18)   0.00069666      0.00069666                         (0.42)
+                                   PRODUCTION TAX                                  Nov 25                                                               (1,249.14)   0.00069666      0.00069666                         (0.94)
+                                 WORKING INTEREST                                  Dec 25                         6,170.06              4.23            26,114.83    0.00069666      0.00069666              4.30      18.19
+                                   GAS PROCESSING FEES                             Dec 25                                                               (8,814.14)   0.00069666      0.00069666                         (6.62)
+                                   GAS TRANSPORTATION                              Dec 25                                                                 (263.09)   0.00069666      0.00069666                         (0.19)
+                                   PRODUCTION TAX                                  Dec 25                                                                 (579.42)   0.00069666      0.00069666                         (0.44)
+                                 WORKING INTEREST                                  Feb 26                       14,189.75               3.06           43,481.89     0.00104695      0.00104695             14.86      45.52
+                                   GAS PROCESSING FEES                             Feb 26                                                              (17,649.03)   0.00104695      0.00104695                       (19.90)
+                                   GAS TRANSPORTATION                              Feb 26                                                                 (539.38)   0.00104695      0.00104695                         (0.61)
+                                   PRODUCTION TAX                                  Feb 26                                                               (1,187.92)   0.00104695      0.00104695                         (1.34)
+                                                                                                                                                                                       Total GAS            29.68      41.71
+ OIL
+                                 WORKING INTEREST                                  Nov 25                       26,680.53              54.67         1,458,699.52    0.00069666      0.00069666             18.59   1,016.21
+                                   PRODUCTION TAX                                  Nov 25                                                            (135,161.82)    0.00069666      0.00069666                      (101.62)
+                                 WORKING INTEREST                                  Dec 25                       13,784.79              52.89          729,018.44     0.00069666      0.00069666              9.60     507.88
+                                   PRODUCTION TAX                                  Dec 25                                                              (67,550.21)   0.00069666      0.00069666                       (50.79)
+                                 WORKING INTEREST                                  Feb 26                       21,519.18              59.62         1,282,866.02    0.00104695      0.00104695             22.53   1,343.10
+                                   PRODUCTION TAX                                  Feb 26                                                             (118,869.24)   0.00104695      0.00104695                      (134.31)
+                                                                                                                                                                                        Total OIL           50.72   2,580.47
+ PRODUCTS
+                                 WORKING INTEREST                                  Nov 25                      108,662.29               0.70           75,720.64     0.00069666      0.00069666             75.70      52.75
+                                  TRANSPORTATION FEES - NGL                        Nov 25                                                                 (567.18)   0.00069666      0.00069666                         (0.43)
+                                   PROCESSING FEES - NGL                           Nov 25                                                              (22,317.38)   0.00069666      0.00069666                       (16.75)
+                                 WORKING INTEREST                                  Dec 25                       49,906.97               0.72           35,820.92     0.00069666      0.00069666             34.77      24.96
+                                  TRANSPORTATION FEES - NGL                        Dec 25                                                                 (263.09)   0.00069666      0.00069666                         (0.19)
+                                   PROCESSING FEES - NGL                           Dec 25                                                               (8,814.14)   0.00069666      0.00069666                         (6.62)
+                                 WORKING INTEREST                                  Feb 26                       70,547.71               0.69           48,869.38     0.00104695      0.00104695             73.86      51.16
+                                  TRANSPORTATION FEES - NGL                        Feb 26                                                                 (539.38)   0.00104695      0.00104695                         (0.60)
+                                   PROCESSING FEES - NGL                           Feb 26                                                              (17,649.03)   0.00104695      0.00104695                       (19.91)
+                                                                                                                                                                             Total PRODUCTS             184.33         84.37
+                                                                                                                                                                                   Total Property                   2,706.55
+
+
+ Property:            810066                                BOXCAR 4-9-16 #5H, State: ND, County: MC KENZIE
+
+ GAS
+                                 WORKING INTEREST                                  Nov 25                           861.55              2.40             2,064.06    0.00069666      0.00069666              0.60       1.44
+                                   GAS PROCESSING FEES                             Nov 25                                                               (1,273.76)   0.00069666      0.00069666                         (0.96)
+                                   GAS TRANSPORTATION                              Nov 25                                                                  (32.37)   0.00069666      0.00069666                         (0.02)
+                                   PRODUCTION TAX                                  Nov 25                                                                  (71.32)   0.00069666      0.00069666                         (0.06)
+                                                                   Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Monday, April 27, 2026 9:51 AM                                                                                      Page 3 of 4
+                                                                             © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number   73318                        Owner   701281 OSAGE MANKA ENERGY FUND II LLC                                                  Operator KRAKEN OPERATING LLC
+
+                                                                                                                          Property Values                                                      Owner Share
+                                                                               Production                                                                                 Owner       Distribution
+                              Type                                                                     BTU         Volume              Price                 Value                                       Volume          Value
+                                                                                    Date                                                                                 Interest         Interest
+                              WORKING INTEREST                                      Dec 25                         3,484.17              4.23           14,746.87     0.00069666      0.00069666              2.43      10.27
+                                GAS PROCESSING FEES                                 Dec 25                                                               (4,977.29)   0.00069666      0.00069666                         (3.74)
+                                GAS TRANSPORTATION                                  Dec 25                                                                 (148.57)   0.00069666      0.00069666                         (0.11)
+                                PRODUCTION TAX                                      Dec 25                                                                 (327.23)   0.00069666      0.00069666                         (0.25)
+                              WORKING INTEREST                                      Feb 26                       14,042.91               3.06           43,032.05     0.00104695      0.00104695             14.70      45.05
+                                GAS PROCESSING FEES                                 Feb 26                                                              (17,466.44)   0.00104695      0.00104695                       (19.69)
+                                GAS TRANSPORTATION                                  Feb 26                                                                 (533.80)   0.00104695      0.00104695                         (0.60)
+                                PRODUCTION TAX                                      Feb 26                                                               (1,175.66)   0.00104695      0.00104695                         (1.33)
+                                                                                                                                                                                        Total GAS            17.73      30.00
+ OIL
+                              WORKING INTEREST                                      Nov 25                         1,587.42             54.67           86,788.44     0.00069666      0.00069666              1.11      60.46
+                                PRODUCTION TAX                                      Nov 25                                                               (8,041.74)   0.00069666      0.00069666                         (6.05)
+                              WORKING INTEREST                                      Dec 25                         7,665.52             52.89          405,396.39     0.00069666      0.00069666              5.34     282.42
+                                PRODUCTION TAX                                      Dec 25                                                              (37,563.67)   0.00069666      0.00069666                       (28.25)
+                              WORKING INTEREST                                      Feb 26                       23,795.95              59.62         1,418,595.82    0.00104695      0.00104695             24.91   1,485.20
+                                PRODUCTION TAX                                      Feb 26                                                            (131,445.85)    0.00104695      0.00104695                      (148.52)
+                                                                                                                                                                                         Total OIL           31.36   1,645.26
+ PRODUCTS
+                              WORKING INTEREST                                      Nov 25                         6,201.82              0.70             4,321.70    0.00069666      0.00069666              4.32       3.01
+                               TRANSPORTATION FEES - NGL                            Nov 25                                                                  (32.37)   0.00069666      0.00069666                         (0.03)
+                                PROCESSING FEES - NGL                               Nov 25                                                               (1,273.76)   0.00069666      0.00069666                         (0.95)
+                              WORKING INTEREST                                      Dec 25                       28,182.12               0.72           20,227.84     0.00069666      0.00069666             19.63      14.09
+                               TRANSPORTATION FEES - NGL                            Dec 25                                                                 (148.57)   0.00069666      0.00069666                         (0.11)
+                                PROCESSING FEES - NGL                               Dec 25                                                               (4,977.29)   0.00069666      0.00069666                         (3.74)
+                              WORKING INTEREST                                      Feb 26                       69,817.85               0.69           48,363.79     0.00104695      0.00104695             73.10      50.63
+                               TRANSPORTATION FEES - NGL                            Feb 26                                                                 (533.80)   0.00104695      0.00104695                         (0.60)
+                                PROCESSING FEES - NGL                               Feb 26                                                              (17,466.44)   0.00104695      0.00104695                       (19.69)
+                                                                                                                                                                              Total PRODUCTS                 97.05      42.61
+                                                                                                                                                                                    Total Property                   1,717.87
+
+
+
+                                                 Owner Gross Value            Owner Deductions                         Owner Taxes          Non Revenue Deductions                  Owner Net Value
+                              Check Total               10,142.53                         (286.40)                          (951.82)                                                        8,904.31
+
+
+
+
+                                                                    Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                  Generated on Monday, April 27, 2026 9:51 AM                                                                                      Page 4 of 4
+                                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

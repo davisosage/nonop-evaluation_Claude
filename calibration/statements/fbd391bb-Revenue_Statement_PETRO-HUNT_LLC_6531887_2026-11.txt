@@ -1,0 +1,146 @@
+                                                                                                                                                                             EnergyLink Revenue Statement
+ Owner                                                                                     Operator                                                                                Check
+
+ 135797-01                                                                                 PETRO-HUNT LLC                                                                          Check Number                                                 6531887
+ OSAGE MANKA ENERGY FUND III LLC                                                           2101 CEDAR SPRINGS RD STE 600                                                           Check Amount                                                 1,887.06
+ 2142 LOWELL BLVD                                                                          ROSEWOOD COURT
+                                                                                                                                                                                   Check Date                                          November 25, 2026
+ DENVER, CO 80211                                                                          DALLAS, TX 75201
+                                                                                           214-880-8400                                                                            Check Type                                                     Check
+
+
+
+
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4879376 | Generated: Wednesday, November 25, 2026 1:28 PM
+
+
+
+
+                                                                                   EnergyLink can provide this data in Excel, CDEX, or any other requested format.
+                                                                Visit https://app.energylink.com/Features to find out more information or call EnergyLink Support at 1-888-573-3364.
+
+
+
+                                                                                                                                             Property Values                                                         Owner Share
+                                                                                                   Production                                                                                   Owner       Distribution
+                                       Type                                                                                BTU         Volume            Price                Value                                            Volume              Value
+                                                                                                        Date                                                                                   Interest         Interest
+
+
+ Property:            118*30238                                              LEE 158-94-15A-27-1HS, State: ND, County: MOUNTRAIL
+
+ CONDENSATE
+                                       WORKING INTEREST                                                 Sep 26          1.0000             5.31          79.42              421.72         0.00133681       0.00133681               0.01           0.57
+                                              Price After Deductions: 79.41; Property Value Less Deductions: 421.67; Owner Value Less Deductions: 0.52
+                                         PRODUCTION TAX                                                 Sep 26                                                               (35.25)       0.00133681       0.00133681                             (0.05)
+                                                                                                                                                                                                  Total CONDENSATE                   0.01           0.52
+ OIL
+                                       WORKING INTEREST                                                  Oct 26         1.0000       16,189.21           96.57       1,563,421.15          0.00133681       0.00133681             21.67        2,090.03
+                                              Price After Deductions: 96.56; Property Value Less Deductions: 1563212.07; Owner Value Less Deductions: 1880.95
+                                         EXTRACTION TAX                                                  Oct 26                                                         (76,881.78)        0.00133681       0.00133681                           (104.54)
+                                         PRODUCTION TAX                                                  Oct 26                                                         (76,881.78)        0.00133681       0.00133681                           (104.54)
+                                       WORKING INTEREST                                                  Jul 26         1.0000       19,319.30           76.18       1,471,753.93          0.00133681       0.00133681             25.86        1,967.48
+                                              Price After Deductions: 76.17; Property Value Less Deductions: 1471557.09; Owner Value Less Deductions: 1770.64; Adjustment Reason Code: Other adjustment
+                                         EXTRACTION TAX                                                  Jul 26                                                         (72,374.01)        0.00133681       0.00133681                            (98.42)
+                                         PRODUCTION TAX                                                  Jul 26                                                         (72,374.01)        0.00133681       0.00133681                            (98.42)
+                                       WORKING INTEREST                                                  Jul 26         1.0000      (19,319.30)          76.18      (1,471,753.93)         0.00133681       0.00133681             (25.86)     (1,967.47)
+                                              Price After Deductions: 76.17; Property Value Less Deductions: -1471557.09; Owner Value Less Deductions: -1770.63; Adjustment Reason Code: Other adjustment
+                                         EXTRACTION TAX                                                  Jul 26                                                          72,374.01         0.00133681       0.00133681                             98.42
+                                         PRODUCTION TAX                                                  Jul 26                                                          72,374.01         0.00133681       0.00133681                             98.42
+                                                                                                                                                                                                              Total OIL             21.67       1,880.96
+ PLANT PRODUCTS
+                                       WORKING INTEREST                                                 Sep 26          1.0000             0.00                                0.00        0.00133681       0.00000000               0.00           0.00
+                                         PROCESSING                                                     Sep 26                                                           (3,764.92)        0.00133681       0.00000000                             (5.05)
+                                              Transaction Code Interest Type Summary Code: Processing
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                             Generated on Wednesday, November 25, 2026 1:28 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                Document Id: 4879376
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                                Page 1 of 2
+     Check Number       6531887                                   Owner     135797-01 OSAGE MANKA ENERGY FUND III LLC                                             Operator PETRO-HUNT LLC
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4879376 | Generated: Wednesday, November 25, 2026 1:28 PM
+
+                                                                                                                                           Property Values                                                      Owner Share
+                                                                                                 Production                                                                                Owner       Distribution
+                                     Type                                                                                 BTU         Volume              Price             Value                                         Volume         Value
+                                                                                                      Date                                                                                Interest         Interest
+                                       Electric/Gathering/Other Group Fees                            Sep 26                                                              (446.59)     0.00133681      0.00000000                        (0.60)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Sep 26            1.0000     21,553.00               0.47         10,104.36      0.00133681      0.00133681             28.84      13.53
+                                            Price After Deductions: 0.47; Property Value Less Deductions: 10104.36; Owner Value Less Deductions: 13.53
+                                                                                                                                                                                        Total PLANT PRODUCTS                  28.84       7.88
+ RESIDUE GAS
+                                     WORKING INTEREST                                                 Sep 26            1.0000           0.00                                0.00      0.00133681      0.00000000              0.00       0.00
+                                       PROCESSING                                                     Sep 26                                                            (2,985.50)     0.00133681      0.00000000                        (4.00)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Sep 26                                                              (354.14)     0.00133681      0.00000000                        (0.48)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Sep 26            1.0800      1,611.50               1.10          1,776.01      0.00133681      0.00133681              2.16       2.38
+                                            Price After Deductions: 1.10; Property Value Less Deductions: 1775.81; Owner Value Less Deductions: 2.18
+                                       PRODUCTION TAX                                                 Sep 26                                                              (147.01)     0.00133681      0.00133681                        (0.20)
+                                                                                                                                                                                            Total RESIDUE GAS                  2.16      (2.30)
+                                                                                                                                                                                                     Total Property                   1,887.06
+
+
+
+                                                              Owner Gross Value                 Owner Deductions                        Owner Taxes           Non Revenue Deductions                 Owner Net Value
+                                     Check Total                          2,106.52                            (10.13)                          (209.33)                                                      1,887.06
+
+
+
+
+                                                                                                                           Glossary
+                                Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                Production Date - Month when the product type is produced or delivered
+                                Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                Price - Product price as reported by the operator
+                                Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                       Generated on Wednesday, November 25, 2026 1:28 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                          Document Id: 4879376
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                          Page 2 of 2
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4879376 | Generated: Wednesday, November 25, 2026 1:28 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                               Generated on Wednesday, November 25, 2026 1:28 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                               4879376
+

@@ -1,7 +1,7 @@
 {
  "deal": "Sun 5899 11-28 2BHP + 3BHP (Chord, Middle Bakken DUCs, Williams Co ND)",
- "model_file": "s2.xlsx",
- "evaluated": "2026-11-23",
+ "model_file": "Non-Op Evaluation Template.xlsx",
+ "evaluated": "2026-12-07",
  "type": "Working interest",
  "basin": "Williston (ND)",
  "wells": [
@@ -60,12 +60,12 @@
  "net_capex": 2843096.0,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.4175047050382594,
- "moic": 1.8627960910904864,
- "npv10": 1465873.7880543475,
- "payout_months": 17,
- "max_for_20pct_irr": 0.47588744111634396,
- "summary_c7_solved_premium": 0.47588744111634396,
+ "irr": 0.31212455137112105,
+ "moic": 1.5951375980339146,
+ "npv10": 981506.2429431193,
+ "payout_months": 21,
+ "max_for_20pct_irr": 0.3459718235148693,
+ "summary_c7_solved_premium": 0.3459718235148693,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 8,

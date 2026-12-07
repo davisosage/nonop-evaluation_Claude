@@ -1,0 +1,91 @@
+                                                                                                                                                                                                              Revenue Statement
+
+  Owner                                                                                   Operator                                                                                  Check
+
+  000577                                                                                  IRON OIL OPERATING LLC                                                                    Check Number                                                   8000000239
+  OSAGE MANKA ENERGY FUND II, LLC                                                         2507 MONTANA AVE                                                                          Check Amount                                                       2,959.95
+  2142 LOWELL BLVD                                                                        BILLINGS, MT 59101-2339
+                                                                                                                                                                                    Check Date                                                   March 27, 2026
+  DENVER, CO 80211                                                                        (406) 318-8015
+                                                                                                                                                                                    Check Type                                                            ACH
+
+
+
+
+Copyright Notice
+© 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+Data, reports, user interface, software and other content which is accessed by users through EnergyLink constitutes copyright protected content owned by Enverus. Any unauthorized copying, scraping, downloading,
+retransmission, redistribution, reproduction, republishing or other duplication or modification of copyright protected content is a violation of Canadian and US federal copyright laws and may be subject to legal action. Other than
+PDF copies for use in an unmodified format by authorized users, no one has permission to copy, scrape, download, retransmit, redistribute, reproduce, republish, duplicate, modify or make public for commercial use this copyright
+protected content, in any form, without the express written permission of Enverus.
+
+                                                                                                                                              Property Values                                                          Owner Share
+                                                                                                   Production                                                                                    Owner       Distribution
+                                       Type                                                                                BTU         Volume              Price               Value                                                 Volume               Value
+                                                                                                        Date                                                                                    Interest         Interest
+
+
+  Property:           00003.01                                              PATTEN 2-27-22H, SECTION: 34 TOWNSHIP: 153-N RANGE: 089-W, State: ND, County: MOUNTRAIL
+
+  GAS
+                                       WB                                                               Jan 26          1.0900         1,779.81              9.13         16,253.33         0.00228516       0.00228516                   4.07           37.14
+                                          SEVERANCE TAX                                                 Jan 26                                                              (134.76)        0.00228516       0.00228516                                   (0.31)
+                                                                                                                                                                                                               Total GAS                  4.07            36.83
+  OIL
+                                       WB                                                               Feb 26                       12,909.30              59.52       768,402.85          0.00228516       0.00228516                  29.50         1,755.92
+                                          SEVERANCE TAX                                                 Feb 26                                                           (76,840.28)        0.00228516       0.00228516                                (175.60)
+                                          PROCESSING                                                    Feb 26                                                                  0.00        0.00228516       0.00228516                                    9.37
+                                          TRANSPORTATION                                                Feb 26                                                                  0.00        0.00228516       0.00228516                                    5.69
+                                                                                                                                                                                                                Total OIL                29.50         1,595.38
+  PLANT PRODUCTS
+                                       WB                                                               Jan 26                       20,643.19               0.98         20,155.00         0.00228516       0.00228516                  47.17           46.06
+                                          PROCESSING                                                    Jan 26                                                            (8,300.11)        0.00228516       0.00228516                                  (18.97)
+                                          SEVERANCE TAX                                                 Jan 26                                                              (417.44)        0.00228516       0.00228516                                   (0.96)
+                                          TRANSPORTATION                                                Jan 26                                                            (3,105.29)        0.00228516       0.00228516                                   (7.10)
+                                                                                                                                                                                              Total PLANT PRODUCTS                       47.17            19.03
+                                                                                                                                                                                                           Total Property                              1,651.24
+
+
+  Property:           00004.01                                              PATTEN 3-27-15H, SECTION: 34 TOWNSHIP: 153-N RANGE: 089-W, State: ND, County: MOUNTRAIL
+
+  GAS
+                                       WB                                                               Jan 26          1.0900         2,152.91              9.13         19,660.52         0.00152344       0.00152344                   3.28           29.95
+                                          SEVERANCE TAX                                                 Jan 26                                                              (163.00)        0.00152344       0.00152344                                   (0.25)
+                                                                                                                                                                                                               Total GAS                  3.28            29.70
+  OIL
+
+                                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                                  Generated on Wednesday, March 18, 2026 12:01 PM                                                                                                   Page 1 of 2
+                                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number     8000000239                     Owner    000577 OSAGE MANKA ENERGY FUND II, LLC                                                  Operator IRON OIL OPERATING LLC
+
+                                                                                                                             Property Values                                                      Owner Share
+                                                                                  Production                                                                                 Owner       Distribution
+                              Type                                                                        BTU         Volume              Price                 Value                                       Volume          Value
+                                                                                       Date                                                                                 Interest         Interest
+                              WB                                                       Feb 26                       15,338.79              59.52          913,013.86     0.00152344      0.00152344             23.37   1,390.92
+                                  SEVERANCE TAX                                        Feb 26                                                              (91,301.38)   0.00152344      0.00152344                      (139.10)
+                                  PROCESSING                                           Feb 26                                                                    0.00    0.00152344      0.00152344                         7.83
+                                  TRANSPORTATION                                       Feb 26                                                                    0.00    0.00152344      0.00152344                         4.00
+                                                                                                                                                                                            Total OIL           23.37   1,263.65
+ PLANT PRODUCTS
+                              WB                                                       Jan 26                       24,970.63               0.98           24,380.10     0.00152344      0.00152344             38.04      37.14
+                                  PROCESSING                                           Jan 26                                                              (10,040.07)   0.00152344      0.00152344                       (15.30)
+                                  SEVERANCE TAX                                        Jan 26                                                                 (504.96)   0.00152344      0.00152344                         (0.76)
+                                  TRANSPORTATION                                       Jan 26                                                               (3,756.26)   0.00152344      0.00152344                         (5.72)
+                                                                                                                                                                          Total PLANT PRODUCTS                  38.04      15.36
+                                                                                                                                                                                       Total Property                   1,308.71
+
+
+
+                                                  Owner Gross Value              Owner Deductions                         Owner Taxes          Non Revenue Deductions                  Owner Net Value
+                              Check Total                   3,297.13                          (20.20)                          (316.98)                                                        2,959.95
+                              Year to Date                  9,979.91                                                                                                                           9,220.44
+
+
+
+
+                                                                       Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Wednesday, March 18, 2026 12:01 PM                                                                                      Page 2 of 2
+                                                                                 © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

@@ -36,7 +36,7 @@ def load_model(path):
     glob = dict(premium=g("C10") if isinstance(g("C10"), (int, float)) else 0.2, tc_mult=g("C11") or 1.0,
                 haircut_default=g("C12"), oil_diff=g("C41"), oil_gath=g("C42"), gas_diff=g("C43"), shrink=g("C44"),
                 ngl_yield=g("C45"), ngl_pct=g("C46"), gp=g("C47"), tax1=g("C50"), tax2=g("C51"), loe_fixed=g("C52"),
-                loe_mcf=g("C53"), loe_bbl=g("C54"), wor=g("C55"), swd=g("C56"), pa=g("C57"), roy_deducts=g("C58"),
+                loe_mcf=g("C53"), loe_bbl=g("C54"), wor=g("C55"), swd=g("C56"), pa=g("C57"), roy_deducts=g("C58"), min_gp=(g("C61") if g("C61") is not None else 0),
                 overrun=g("C59") or 0.0, disc=g("C60"), deck="Strip", months=400, life=360,
                 minerals=(g("C18") == "Minerals"), basin=g("C19"), price=float(g("C20") or 0), price_mult=1.0)
     num = lambda a, d: g(a) if isinstance(g(a), (int, float)) and not isinstance(g(a), bool) else d
@@ -136,9 +136,10 @@ def well_cf(oil_tc, gas_tc, w, p, strip, zones=None):
         dfac = w["lease_nri"] if p["roy_deducts"] == 1 else 1.0
         S = w["lease_nri"] * (rev - tax) - dfac * ded - loe
         T = 0 if (D < 1 or D > p["life"]) else (1 if D == 1 else (1 if (T_prev == 1 and (D <= 24 or S > 0)) else 0))
-        if M:                            # minerals: revenue less tax at the mineral NRI; price paid at closing
+        if M:                            # minerals: revenue less tax (and gas G&P when C61 = 1) at the mineral NRI; price paid at closing
             prem = p["price"] * p["price_mult"] * w.get("share", 1.0) if m == p.get("close_m", 0) else 0.0
-            cf[m] = nri * rev * T - nri * tax * T - prem
+            gpr = nri * gas * p["gp"] * T if p.get("min_gp", 0) == 1 else 0.0   # royalty share of gas G&P (Inputs C61)
+            cf[m] = nri * rev * T - nri * tax * T - gpr - prem
             T_prev = T
             continue
         capex = w["wi"] * ((m == w["drill_m"]) * w["drill"] + (m == compl_m) * (w["compl"] + w["fac"])) * (1 + p["overrun"])

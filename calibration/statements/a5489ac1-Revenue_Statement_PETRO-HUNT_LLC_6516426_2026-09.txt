@@ -1,0 +1,399 @@
+                                                                                                                                                                   EnergyLink Revenue Statement
+ Owner                                                                                   Operator                                                                        Check
+
+ 135797-01                                                                               PETRO-HUNT LLC                                                                  Check Number                                             6516426
+ OSAGE MANKA ENERGY FUND III LLC                                                         2101 CEDAR SPRINGS RD STE 600                                                   Check Amount                                            14,329.26
+ 2142 LOWELL BLVD                                                                        ROSEWOOD COURT
+                                                                                                                                                                         Check Date                                     September 28, 2026
+ DENVER, CO 80211                                                                        DALLAS, TX 75201
+                                                                                         214-880-8400                                                                    Check Type                                                 Check
+
+
+
+
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+
+
+
+                                                                                 EnergyLink can provide this data in Excel, CDEX, or any other requested format.
+                                                              Visit https://app.energylink.com/Features to find out more information or call EnergyLink Support at 1-888-573-3364.
+
+
+
+                                                                                                                                           Property Values                                               Owner Share
+                                                                                                 Production                                                                           Owner     Distribution
+                                     Type                                                                                BTU         Volume             Price       Value                                          Volume            Value
+                                                                                                      Date                                                                           Interest       Interest
+
+
+ Property:          118*30238                                              LEE 158-94-15A-27-1HS, State: ND, County: MOUNTRAIL
+
+ CONDENSATE
+                                     WORKING INTEREST                                                 May 26          1.0000           13.71            91.17   1,250.00         0.00133681     0.00133681             0.02           1.68
+                                            Price After Deductions: 91.16; Property Value Less Deductions: 1249.85; Owner Value Less Deductions: 1.53
+                                       PRODUCTION TAX                                                 May 26                                                     (106.24)        0.00133681     0.00133681                           (0.15)
+                                     WORKING INTEREST                                                 Mar 26          1.0000           21.47            72.57   1,558.02         0.00133681     0.00133681             0.03           2.10
+                                            Price After Deductions: 72.56; Property Value Less Deductions: 1557.84; Owner Value Less Deductions: 1.92
+                                       PRODUCTION TAX                                                 Mar 26                                                     (132.44)        0.00133681     0.00133681                           (0.18)
+                                     WORKING INTEREST                                                  Apr 26         1.0000           22.51            80.12   1,803.54         0.00133681     0.00133681             0.03           2.43
+                                            Price After Deductions: 80.11; Property Value Less Deductions: 1803.33; Owner Value Less Deductions: 2.22
+                                       PRODUCTION TAX                                                  Apr 26                                                    (153.30)        0.00133681     0.00133681                           (0.21)
+                                     WORKING INTEREST                                                  Jun 26         1.0000           23.41            70.49   1,650.24         0.00133681     0.00133681             0.03           2.22
+                                            Price After Deductions: 70.48; Property Value Less Deductions: 1650.04; Owner Value Less Deductions: 2.02
+                                       PRODUCTION TAX                                                  Jun 26                                                    (140.28)        0.00133681     0.00133681                           (0.20)
+                                     WORKING INTEREST                                                 Feb 26          1.0000           23.68            45.94   1,087.88         0.00133681     0.00133681             0.03           1.47
+                                            Price After Deductions: 45.94; Property Value Less Deductions: 1087.75; Owner Value Less Deductions: 1.34
+                                       PRODUCTION TAX                                                 Feb 26                                                       (92.46)       0.00133681     0.00133681                           (0.13)
+                                     WORKING INTEREST                                                 Dec 25          1.0000           26.84            40.64   1,090.75         0.00133681     0.00133681             0.04           1.47
+                                            Price After Deductions: 40.63; Property Value Less Deductions: 1090.62; Owner Value Less Deductions: 1.34
+                                       PRODUCTION TAX                                                 Dec 25                                                       (92.72)       0.00133681     0.00133681                           (0.13)
+                                     WORKING INTEREST                                                 Nov 25          1.0000           34.94            42.16   1,473.16         0.00133681     0.00133681             0.05           1.98
+                                            Price After Deductions: 42.16; Property Value Less Deductions: 1472.99; Owner Value Less Deductions: 1.81
+                                       PRODUCTION TAX                                                 Nov 25                                                     (125.22)        0.00133681     0.00133681                           (0.17)
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                    Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                      Document Id: 3418108
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                      Page 1 of 7
+       Check Number       6516426                                   Owner     135797-01 OSAGE MANKA ENERGY FUND III LLC                                            Operator PETRO-HUNT LLC
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+                                                                                                                                             Property Values                                                  Owner Share
+                                                                                                   Production                                                                              Owner     Distribution
+                                       Type                                                                                BTU         Volume             Price               Value                                     Volume            Value
+                                                                                                        Date                                                                              Interest       Interest
+                                       WORKING INTEREST                                                  Jan 26         1.0000           36.93             42.37           1,564.70    0.00133681    0.00133681              0.05          2.11
+                                              Price After Deductions: 42.36; Property Value Less Deductions: 1564.51; Owner Value Less Deductions: 1.92
+                                         PRODUCTION TAX                                                  Jan 26                                                             (133.00)   0.00133681    0.00133681                           (0.19)
+                                       WORKING INTEREST                                                  Oct 25         1.0000           41.23             45.28           1,867.06    0.00133681    0.00133681              0.06          2.51
+                                              Price After Deductions: 45.28; Property Value Less Deductions: 1866.84; Owner Value Less Deductions: 2.29
+                                         PRODUCTION TAX                                                  Oct 25                                                             (158.70)   0.00133681    0.00133681                           (0.22)
+                                       WORKING INTEREST                                                  Jul 26         1.0000           47.66             63.99           3,049.82    0.00133681    0.00133681              0.07          4.10
+                                              Price After Deductions: 63.98; Property Value Less Deductions: 3049.47; Owner Value Less Deductions: 3.75
+                                         PRODUCTION TAX                                                  Jul 26                                                             (254.96)   0.00133681    0.00133681                           (0.35)
+                                                                                                                                                                                             Total CONDENSATE                0.41         20.14
+ OIL
+                                       WORKING INTEREST                                                  Jun 26         1.0000      10,920.65              81.59        891,021.29     0.00133681    0.00133681             14.63      1,191.15
+                                              Price After Deductions: 81.58; Property Value Less Deductions: 890902.09; Owner Value Less Deductions: 1071.95
+                                         EXTRACTION TAX                                                  Jun 26                                                          (43,816.28)   0.00133681    0.00133681                          (59.60)
+                                         PRODUCTION TAX                                                  Jun 26                                                          (43,816.28)   0.00133681    0.00133681                          (59.60)
+                                       WORKING INTEREST                                                 Feb 26          1.0000       12,117.84             58.10        704,085.29     0.00133681    0.00133681             16.23       941.25
+                                              Price After Deductions: 58.10; Property Value Less Deductions: 703991.09; Owner Value Less Deductions: 847.05
+                                         EXTRACTION TAX                                                 Feb 26                                                           (34,623.64)   0.00133681    0.00133681                          (47.10)
+                                         PRODUCTION TAX                                                 Feb 26                                                           (34,623.64)   0.00133681    0.00133681                          (47.10)
+                                       WORKING INTEREST                                                 May 26          1.0000      12,538.02             103.47       1,297,352.54    0.00133681    0.00133681             16.79      1,734.34
+                                              Price After Deductions: 103.46; Property Value Less Deductions: 1297179.02; Owner Value Less Deductions: 1560.82
+                                         EXTRACTION TAX                                                 May 26                                                           (63,797.76)   0.00133681    0.00133681                          (86.76)
+                                         PRODUCTION TAX                                                 May 26                                                           (63,797.76)   0.00133681    0.00133681                          (86.76)
+                                       WORKING INTEREST                                                  Apr 26         1.0000      13,461.36              92.63       1,246,925.39    0.00133681    0.00133681             18.03      1,666.93
+                                              Price After Deductions: 92.62; Property Value Less Deductions: 1246758.61; Owner Value Less Deductions: 1500.15
+                                         EXTRACTION TAX                                                  Apr 26                                                          (61,317.99)   0.00133681    0.00133681                          (83.39)
+                                         PRODUCTION TAX                                                  Apr 26                                                          (61,317.99)   0.00133681    0.00133681                          (83.39)
+                                       WORKING INTEREST                                                  Jan 26         1.0000      14,922.90              53.51        798,496.03     0.00133681    0.00133681             19.98      1,067.46
+                                              Price After Deductions: 53.50; Property Value Less Deductions: 798389.21; Owner Value Less Deductions: 960.64
+                                         EXTRACTION TAX                                                  Jan 26                                                          (39,266.32)   0.00133681    0.00133681                          (53.41)
+                                         PRODUCTION TAX                                                  Jan 26                                                          (39,266.32)   0.00133681    0.00133681                          (53.41)
+                                       WORKING INTEREST                                                 Mar 26          1.0000      15,560.09              84.15       1,309,339.94    0.00133681    0.00133681             20.84      1,750.36
+                                              Price After Deductions: 84.14; Property Value Less Deductions: 1309164.82; Owner Value Less Deductions: 1575.24
+                                         EXTRACTION TAX                                                 Mar 26                                                           (64,387.25)   0.00133681    0.00133681                          (87.56)
+                                         PRODUCTION TAX                                                 Mar 26                                                           (64,387.25)   0.00133681    0.00133681                          (87.56)
+                                       WORKING INTEREST                                                 Dec 25          1.0000      16,900.13              51.37        868,098.85     0.00133681    0.00133681             22.63      1,160.50
+                                              Price After Deductions: 51.36; Property Value Less Deductions: 867982.73; Owner Value Less Deductions: 1044.38
+                                         EXTRACTION TAX                                                 Dec 25                                                           (42,689.06)   0.00133681    0.00133681                          (58.06)
+                                         PRODUCTION TAX                                                 Dec 25                                                           (42,689.06)   0.00133681    0.00133681                          (58.06)
+                                       WORKING INTEREST                                                 Aug 26          1.0000      17,671.21              75.51       1,334,395.48    0.00133681    0.00133681             23.66      1,783.85
+                                              Price After Deductions: 75.50; Property Value Less Deductions: 1334217.02; Owner Value Less Deductions: 1605.39
+                                         EXTRACTION TAX                                                 Aug 26                                                           (65,619.36)   0.00133681    0.00133681                          (89.23)
+                                         PRODUCTION TAX                                                 Aug 26                                                           (65,619.36)   0.00133681    0.00133681                          (89.23)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                         Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                           Document Id: 3418108
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                           Page 2 of 7
+     Check Number       6516426                                   Owner     135797-01 OSAGE MANKA ENERGY FUND III LLC                                            Operator PETRO-HUNT LLC
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+                                                                                                                                           Property Values                                                  Owner Share
+                                                                                                 Production                                                                              Owner     Distribution
+                                     Type                                                                                BTU        Volume               Price              Value                                     Volume            Value
+                                                                                                      Date                                                                              Interest       Interest
+                                     WORKING INTEREST                                                  Oct 25         1.0000      17,695.38              53.44        945,634.03     0.00133681    0.00133681             23.69      1,264.16
+                                            Price After Deductions: 53.43; Property Value Less Deductions: 945507.53; Owner Value Less Deductions: 1137.66
+                                       EXTRACTION TAX                                                  Oct 25                                                          (46,501.88)   0.00133681    0.00133681                          (63.25)
+                                       PRODUCTION TAX                                                  Oct 25                                                          (46,501.88)   0.00133681    0.00133681                          (63.25)
+                                     WORKING INTEREST                                                 Nov 25          1.0000      19,028.61              53.21       1,012,491.48    0.00133681    0.00133681             25.47      1,353.53
+                                            Price After Deductions: 53.20; Property Value Less Deductions: 1012356.04; Owner Value Less Deductions: 1218.09
+                                       EXTRACTION TAX                                                 Nov 25                                                           (49,789.62)   0.00133681    0.00133681                          (67.72)
+                                       PRODUCTION TAX                                                 Nov 25                                                           (49,789.62)   0.00133681    0.00133681                          (67.72)
+                                     WORKING INTEREST                                                  Jul 26         1.0000      19,319.30              76.18       1,471,753.93    0.00133681    0.00133681             25.86      1,967.47
+                                            Price After Deductions: 76.17; Property Value Less Deductions: 1471557.09; Owner Value Less Deductions: 1770.63
+                                       EXTRACTION TAX                                                  Jul 26                                                          (72,374.01)   0.00133681    0.00133681                          (98.42)
+                                       PRODUCTION TAX                                                  Jul 26                                                          (72,374.01)   0.00133681    0.00133681                          (98.42)
+                                                                                                                                                                                                     Total OIL        227.81        14,292.00
+ PLANT PRODUCTS
+                                     WORKING INTEREST                                                  Oct 25         1.0000            0.00                                 0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                      Oct 25                                                          (18,390.55)   0.00133681    0.00000000                          (24.62)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                             Oct 25                                                           (5,828.11)   0.00133681    0.00000000                           (7.82)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                  Oct 25         1.0000     172,117.29               0.22         37,881.65     0.00133681    0.00133681         230.13           50.68
+                                            Price After Deductions: 0.22; Property Value Less Deductions: 37881.65; Owner Value Less Deductions: 50.68
+                                     WORKING INTEREST                                                 Nov 25          1.0000            0.00                                 0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                     Nov 25                                                           (11,877.76)   0.00133681    0.00000000                          (15.91)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                            Nov 25                                                            (3,764.44)   0.00133681    0.00000000                           (5.05)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Nov 25          1.0000     112,244.09               0.28         31,457.14     0.00133681    0.00133681         150.09           42.09
+                                            Price After Deductions: 0.28; Property Value Less Deductions: 31457.14; Owner Value Less Deductions: 42.09
+                                     WORKING INTEREST                                                 Dec 25          1.0000            0.00                                 0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                     Dec 25                                                            (9,689.62)   0.00133681    0.00000000                          (12.98)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                            Dec 25                                                            (3,575.14)   0.00133681    0.00000000                           (4.80)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Dec 25          1.0000      91,347.84               0.25         23,100.85     0.00133681    0.00133681         122.15           30.92
+                                            Price After Deductions: 0.25; Property Value Less Deductions: 23100.85; Owner Value Less Deductions: 30.92
+                                     WORKING INTEREST                                                 Jan 26          1.0000            0.00                                 0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                     Jan 26                                                           (12,742.06)   0.00133681    0.00000000                          (17.07)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                            Jan 26                                                            (6,251.78)   0.00133681    0.00000000                           (8.38)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Jan 26          1.0000     117,290.93               0.20         23,142.96     0.00133681    0.00133681         156.83           30.97
+                                            Price After Deductions: 0.20; Property Value Less Deductions: 23142.96; Owner Value Less Deductions: 30.97
+                                     WORKING INTEREST                                                 Feb 26          1.0000            0.00                                 0.00    0.00133681    0.00000000              0.00          0.00
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                       Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                         Document Id: 3418108
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                         Page 3 of 7
+     Check Number       6516426                                   Owner     135797-01 OSAGE MANKA ENERGY FUND III LLC                                            Operator PETRO-HUNT LLC
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+                                                                                                                                           Property Values                                                 Owner Share
+                                                                                                 Production                                                                             Owner     Distribution
+                                     Type                                                                                BTU        Volume               Price             Value                                     Volume            Value
+                                                                                                      Date                                                                             Interest       Interest
+                                       PROCESSING                                                     Feb 26                                                          (14,874.22)   0.00133681    0.00000000                          (19.92)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                            Feb 26                                                           (4,748.83)   0.00133681    0.00000000                           (6.37)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Feb 26          1.0000      83,662.09               0.21         17,356.07    0.00133681    0.00133681             111.88       23.24
+                                            Price After Deductions: 0.21; Property Value Less Deductions: 17356.07; Owner Value Less Deductions: 23.24
+                                     WORKING INTEREST                                                 Mar 26          1.0000            0.00                                0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                     Mar 26                                                          (13,526.67)   0.00133681    0.00000000                          (18.12)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                            Mar 26                                                           (1,822.93)   0.00133681    0.00000000                           (2.45)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Mar 26          1.0000      77,675.33               0.14         10,998.56    0.00133681    0.00133681         103.88           14.73
+                                            Price After Deductions: 0.14; Property Value Less Deductions: 10998.56; Owner Value Less Deductions: 14.73
+                                     WORKING INTEREST                                                  Apr 26         1.0000            0.00                                0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                      Apr 26                                                         (15,894.30)   0.00133681    0.00000000                          (21.28)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                             Apr 26                                                          (2,221.14)   0.00133681    0.00000000                           (2.99)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                  Apr 26         1.0000     119,861.16               0.43         50,949.08    0.00133681    0.00133681         160.27           68.15
+                                            Price After Deductions: 0.43; Property Value Less Deductions: 50949.08; Owner Value Less Deductions: 68.15
+                                     WORKING INTEREST                                                 May 26          1.0000            0.00                                0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                     May 26                                                          (10,985.07)   0.00133681    0.00000000                          (14.72)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                            May 26                                                           (1,501.10)   0.00133681    0.00000000                           (2.02)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 May 26          1.0000      63,727.53               0.42         26,919.24    0.00133681    0.00133681             85.23        36.02
+                                            Price After Deductions: 0.42; Property Value Less Deductions: 26919.24; Owner Value Less Deductions: 36.02
+                                     WORKING INTEREST                                                 Jun 26          1.0000            0.00                                0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                     Jun 26                                                          (16,016.75)   0.00133681    0.00000000                          (21.45)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                            Jun 26                                                           (1,921.39)   0.00133681    0.00000000                           (2.58)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Jun 26          1.0000      87,940.01               0.35         30,688.45    0.00133681    0.00133681         117.60           41.06
+                                            Price After Deductions: 0.35; Property Value Less Deductions: 30688.45; Owner Value Less Deductions: 41.06
+                                     WORKING INTEREST                                                  Jul 26         1.0000            0.00                                0.00    0.00133681    0.00000000              0.00          0.00
+                                       PROCESSING                                                      Jul 26                                                         (29,228.00)   0.00133681    0.00000000                          (39.11)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       Electric/Gathering/Other Group Fees                             Jul 26                                                          (3,810.67)   0.00133681    0.00000000                           (5.12)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                  Jul 26         1.0000     174,686.12               0.35         61,639.68    0.00133681    0.00133681         233.56           82.44
+                                            Price After Deductions: 0.35; Property Value Less Deductions: 61639.68; Owner Value Less Deductions: 82.44
+                                                                                                                                                                                     Total PLANT PRODUCTS           1,471.62          167.54
+ RESIDUE GAS
+                                     WORKING INTEREST                                                  Oct 25         1.0000            0.00                                0.00    0.00133681    0.00000000              0.00          0.00
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                      Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                        Document Id: 3418108
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                        Page 4 of 7
+     Check Number       6516426                                  Owner     135797-01 OSAGE MANKA ENERGY FUND III LLC                                      Operator PETRO-HUNT LLC
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+                                                                                                                                      Property Values                                               Owner Share
+                                                                                                Production                                                                       Owner     Distribution
+                                     Type                                                                           BTU         Volume            Price             Value                                     Volume            Value
+                                                                                                     Date                                                                       Interest       Interest
+                                       PROCESSING                                                     Oct 25                                                   (33,715.37)   0.00133681    0.00000000                          (45.11)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Oct 25                                                    (4,636.33)   0.00133681    0.00000000                           (6.22)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Nov 25      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     Nov 25                                                   (23,952.49)   0.00133681    0.00000000                          (32.06)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Nov 25                                                    (3,246.32)   0.00133681    0.00000000                           (4.36)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Dec 25      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     Dec 25                                                   (19,507.20)   0.00133681    0.00000000                          (26.11)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Dec 25                                                    (3,096.86)   0.00133681    0.00000000                           (4.16)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Jan 26      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     Jan 26                                                   (25,329.38)   0.00133681    0.00000000                          (33.90)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Jan 26                                                    (5,344.22)   0.00133681    0.00000000                           (7.17)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Feb 26      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     Feb 26                                                   (12,496.69)   0.00133681    0.00000000                          (16.74)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Feb 26                                                    (3,989.76)   0.00133681    0.00000000                           (5.36)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Mar 26      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     Mar 26                                                   (12,212.07)   0.00133681    0.00000000                          (16.36)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Mar 26                                                    (1,645.76)   0.00133681    0.00000000                           (2.21)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Apr 26      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     Apr 26                                                   (13,045.23)   0.00133681    0.00000000                          (17.47)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Apr 26                                                    (1,823.00)   0.00133681    0.00000000                           (2.45)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 May 26      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     May 26                                                    (8,948.83)   0.00133681    0.00000000                          (11.99)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               May 26                                                    (1,222.85)   0.00133681    0.00000000                           (1.65)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 Jun 26      1.0000            0.00                             0.00    0.00133681    0.00000000             0.00           0.00
+                                       PROCESSING                                                     Jun 26                                                   (13,297.89)   0.00133681    0.00000000                          (17.81)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                               Jun 26                                                    (1,595.24)   0.00133681    0.00000000                           (2.15)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                               Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                 Document Id: 3418108
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                 Page 5 of 7
+     Check Number       6516426                                   Owner     135797-01 OSAGE MANKA ENERGY FUND III LLC                                            Operator PETRO-HUNT LLC
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+                                                                                                                                           Property Values                                                     Owner Share
+                                                                                                 Production                                                                               Owner       Distribution
+                                     Type                                                                                BTU         Volume              Price             Value                                         Volume          Value
+                                                                                                      Date                                                                               Interest         Interest
+                                     WORKING INTEREST                                                  Jul 26          1.0000            0.00                               0.00      0.00133681      0.00000000              0.00        0.00
+                                       PROCESSING                                                      Jul 26                                                         (23,902.65)     0.00133681      0.00000000                        (31.99)
+                                            Transaction Code Interest Type Summary Code: Processing
+                                       OTHER DEDUCTIONS                                                Jul 26                                                          (3,116.27)     0.00133681      0.00000000                         (4.19)
+                                            Transaction Code Interest Type Summary Code: Administrative Costs
+                                     WORKING INTEREST                                                 May 26           1.0800       5,397.82              0.81          4,383.06      0.00133681      0.00133681              7.24        5.88
+                                            Price After Deductions: 0.81; Property Value Less Deductions: 4382.55; Owner Value Less Deductions: 5.37
+                                       PRODUCTION TAX                                                 May 26                                                             (367.84)     0.00133681      0.00133681                         (0.51)
+                                     WORKING INTEREST                                                 Mar 26           1.1200       5,754.78              0.72          4,129.20      0.00133681      0.00133681              7.72        5.54
+                                            Price After Deductions: 0.72; Property Value Less Deductions: 4128.55; Owner Value Less Deductions: 4.89
+                                       PRODUCTION TAX                                                 Mar 26                                                             (474.96)     0.00133681      0.00133681                         (0.65)
+                                     WORKING INTEREST                                                 Feb 26           1.0800       6,110.04              2.37         14,490.05      0.00133681      0.00133681              8.19      19.40
+                                            Price After Deductions: 2.37; Property Value Less Deductions: 14489.35; Owner Value Less Deductions: 18.70
+                                       PRODUCTION TAX                                                 Feb 26                                                             (505.08)     0.00133681      0.00133681                         (0.70)
+                                     WORKING INTEREST                                                  Apr 26          1.0800       6,304.34              0.42          2,654.06      0.00133681      0.00133681              8.45        3.57
+                                            Price After Deductions: 0.42; Property Value Less Deductions: 2653.33; Owner Value Less Deductions: 2.84
+                                       PRODUCTION TAX                                                  Apr 26                                                            (534.03)     0.00133681      0.00133681                         (0.73)
+                                     WORKING INTEREST                                                 Dec 25           1.0900       6,726.62              0.80          5,361.28      0.00133681      0.00133681              9.02        7.19
+                                            Price After Deductions: 0.80; Property Value Less Deductions: 5360.52; Owner Value Less Deductions: 6.43
+                                       PRODUCTION TAX                                                 Dec 25                                                             (549.55)     0.00133681      0.00133681                         (0.76)
+                                     WORKING INTEREST                                                  Jun 26          1.0800       6,882.44              1.32          9,079.05      0.00133681      0.00133681              9.23      12.17
+                                            Price After Deductions: 1.32; Property Value Less Deductions: 9078.31; Owner Value Less Deductions: 11.43
+                                       PRODUCTION TAX                                                  Jun 26                                                            (540.95)     0.00133681      0.00133681                         (0.74)
+                                     WORKING INTEREST                                                 Nov 25           1.0900       8,259.48              2.16         17,823.93      0.00133681      0.00133681             11.07      23.86
+                                            Price After Deductions: 2.16; Property Value Less Deductions: 17823.00; Owner Value Less Deductions: 22.93
+                                       PRODUCTION TAX                                                 Nov 25                                                             (674.41)     0.00133681      0.00133681                         (0.93)
+                                     WORKING INTEREST                                                  Jan 26          1.0900       8,563.01              3.92         33,541.14      0.00133681      0.00133681             11.48      44.88
+                                            Price After Deductions: 3.92; Property Value Less Deductions: 33540.18; Owner Value Less Deductions: 43.92
+                                       PRODUCTION TAX                                                  Jan 26                                                            (702.54)     0.00133681      0.00133681                         (0.96)
+                                     WORKING INTEREST                                                  Oct 25          1.0700      11,625.99              0.52          6,031.97      0.00133681      0.00133681             15.57        8.09
+                                            Price After Deductions: 0.52; Property Value Less Deductions: 6030.63; Owner Value Less Deductions: 6.75
+                                       PRODUCTION TAX                                                  Oct 25                                                            (980.75)     0.00133681      0.00133681                         (1.34)
+                                     WORKING INTEREST                                                  Jul 26          1.0800      12,825.67              1.01         12,966.81      0.00133681      0.00133681             17.18      17.37
+                                            Price After Deductions: 1.01; Property Value Less Deductions: 12965.22; Owner Value Less Deductions: 15.78
+                                       PRODUCTION TAX                                                  Jul 26                                                          (1,157.10)     0.00133681      0.00133681                         (1.59)
+                                                                                                                                                                                           Total RESIDUE GAS             105.15        (150.42)
+                                                                                                                                                                                                    Total Property                   14,329.26
+
+
+
+                                                              Owner Gross Value                 Owner Deductions                        Owner Taxes          Non Revenue Deductions                 Owner Net Value
+                                     Check Total                         16,471.32                          (542.22)                       (1,599.84)                                                      14,329.26
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                        Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                          Document Id: 3418108
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                          Page 6 of 7
+     Check Number       6516426                                 Owner     135797-01 OSAGE MANKA ENERGY FUND III LLC                                       Operator PETRO-HUNT LLC
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+
+
+
+                                                                                                                     Glossary
+                                Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                Production Date - Month when the product type is produced or delivered
+                                Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                Price - Product price as reported by the operator
+                                Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                              Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                Document Id: 3418108
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                Page 7 of 7
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3418108 | Generated: Monday, September 28, 2026 12:43 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                 Generated on Monday, September 28, 2026 12:43 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                3418108
+

@@ -1,0 +1,298 @@
+                                                                                                                                                                        EnergyLink Revenue Statement
+ Owner                                                                                     Operator                                                                           Check
+
+ 414737                                                                                    ANSCHUTZ EXPLORATION CORP                                                          Check Number                                               6894494
+ OSAGE MANKA ENERGY FUND III LLC                                                           555 17TH ST STE 2400                                                               Check Amount                                                 239.77
+ 2655 S COLUMBINE ST                                                                       DENVER, CO 80202-3941
+                                                                                                                                                                              Check Date                                        November 24, 2026
+ DENVER, CO 80210                                                                          303-299-1456
+                                                                                           Owner.Relations@aec-denver.com
+
+
+
+
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4830399 | Generated: Tuesday, November 24, 2026 7:56 PM
+
+
+
+
+                                                                                      EnergyLink can provide this data in Excel, CDEX, or any other requested format.
+                                                                   Visit https://app.energylink.com/Features to find out more information or call EnergyLink Support at 1-888-573-3364.
+
+
+
+                                                                                                                                         Property Values                                                        Owner Share
+                                                                                                   Production                                                                              Owner       Distribution
+                                       Type                                                                             BTU        Volume           Price                Value                                            Volume            Value
+                                                                                                        Date                                                                              Interest         Interest
+
+
+ Property:            8003WE18223                                             RILEY FED 4776-15-22-15 MH, State: WY, County: CAMPBELL
+
+ OIL
+                                       ROYALTY INTEREST                                                Sep 26                    12,778.19           93.67       1,196,852.69         0.00004058       0.00004058             0.52          48.57
+                                              Net Price: 93.6637
+                                         ADVALOREM TAXES                                               Sep 26                                                      (67,384.07)        0.00004058       0.00004512                           (3.04)
+                                         CONSERVATION TAX                                              Sep 26                                                         (539.07)        0.00004058       0.00003710                           (0.02)
+                                         SEVERANCE TAX                                                 Sep 26                                                      (64,688.69)        0.00004058       0.00004499                           (2.91)
+                                                                                                                                                                                                          Total OIL           0.52          42.60
+                                                                                                                                                                                                     Total Property                         42.60
+
+
+ Property:            8003WE19579                                             GRACIE FEE 4271-3-10-13 NBH, State: WY, County: CAMPBELL
+
+ GAS
+                                       ROYALTY INTEREST                                                Aug 26                          0.00                               0.00        0.00012492       0.00000000             0.00           0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                                 Aug 26                                                        3,403.37         0.00012492       0.00012635                            0.43
+                                       ROYALTY INTEREST                                                Aug 26                          0.00                               0.00        0.00012492       0.00000000             0.00           0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                                 Aug 26                                                        (3,263.54)       0.00012492       0.00012563                           (0.41)
+                                       ROYALTY INTEREST                                                Sep 26         1.1063     11,068.65            2.36          26,114.72         0.00012492       0.00012483             1.38           3.26
+                                              Net Price: 1.5623
+                                         ADVALOREM TAXES                                               Sep 26                                                        (4,690.58)       0.00012492       0.00012578                           (0.59)
+                                         PROCESSING                                                    Sep 26                                                        (8,822.57)       0.00012492       0.00012468                           (1.10)
+                                         SEVERANCE TAX                                                 Sep 26                                                        (3,855.96)       0.00012492       0.00012448                           (0.48)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                           Generated on Tuesday, November 24, 2026 7:56 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                            Document Id: 4830399
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                            Page 1 of 5
+       Check Number       6894494                                  Owner    414737 OSAGE MANKA ENERGY FUND III LLC                                           Operator ANSCHUTZ EXPLORATION CORP
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4830399 | Generated: Tuesday, November 24, 2026 7:56 PM
+
+                                                                                                                                        Property Values                                                    Owner Share
+                                                                                                Production                                                                            Owner       Distribution
+                                       Type                                                                            BTU        Volume            Price              Value                                         Volume           Value
+                                                                                                     Date                                                                            Interest         Interest
+                                                                                                                                                                                                    Total GAS            1.38          1.11
+ NATURAL GAS LIQUIDS
+                                       ROYALTY INTEREST                                              Sep 26                     55,502.56             1.04         57,757.08      0.00012492      0.00012483             6.93          7.21
+                                              Net Price: 1.0406
+                                                                                                                                                                                Total NATURAL GAS LIQUIDS                6.93          7.21
+ OIL
+                                       ROYALTY INTEREST                                              Sep 26                      3,779.46            95.89        362,382.62      0.00012492      0.00012492             0.47        45.27
+                                              Net Price: 95.8821
+                                         ADVALOREM TAXES                                             Sep 26                                                       (22,648.91)     0.00012492      0.00012495                          (2.83)
+                                         CONSERVATION TAX                                            Sep 26                                                          (181.19)     0.00012492      0.00011038                          (0.02)
+                                         SEVERANCE TAX                                               Sep 26                                                       (21,742.96)     0.00012492      0.00012510                          (2.72)
+                                                                                                                                                                                                     Total OIL           0.47         39.70
+                                                                                                                                                                                                Total Property                        48.02
+
+
+ Property:            8003WE19580                                          GRACIE FEE 4271-3-10-14 NBH, State: WY, County: CAMPBELL
+
+ GAS
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00012492      0.00000000             0.00          0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                               Aug 26                                                         3,235.24      0.00012492      0.00012364                           0.40
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00012492      0.00000000             0.00          0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                               Aug 26                                                        (3,102.32)     0.00012492      0.00012571                          (0.39)
+                                       ROYALTY INTEREST                                              Sep 26         1.1064      10,112.47             2.36         23,858.79      0.00012492      0.00012490             1.26          2.98
+                                              Net Price: 1.5623
+                                         ADVALOREM TAXES                                             Sep 26                                                        (4,285.38)     0.00012492      0.00012601                          (0.54)
+                                         PROCESSING                                                  Sep 26                                                        (8,060.42)     0.00012492      0.00012530                          (1.01)
+                                         SEVERANCE TAX                                               Sep 26                                                        (3,522.86)     0.00012492      0.00012490                          (0.44)
+                                                                                                                                                                                                    Total GAS            1.26          1.00
+ NATURAL GAS LIQUIDS
+                                       ROYALTY INTEREST                                              Sep 26                     50,707.93             1.04         52,767.69      0.00012492      0.00012508             6.34          6.60
+                                              Net Price: 1.0406
+                                                                                                                                                                                Total NATURAL GAS LIQUIDS                6.34          6.60
+ OIL
+                                       ROYALTY INTEREST                                              Sep 26                      3,195.35            95.87        306,376.86      0.00012492      0.00012491             0.40        38.27
+                                              Net Price: 95.8821
+                                         ADVALOREM TAXES                                             Sep 26                                                       (19,148.55)     0.00012492      0.00012481                          (2.39)
+                                         CONSERVATION TAX                                            Sep 26                                                          (153.19)     0.00012492      0.00013056                          (0.02)
+                                         SEVERANCE TAX                                               Sep 26                                                       (18,382.62)     0.00012492      0.00012512                          (2.30)
+                                                                                                                                                                                                     Total OIL           0.40         33.56
+                                                                                                                                                                                                Total Property                        41.16
+
+
+ Property:            8003WE19581                                          GRACIE FEE 4271-3-10-15 NBH, State: WY, County: CAMPBELL
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                      Generated on Tuesday, November 24, 2026 7:56 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                       Document Id: 4830399
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                       Page 2 of 5
+       Check Number       6894494                                  Owner    414737 OSAGE MANKA ENERGY FUND III LLC                                           Operator ANSCHUTZ EXPLORATION CORP
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4830399 | Generated: Tuesday, November 24, 2026 7:56 PM
+
+                                                                                                                                        Property Values                                                    Owner Share
+                                                                                                Production                                                                            Owner       Distribution
+                                       Type                                                                            BTU        Volume            Price              Value                                         Volume           Value
+                                                                                                     Date                                                                            Interest         Interest
+ GAS
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00012492      0.00000000             0.00          0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                               Aug 26                                                         3,604.71      0.00012492      0.00012484                           0.45
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00012492      0.00000000             0.00          0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                               Aug 26                                                        (3,456.60)     0.00012492      0.00012440                          (0.43)
+                                       ROYALTY INTEREST                                              Sep 26         1.1064      11,659.59             2.36         27,508.97      0.00012492      0.00012505             1.46          3.44
+                                              Net Price: 1.5623
+                                         ADVALOREM TAXES                                             Sep 26                                                        (4,941.00)     0.00012492      0.00012548                          (0.62)
+                                         PROCESSING                                                  Sep 26                                                        (9,293.59)     0.00012492      0.00012482                          (1.16)
+                                         SEVERANCE TAX                                               Sep 26                                                        (4,061.84)     0.00012492      0.00012556                          (0.51)
+                                                                                                                                                                                                    Total GAS            1.46          1.17
+ NATURAL GAS LIQUIDS
+                                       ROYALTY INTEREST                                              Sep 26                     58,465.78             1.04         60,840.68      0.00012492      0.00012508             7.31          7.61
+                                              Net Price: 1.0406
+                                                                                                                                                                                Total NATURAL GAS LIQUIDS                7.31          7.61
+ OIL
+                                       ROYALTY INTEREST                                              Sep 26                      3,733.46            95.88        357,971.52      0.00012492      0.00012493             0.47        44.72
+                                              Net Price: 95.8821
+                                         ADVALOREM TAXES                                             Sep 26                                                       (22,373.22)     0.00012492      0.00012470                          (2.79)
+                                         CONSERVATION TAX                                            Sep 26                                                          (178.98)     0.00012492      0.00011174                          (0.02)
+                                         SEVERANCE TAX                                               Sep 26                                                       (21,478.29)     0.00012492      0.00012478                          (2.68)
+                                                                                                                                                                                                     Total OIL           0.47         39.23
+                                                                                                                                                                                                Total Property                        48.01
+
+
+ Property:            8003WE19582                                          GRACIE FEE 4271-3-10-16 NBH, State: WY, County: CAMPBELL
+
+ GAS
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00012492      0.00000000             0.00          0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                               Aug 26                                                         2,280.88      0.00012492      0.00012276                           0.28
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00012492      0.00000000             0.00          0.00
+                                              Net Price: 0.0000
+                                         SEVERANCE TAX                                               Aug 26                                                        (2,187.16)     0.00012492      0.00012345                          (0.27)
+                                       ROYALTY INTEREST                                              Sep 26         1.1063       7,907.35             2.36         18,656.13      0.00012492      0.00012489             0.99          2.33
+                                              Net Price: 1.5623
+                                         ADVALOREM TAXES                                             Sep 26                                                        (3,350.91)     0.00012492      0.00012534                          (0.42)
+                                         PROCESSING                                                  Sep 26                                                        (6,302.77)     0.00012492      0.00012534                          (0.79)
+                                         SEVERANCE TAX                                               Sep 26                                                        (2,754.67)     0.00012492      0.00012343                          (0.34)
+                                                                                                                                                                                                    Total GAS            0.99          0.79
+ NATURAL GAS LIQUIDS
+                                       ROYALTY INTEREST                                              Sep 26                     39,650.55             1.04         41,261.17      0.00012492      0.00012457             4.94          5.14
+                                              Net Price: 1.0406
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                      Generated on Tuesday, November 24, 2026 7:56 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                       Document Id: 4830399
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                       Page 3 of 5
+       Check Number       6894494                                  Owner    414737 OSAGE MANKA ENERGY FUND III LLC                                           Operator ANSCHUTZ EXPLORATION CORP
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4830399 | Generated: Tuesday, November 24, 2026 7:56 PM
+
+                                                                                                                                        Property Values                                                    Owner Share
+                                                                                                Production                                                                            Owner       Distribution
+                                       Type                                                                            BTU        Volume            Price              Value                                         Volume           Value
+                                                                                                     Date                                                                            Interest         Interest
+                                                                                                                                                                                Total NATURAL GAS LIQUIDS                 4.94         5.14
+ OIL
+                                       ROYALTY INTEREST                                              Sep 26                      3,621.96            95.87        347,281.51      0.00012492      0.00012491              0.45       43.38
+                                              Net Price: 95.8821
+                                         ADVALOREM TAXES                                             Sep 26                                                       (21,705.10)     0.00012492      0.00012486                          (2.71)
+                                         CONSERVATION TAX                                            Sep 26                                                          (173.64)     0.00012492      0.00011518                          (0.02)
+                                         SEVERANCE TAX                                               Sep 26                                                       (20,836.89)     0.00012492      0.00012478                          (2.60)
+                                                                                                                                                                                                     Total OIL            0.45        38.05
+                                                                                                                                                                                                Total Property                        43.98
+
+
+ Property:            8003WE4442                                           GRACIE FEE 4271-3-10-14W MH, State: WY, County: CAMPBELL
+
+ GAS
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00011713      0.00000000              0.00         0.00
+                                              Net Price: 0.0000
+                                         CONSERVATION TAX                                            Aug 26                                                            43.55      0.00011713      0.00022962                           0.01
+                                         GATHERING                                                   Aug 26                                                        14,335.75      0.00011713      0.00011719                           1.68
+                                         SEVERANCE TAX                                               Aug 26                                                         5,225.46      0.00011713      0.00011674                           0.61
+                                       ROYALTY INTEREST                                              Aug 26                           0.00                              0.00      0.00011713      0.00000000              0.00         0.00
+                                              Net Price: 0.0000
+                                         GATHERING                                                   Aug 26                                                       (17,914.07)     0.00011713      0.00011723                          (2.10)
+                                         SEVERANCE TAX                                               Aug 26                                                        (5,010.76)     0.00011713      0.00011775                          (0.59)
+                                       ROYALTY INTEREST                                              Sep 26         1.1063      17,239.93             2.36         40,674.90      0.00011713      0.00011703              2.02         4.76
+                                              Net Price: 0.5881
+                                         ADVALOREM TAXES                                             Sep 26                                                        (7,305.79)     0.00011713      0.00011772                          (0.86)
+                                         CONSERVATION TAX                                            Sep 26                                                           (50.05)     0.00011713      0.00019980                          (0.01)
+                                         GATHERING                                                   Sep 26                                                       (16,795.23)     0.00011713      0.00011730                          (1.97)
+                                         PROCESSING                                                  Sep 26                                                       (13,741.56)     0.00011713      0.00011716                          (1.61)
+                                         SEVERANCE TAX                                               Sep 26                                                        (6,005.85)     0.00011713      0.00011655                          (0.70)
+                                                                                                                                                                                                    Total GAS             2.02        (0.78)
+ NATURAL GAS LIQUIDS
+                                       ROYALTY INTEREST                                              Sep 26                     86,447.80             1.04         89,959.34      0.00011713      0.00011716             10.13       10.54
+                                              Net Price: 1.0406
+                                                                                                                                                                                Total NATURAL GAS LIQUIDS                10.13        10.54
+ OIL
+                                       ROYALTY INTEREST                                              Sep 26                        632.83            95.95         60,677.10      0.00011713      0.00011718              0.07         7.11
+                                              Net Price: 95.8821
+                                         ADVALOREM TAXES                                             Sep 26                                                        (3,792.32)     0.00011713      0.00011602                          (0.44)
+                                         SEVERANCE TAX                                               Sep 26                                                        (3,640.62)     0.00011713      0.00011811                          (0.43)
+                                                                                                                                                                                                     Total OIL            0.07         6.24
+                                                                                                                                                                                                Total Property                        16.00
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                      Generated on Tuesday, November 24, 2026 7:56 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                       Document Id: 4830399
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                       Page 4 of 5
+     Check Number       6894494                                 Owner     414737 OSAGE MANKA ENERGY FUND III LLC                                           Operator ANSCHUTZ EXPLORATION CORP
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4830399 | Generated: Tuesday, November 24, 2026 7:56 PM
+
+                                                             Owner Gross Value               Owner Deductions                      Owner Taxes           Non Revenue Deductions           Owner Net Value
+                                     Check Total                          281.19                           (8.06)                         (33.36)                                                  239.77
+                                     Year to Date                       1,790.72                          (85.58)                       (208.68)                                                 1,496.46
+
+
+
+
+                                                                                                                      Glossary
+                                Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                Production Date - Month when the product type is produced or delivered
+                                Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                Price - Product price as reported by the operator
+                                Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                  Generated on Tuesday, November 24, 2026 7:56 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                   Document Id: 4830399
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                   Page 5 of 5
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4830399 | Generated: Tuesday, November 24, 2026 7:57 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                   Generated on Tuesday, November 24, 2026 7:57 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                 4830399
+

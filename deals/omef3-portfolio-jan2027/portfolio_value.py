@@ -58,8 +58,14 @@ def pdp_cf(price=BASE, mult=1.0, down=False):
         out[f["api"]] = dict(net=net, oil=o * on * w["nri"], gas=g * on * w["nri"])
     return out
 
-P_DJ = next(w["p"] for w, f in zip(wells, fit["wells"]) if f["api"].startswith("05"))
-P_PRB = next(w["p"] for w, f in zip(wells, fit["wells"]) if f["api"].startswith("49"))
+import openpyxl, build_pdp_template as T
+def basin_params(name):
+    """The model's per-basin values used (Inputs G:L, basin defaults after any overrides) for wells with no statement terms."""
+    ws = openpyxl.load_workbook(MODEL, data_only=True)["Inputs"]
+    col = next(c for c in range(7, 7 + T.NB) if ws.cell(22, c).value == name)
+    return {k: float(ws.cell(int(T.I[k][1:]), col).value) for k in T.BASIN_ROW}
+P_DJ, P_PRB = basin_params("DJ (CO)"), basin_params("Powder River (WY)")
+RGP = float(inp.get("rgp") or 0)                                # royalty bears gas G&P (Inputs C43)
 
 # ---------- type curves (10,000 ft basis, 360 months)
 def load_tc(group, zone=None):
@@ -94,10 +100,14 @@ def undeveloped(spec, price=BASE, delay=0, risk=None):
     """spec: dict(api, cat, lease, nri, wi, lat, curve, basin) -> monthly net, net oil, net gas"""
     o10, g10 = TC[spec["curve"]]
     o = LAT.scale_curve(o10, LAT.BASIS, spec["lat"])[0]; g = LAT.scale_curve(g10, LAT.BASIS, spec["lat"])[0]
-    start = (12 if spec["cat"] == "2DUC" else 24) + delay           # month index of first production (Jan 2027 = 0)
+    if "start" in spec:                                              # producing, not yet in Enverus (Riley Fed 15 MH): curve from its age
+        start = spec["start"]
+    else:
+        start = (12 if spec["cat"] == "2DUC" else 24) + delay       # month index of first production (Jan 2027 = 0)
     P = P_DJ if spec["basin"] == "DJ" else P_PRB
-    n = max(0, min(len(o), NM - start))
-    oo = np.zeros(NM); gg = np.zeros(NM); oo[start:start + n] = o[:n]; gg[start:start + n] = g[:n]
+    k0 = max(0, -start); s0 = max(0, start)
+    n = max(0, min(len(o) - k0, NM - s0))
+    oo = np.zeros(NM); gg = np.zeros(NM); oo[s0:s0 + n] = o[k0:k0 + n]; gg[s0:s0 + n] = g[k0:k0 + n]
     age = J - start + 1
     rate = np.where(age > 36, P["tax2"], P["tax1"])
     wti, hh = price
@@ -106,23 +116,29 @@ def undeveloped(spec, price=BASE, delay=0, risk=None):
     loe = np.where(age >= 1, P["loe_fix"], 0) + gg * P["loe_mcf"] + oo * (P["loe_bbl"] + P["wor"] * P["swd"])
     op8 = 0.80 * rev - ded - loe
     on = np.zeros(NM)
-    for j in range(start, NM):
-        if op8[j] > 0 and (j == start or on[j - 1] == 1): on[j] = 1
+    for j in range(s0, NM):
+        if op8[j] > 0 and (j == s0 or on[j - 1] == 1): on[j] = 1
         else: break
     on[J >= inp["life_m"]] = 0
-    net = on * (spec["nri"] * rev - spec["wi"] * (ded + loe))
+    rgp = RGP * spec["nri"] * gg * P["gp"] if spec["wi"] == 0 else 0.0   # royalty share of gas G&P, as pdp_engine
+    net = on * (spec["nri"] * rev - spec["wi"] * (ded + loe) - rgp)
     if spec["wi"] > 0:
         net[max(0, start - 3)] -= spec["wi"] * spec["capex"]             # D&C 3 months before first production
-        end = int(on.sum()) + start
+        end = int(on.sum()) + s0
         if end < NM: net[end] -= spec["wi"] * P["pa"]
     f = 1.0 if risk is None else risk.get(spec["cat"], 1.0)
     return dict(net=net * f, oil=oo * on * spec["nri"] * f, gas=gg * on * spec["nri"] * f)
 
+# Riley Fed 4776-15-22-15 MH (listed 1PDP, no API): producing on the Anschutz statements (Aug 2026 13,749 bbl, Sep 12,778 bbl gross,
+# owner decimal 0.00004058) but not in Enverus yet. Aug / Sep match curve months 3 / 4, so first production Jun 2026 (Jan 2027 =
+# producing month 8), on the Torch Feds Mowry curve at the lateral of its sister RILEY FED 4776-15-22-16 MH (49-005-79267, 9,567 ft, completed). Key = the 15W
+# pending permit API so the asset keeps one row.
+RILEY_API, RILEY_LAT, RILEY_START = "4900579263", 9567, -7
 SPECS, ZERO = [], []
 for _, r in lst.iterrows():
-    cat = "3PUD" if r.LEASE == "RILEY FED" else r.RES_CAT
-    if cat == "1PDP": continue
-    api = "4900579263" if r.LEASE == "RILEY FED" else r.k
+    cat = r.RES_CAT
+    if cat == "1PDP" and r.LEASE != "RILEY FED": continue
+    api = RILEY_API if r.LEASE == "RILEY FED" else r.k
     nri = 0 if pd.isna(r.APO_NRI) else r.APO_NRI / 100
     wi = r.APO_WI / 100
     if r.LEASE == "TORCH FEDS": nri = wi * 0.80                      # Davis 12/7: NRI = 0.04% x 80% lease NRI
@@ -136,7 +152,8 @@ for _, r in lst.iterrows():
         ZERO.append(dict(base, reason=reason, zone=HDR.get(api, ['', 0])[0], lat=HDR.get(api, ['', 0])[1])); continue
     z, lat = HDR[api]
     if r.LEASE == "ACACIA" and lat > 15000: lat = 10500                  # 17-1HZ permit lateral 21,792 ft exceeds its MD; siblings ~10,500
-    SPECS.append(dict(base, zone=z, lat=lat, curve=curve, basin="DJ" if api.startswith("05") else "PRB",
+    if r.LEASE == "RILEY FED": z, lat = "MOWRY", RILEY_LAT
+    SPECS.append(dict(base, zone=z, lat=lat, curve=curve, **({"start": RILEY_START} if r.LEASE == "RILEY FED" else {}), basin="DJ" if api.startswith("05") else "PRB",
                       capex=CAPEX.get("MOWRY" if z == "MOWRY" else "NIOBRARA", 0)))
 
 def disc(net, r):

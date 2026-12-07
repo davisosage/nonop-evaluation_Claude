@@ -1,0 +1,159 @@
+                                                                                                                                                                                                             Revenue Statement
+
+  Owner                                                                                   Operator                                                                                  Check
+
+  1168185443                                                                              CONOCOPHILLIPS COMPANY                                                                    Check Number                                                       1916414
+  OSAGE MANKA ENERGY FUND II LLC                                                          22295 NETWORK PLACE CHICAGO, IL 60673-1222                                                Check Amount                                                       2,445.90
+  2142 LOWELL BLVD
+                                                                                                                                                                                    Check Date                                                   March 30, 2026
+  DENVER, CO 80211                                                                        A-F CALL (918) 661-0903 or EMAIL A-FORU@COP.COM
+                                                                                          G-N CALL (918) 661-0904 or EMAIL G-NORU@COP.COM                                           Check Type                                                           Check
+                                                                                          O-Z CALL (918) 661-0905 or EMAIL O-ZORU@COP.COM
+                                                                                          www.conocophillips.com/us-interest-owners
+
+
+Copyright Notice
+© 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+Data, reports, user interface, software and other content which is accessed by users through EnergyLink constitutes copyright protected content owned by Enverus. Any unauthorized copying, scraping, downloading,
+retransmission, redistribution, reproduction, republishing or other duplication or modification of copyright protected content is a violation of Canadian and US federal copyright laws and may be subject to legal action. Other than
+PDF copies for use in an unmodified format by authorized users, no one has permission to copy, scrape, download, retransmit, redistribute, reproduce, republish, duplicate, modify or make public for commercial use this copyright
+protected content, in any form, without the express written permission of Enverus.
+
+                                                                                                                                              Property Values                                                          Owner Share
+                                                                                                   Production            BTU /                                                                   Owner      Distribution
+                                       Type                                                                                            Volume              Price               Value                                                 Volume               Value
+                                                                                                        Date            Gravity                                                                 Interest        Interest
+
+
+  Property:           791435                                                BJORGE 41-18H, State: ND, County: DUNN
+
+  GAS
+                                       WORKING INTEREST                                                 Nov 25          1.0516       12,248.62               2.40         29,412.57         0.00241001       0.00241001                  29.52           70.88
+                                              Net Price: 1.8659
+                                          PROCESSING                                                    Nov 25                                                            (5,882.38)        0.00241001       0.00241001                                  (14.20)
+                                          TAX                                                           Nov 25                                                              (676.03)        0.00241001       0.00241001                                   (1.65)
+                                       WORKING INTEREST                                                 Dec 25          1.0365         2,901.82              4.02         11,659.76         0.00241001       0.00241001                   6.99           28.08
+                                              Net Price: 3.1595
+                                          PROCESSING                                                    Dec 25                                                            (2,331.76)        0.00241001       0.00241001                                   (5.63)
+                                          TAX                                                           Dec 25                                                              (160.10)        0.00241001       0.00241001                                   (0.37)
+                                       WORKING INTEREST                                                 Jan 26          1.0527         6,432.02              4.86         31,263.39         0.00241001       0.00241001                  15.50           75.35
+                                              Net Price: 3.8333
+                                          PROCESSING                                                    Jan 26                                                            (6,252.81)        0.00241001       0.00241001                                  (15.07)
+                                          TAX                                                           Jan 26                                                              (354.87)        0.00241001       0.00241001                                   (0.86)
+                                                                                                                                                                                                              Total GAS                  52.01          136.53
+  NATURAL GAS LIQUIDS
+                                       WORKING INTEREST                                                 Nov 25                      258,505.65               0.30         77,862.59         0.00241001       0.00241001              623.00             187.66
+                                              Net Price: 0.0902
+                                          PROCESSING                                                    Nov 25                                                           (54,038.46)        0.00241001       0.00241001                                (130.24)
+                                          TAX                                                           Nov 25                                                              (511.07)        0.00241001       0.00241001                                   (1.17)
+                                       WORKING INTEREST                                                 Dec 25                       66,998.44               0.33         22,300.62         0.00241001       0.00241001              161.47              53.73
+                                              Net Price: 0.1196
+                                          PROCESSING                                                    Dec 25                                                           (14,152.27)        0.00241001       0.00241001                                  (34.04)
+                                          TAX                                                           Dec 25                                                              (136.76)        0.00241001       0.00241001                                   (0.24)
+                                       WORKING INTEREST                                                 Jan 26                      146,614.95               0.32         47,471.95         0.00241001       0.00241001              353.34             114.37
+                                              Net Price: 0.1052
+
+                                                                                           Represented Unit of Measure: Gas = MCFs, NGL = GALs, Oil = BBLs
+www.energylink.com                                                                                    Generated on Thursday, March 26, 2026 7:42 PM                                                                                                   Page 1 of 3
+                                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      1916414                               Owner    1168185443 OSAGE MANKA ENERGY FUND II LLC                                           Operator CONOCOPHILLIPS COMPANY
+
+                                                                                                                                    Property Values                                                       Owner Share
+                                                                                         Production            BTU /                                                                 Owner       Distribution
+                                   Type                                                                                      Volume              Price                Value                                         Volume          Value
+                                                                                              Date            Gravity                                                               Interest         Interest
+                                     PROCESSING                                               Jan 26                                                             (31,749.19)     0.00241001      0.00241001                       (76.48)
+                                    TAX                                                       Jan 26                                                                (296.86)     0.00241001      0.00241001                         (0.62)
+                                   WORKING INTEREST                                           Nov 25                         4,586.39              1.20            5,514.88      0.00241001      0.00241001             11.05      13.29
+                                          Net Price: 0.8598
+                                     PROCESSING                                               Nov 25                                                              (1,102.85)     0.00241001      0.00241001                         (2.67)
+                                    TAX                                                       Nov 25                                                                (468.62)     0.00241001      0.00241001                         (1.10)
+                                   WORKING INTEREST                                           Dec 25                         1,353.04              1.17            1,578.27      0.00241001      0.00241001              3.26       3.77
+                                          Net Price: 0.8341
+                                     PROCESSING                                               Dec 25                                                                (315.65)     0.00241001      0.00241001                         (0.74)
+                                    TAX                                                       Dec 25                                                                (134.17)     0.00241001      0.00241001                         (0.28)
+                                   WORKING INTEREST                                           Jan 26                         3,748.31              1.21            4,549.12      0.00241001      0.00241001              9.03      11.35
+                                          Net Price: 0.8677
+                                     PROCESSING                                               Jan 26                                                                (909.69)     0.00241001      0.00241001                         (2.26)
+                                    TAX                                                       Jan 26                                                                (386.95)     0.00241001      0.00241001                         (0.92)
+                                                                                                                                                                               Total NATURAL GAS LIQUIDS           1,161.15       133.41
+ OIL
+                                   WORKING INTEREST                                           Feb 26                       19,911.50              61.72        1,228,846.14      0.00241001      0.00241001             47.99   2,961.50
+                                          Net Price: 51.9117
+                                    TRANSPORTATION                                            Feb 26                                                             (74,709.93)     0.00241001      0.00241001                      (180.04)
+                                    TAX                                                       Feb 26                                                            (120,496.34)     0.00241001      0.00241001                      (290.42)
+                                                                                                                                                                                                    Total OIL           47.99   2,491.04
+                                                                                                                                                                                               Total Property                   2,760.98
+
+
+ Property:            791897                                           SUNELL 11-17H, State: ND, County: DUNN
+
+ GAS
+                                   WORKING INTEREST                                           Nov 25          1.0516         4,124.08              2.40            9,903.28      0.00271066      0.00271066             11.18      26.84
+                                          Net Price: 1.8659
+                                     PROCESSING                                               Nov 25                                                              (1,980.64)     0.00271066      0.00271066                         (5.37)
+                                    TAX                                                       Nov 25                                                                (227.68)     0.00271066      0.00271066                         (0.62)
+                                   WORKING INTEREST                                           Dec 25          1.0463       12,803.36               4.06           51,935.04      0.00271066      0.00271066             34.71     140.78
+                                          Net Price: 3.1899
+                                     PROCESSING                                               Dec 25                                                             (10,387.04)     0.00271066      0.00271066                       (28.16)
+                                    TAX                                                       Dec 25                                                                (706.72)     0.00271066      0.00271066                         (1.91)
+                                   WORKING INTEREST                                           Jan 26          1.0554       10,186.08               4.87           49,638.32      0.00271066      0.00271066             27.61     134.55
+                                          Net Price: 3.8433
+                                     PROCESSING                                               Jan 26                                                              (9,927.68)     0.00271066      0.00271066                       (26.91)
+                                    TAX                                                       Jan 26                                                                (562.32)     0.00271066      0.00271066                         (1.52)
+                                                                                                                                                                                                   Total GAS            73.50     237.68
+ NATURAL GAS LIQUIDS
+                                   WORKING INTEREST                                           Nov 25                       87,039.20               0.30           26,216.40      0.00271066      0.00271066         235.93         71.07
+                                          Net Price: 0.0922
+                                     PROCESSING                                               Nov 25                                                             (18,194.72)     0.00271066      0.00271066                       (49.31)
+                                   WORKING INTEREST                                           Dec 25                      298,426.72               0.33           99,333.68      0.00271066      0.00271066         808.93        269.26
+                                          Net Price: 0.1216
+                                     PROCESSING                                              Dec 25                                                (63,037.12)                   0.00271066      0.00271066                      (170.86)
+                                                                                   Represented Unit of Measure: Gas = MCFs, NGL = GALs, Oil = BBLs
+www.energylink.com                                                                          Generated on Thursday, March 26, 2026 7:42 PM                                                                                       Page 2 of 3
+                                                                                        © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number     1916414                                Owner    1168185443 OSAGE MANKA ENERGY FUND II LLC                                          Operator CONOCOPHILLIPS COMPANY
+
+                                                                                                                                Property Values                                                       Owner Share
+                                                                                     Production             BTU /                                                                Owner       Distribution
+                               Type                                                                                      Volume              Price                Value                                         Volume          Value
+                                                                                          Date             Gravity                                                              Interest         Interest
+
+                               WORKING INTEREST                                           Jan 26                      232,788.56               0.32           75,374.56      0.00271066      0.00271066         631.01        204.32
+                                      Net Price: 0.1072
+                                 PROCESSING                                               Jan 26                                                             (50,409.84)     0.00271066      0.00271066                      (136.65)
+                               WORKING INTEREST                                           Nov 25                         1,544.24              1.20            1,856.88      0.00271066      0.00271066              4.19       5.03
+                                      Net Price: 0.8598
+                                 PROCESSING                                               Nov 25                                                                (371.36)     0.00271066      0.00271066                         (1.01)
+                                TAX                                                       Nov 25                                                                (157.76)     0.00271066      0.00271066                         (0.42)
+                               WORKING INTEREST                                           Dec 25                         6,026.08              1.17            7,030.00      0.00271066      0.00271066             16.33      19.05
+                                      Net Price: 0.8341
+                                 PROCESSING                                               Dec 25                                                              (1,406.00)     0.00271066      0.00271066                         (3.81)
+                                TAX                                                       Dec 25                                                                (597.60)     0.00271066      0.00271066                         (1.62)
+                               WORKING INTEREST                                           Jan 26                         6,169.68              1.21            7,487.92      0.00271066      0.00271066             16.72      20.30
+                                      Net Price: 0.8678
+                                 PROCESSING                                               Jan 26                                                              (1,497.60)     0.00271066      0.00271066                         (4.06)
+                                TAX                                                       Jan 26                                                                (636.48)     0.00271066      0.00271066                         (1.72)
+                                                                                                                                                                           Total NATURAL GAS LIQUIDS           1,713.11       219.57
+                                                                                                                                                                                           Total Property                     457.25
+
+
+ Property:         FED_WH                                           FEDERAL BACKUP WITHHOLDING, State: DE, County: KENT
+
+ GAS
+                                 FEDERAL WITHHOLDING TAX                                  Mar 26                                                                   0.00      1.00000000      1.00000000                      (772.33)
+                                                                                                                                                                                               Total GAS                     (772.33)
+                                                                                                                                                                                           Total Property                    (772.33)
+
+
+
+                                                          Owner Gross Value         Owner Deductions                         Owner Taxes          Non Revenue Deductions                   Owner Net Value
+                               Check Total                          4,411.18                    (887.51)                        (1,077.77)                                                         2,445.90
+
+
+
+
+                                                                               Represented Unit of Measure: Gas = MCFs, NGL = GALs, Oil = BBLs
+www.energylink.com                                                                      Generated on Thursday, March 26, 2026 7:42 PM                                                                                       Page 3 of 3
+                                                                                    © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+
