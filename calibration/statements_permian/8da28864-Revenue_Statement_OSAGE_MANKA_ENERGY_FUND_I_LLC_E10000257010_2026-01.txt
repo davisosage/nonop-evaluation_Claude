@@ -1,0 +1,406 @@
+                                                                                                                                                                                   Revenue Statement
+
+ Owner                                                               Operator                                                                             Check
+
+ 1080056436                                                          DIAMONDBACK E&P LLC                                                                  Check Number                                           E10000257010
+ OSAGE MANKA ENERGY FUND I LLC                                       900 NW 63RD STREET                                                                   Check Amount                                                   328.02
+ 2142 LOWELL BLVD                                                    SUITE 200
+                                                                                                                                                          Check Date                                            January 13, 2026
+ DENVER, CO 80211                                                    OKLAHOMA CITY, OK 73116
+                                                                     866-531-3667                                                                         Check Type                                                        EFT
+                                                                     ownerrelations@diamondbackenergy.com
+
+
+
+
+                                       Check Comment        2026-01-13 9:44:07 AM - From DIAMONDBACK E&P LLC (Janet Sanville) to OSAGE MANKA ENERGY FUND I LLC
+                                                            Interested in selling your oil and gas royalty? Viper Energy Partners, a mineral and royalty buying affiliate of Diamondback
+                                                            Energy, is prepared to give you an evaluation. For more information contact Trevor Stoltz at tstoltz @viperenergy.com.
+
+
+                                                                                                                        Property Values                                                    Owner Share
+                                                                             Production                                                                               Owner       Distribution
+                               Type                                                                  BTU         Volume              Price           Value                                           Volume                Value
+                                                                                  Date                                                                               Interest         Interest
+
+
+ Property:       11429300001                             INTERSTATE 8-32 B 122, INTERSTATE 8-32 B 122, State: TX, County: MIDLAND
+
+ OIL
+                               ROYALTY INTEREST                                   Nov 25          1.0000         2,189.07             60.20     131,773.48        0.00009195      0.00009195             0.20             12.12
+                                 REGULATORY TAX                                   Nov 25                                                            (14.00)       0.00009195      0.00009195                               0.00
+                                 SEVERANCE TAX                                    Nov 25                                                         (6,062.00)       0.00009195      0.00009195                               (0.56)
+                                                                                                                                                                                     Total OIL           0.20              11.56
+                                                                                                                                                                                Total Property                             11.56
+
+
+ Property:       11429300002                             INTERSTATE 8-32 B 122, INTERSTATE 8-32 B 122, State: TX, County: MIDLAND
+
+ NGL
+                               ROYALTY INTEREST                                   Nov 25          1.0000       81,209.53               0.47      38,430.83        0.00009195      0.00009195             7.47              3.53
+                                 CONTRACT RELATED FEES                            Nov 25                                                         (8,397.00)       0.00009195      0.00009195                               0.00
+                                 DEHYDRATION                                      Nov 25                                                         (1,747.00)       0.00009195      0.00009195                               0.00
+                                 REGULATORY TAX                                   Nov 25                                                             (3.00)       0.00009195      0.00009195                               0.00
+                                 SEVERANCE TAX                                    Nov 25                                                         (1,901.00)       0.00009195      0.00009195                               (0.27)
+                                                                                                                                                                                    Total NGL            7.47               3.26
+                                                                                                                                                                                Total Property                              3.26
+
+
+ Property:       11429400001                             INTERSTATE 8-32 B 123, INTERSTATE 8-32 B 123, State: TX, County: MIDLAND
+
+ OIL
+                               ROYALTY INTEREST                                   Nov 25          1.0000         1,642.13             60.20      98,849.82        0.00009158      0.00009158             0.15              9.05
+                                 REGULATORY TAX                                   Nov 25                                                            (10.00)       0.00009158      0.00009158                               0.00
+                                 SEVERANCE TAX                                    Nov 25                                                         (4,547.00)       0.00009158      0.00009158                               (0.42)
+                                                                 Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                              Generated on Tuesday, January 13, 2026 11:55 AM                                                                                        Page 1 of 7
+                                                                            © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E10000257010                  Owner    1080056436 OSAGE MANKA ENERGY FUND I LLC                                            Operator DIAMONDBACK E&P LLC
+
+                                                                                                                            Property Values                                                     Owner Share
+                                                                                 Production                                                                                Owner       Distribution
+                                    Type                                                                 BTU         Volume              Price                Value                                       Volume          Value
+                                                                                      Date                                                                                Interest         Interest
+                                                                                                                                                                                          Total OIL            0.15        8.63
+                                                                                                                                                                                     Total Property                        8.63
+
+
+ Property:            11429400002                              INTERSTATE 8-32 B 123, INTERSTATE 8-32 B 123, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000       80,874.75               0.47           38,272.41    0.00009158      0.00009158              7.41       3.50
+                                      REGULATORY TAX                                  Nov 25                                                                  (3.00)   0.00009158      0.00009158                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                              (8,363.00)   0.00009158      0.00009158                         0.00
+                                      DEHYDRATION                                     Nov 25                                                              (1,740.00)   0.00009158      0.00009158                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (1,894.00)   0.00009158      0.00009158                         (0.26)
+                                                                                                                                                                                         Total NGL             7.41        3.24
+                                                                                                                                                                                     Total Property                        3.24
+
+
+ Property:            11429500001                              INTERSTATE 8-32 B 124, INTERSTATE 8-32 B 124, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         4,879.05             60.20          293,699.78    0.00009155      0.00009155              0.45      26.89
+                                      REGULATORY TAX                                  Nov 25                                                                 (30.00)   0.00009155      0.00009155                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                             (13,510.00)   0.00009155      0.00009155                         (1.24)
+                                                                                                                                                                                          Total OIL            0.45      25.65
+                                                                                                                                                                                     Total Property                      25.65
+
+
+ Property:            11429500002                              INTERSTATE 8-32 B 124, INTERSTATE 8-32 B 124, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000       90,864.64               0.47           42,999.92    0.00009155      0.00009155              8.32       3.93
+                                      SEVERANCE TAX                                   Nov 25                                                              (2,128.00)   0.00009155      0.00009155                         (0.30)
+                                      REGULATORY TAX                                  Nov 25                                                                  (4.00)   0.00009155      0.00009155                         0.00
+                                      DEHYDRATION                                     Nov 25                                                              (1,955.00)   0.00009155      0.00009155                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                              (9,396.00)   0.00009155      0.00009155                         0.00
+                                                                                                                                                                                         Total NGL             8.32        3.63
+                                                                                                                                                                                     Total Property                        3.63
+
+
+ Property:            11429600001                              INTERSTATE 8-32 C 133, INTERSTATE 8-32 C 133, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         1,950.37             60.20          117,404.66    0.00009173      0.00009173              0.18      10.77
+                                      SEVERANCE TAX                                   Nov 25                                                              (5,401.00)   0.00009173      0.00009173                         (0.49)
+                                      REGULATORY TAX                                  Nov 25                                                                 (12.00)   0.00009173      0.00009173                         0.00
+                                                                                                                                                                                          Total OIL            0.18      10.28
+                                                                                                                                                                                     Total Property                      10.28
+
+
+ Property:            11429600002                              INTERSTATE 8-32 C 133, INTERSTATE 8-32 C 133, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      109,262.86               0.47           51,706.53    0.00009173      0.00009173             10.02       4.74
+
+                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Tuesday, January 13, 2026 11:55 AM                                                                                    Page 2 of 7
+                                                                                © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E10000257010                  Owner    1080056436 OSAGE MANKA ENERGY FUND I LLC                                            Operator DIAMONDBACK E&P LLC
+
+                                                                                                                            Property Values                                                     Owner Share
+                                                                                 Production                                                                                Owner       Distribution
+                                    Type                                                                 BTU         Volume              Price                Value                                       Volume          Value
+                                                                                      Date                                                                                Interest         Interest
+                                      DEHYDRATION                                     Nov 25                                                              (2,351.00)   0.00009173      0.00009173                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (11,298.00)   0.00009173      0.00009173                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (2,558.00)   0.00009173      0.00009173                         (0.36)
+                                      REGULATORY TAX                                  Nov 25                                                                  (5.00)   0.00009173      0.00009173                         0.00
+                                                                                                                                                                                         Total NGL            10.02        4.38
+                                                                                                                                                                                     Total Property                        4.38
+
+
+ Property:            11429700001                              INTERSTATE 8-32 A 113, INTERSTATE 8-32 A 113, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         4,270.90             60.20          257,091.52    0.00009153      0.00009153              0.39      23.53
+                                      REGULATORY TAX                                  Nov 25                                                                 (27.00)   0.00009153      0.00009153                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                             (11,826.00)   0.00009153      0.00009153                         (1.08)
+                                                                                                                                                                                          Total OIL            0.39      22.45
+                                                                                                                                                                                     Total Property                      22.45
+
+
+ Property:            11429700002                              INTERSTATE 8-32 A 113, INTERSTATE 8-32 A 113, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      111,835.81               0.47           52,924.13    0.00009153      0.00009153             10.24       4.84
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (11,564.00)   0.00009153      0.00009153                         0.00
+                                      DEHYDRATION                                     Nov 25                                                              (2,406.00)   0.00009153      0.00009153                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (2,619.00)   0.00009153      0.00009153                         (0.36)
+                                      REGULATORY TAX                                  Nov 25                                                                  (5.00)   0.00009153      0.00009153                         0.00
+                                                                                                                                                                                         Total NGL            10.24        4.48
+                                                                                                                                                                                     Total Property                        4.48
+
+
+ Property:            11429800001                              INTERSTATE 8-32 C 134, INTERSTATE 8-32 C 134, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         2,591.10             60.20          155,974.12    0.00009199      0.00009199              0.24      14.35
+                                      SEVERANCE TAX                                   Nov 25                                                              (7,175.00)   0.00009199      0.00009199                         (0.66)
+                                      REGULATORY TAX                                  Nov 25                                                                 (16.00)   0.00009199      0.00009199                         0.00
+                                                                                                                                                                                          Total OIL            0.24      13.69
+                                                                                                                                                                                     Total Property                      13.69
+
+
+ Property:            11429800002                              INTERSTATE 8-32 C 134, INTERSTATE 8-32 C 134, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      107,133.49               0.47           50,698.84    0.00009199      0.00009199              9.86       4.66
+                                      REGULATORY TAX                                  Nov 25                                                                  (4.00)   0.00009199      0.00009199                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (11,078.00)   0.00009199      0.00009199                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (2,509.00)   0.00009199      0.00009199                         (0.35)
+                                      DEHYDRATION                                     Nov 25                                                              (2,305.00)   0.00009199      0.00009199                         0.00
+                                                                                                                                                                                         Total NGL             9.86        4.31
+                                                                                                                                                                                     Total Property                        4.31
+
+
+                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Tuesday, January 13, 2026 11:55 AM                                                                                    Page 3 of 7
+                                                                                © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E10000257010                  Owner    1080056436 OSAGE MANKA ENERGY FUND I LLC                                            Operator DIAMONDBACK E&P LLC
+
+                                                                                                                            Property Values                                                     Owner Share
+                                                                                 Production                                                                                Owner       Distribution
+                                    Type                                                                 BTU         Volume              Price                Value                                       Volume          Value
+                                                                                      Date                                                                                Interest         Interest
+
+
+ Property:            11429900001                              INTERSTATE 8-32 C 135, INTERSTATE 8-32 C 135, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         4,811.93             60.20          289,659.42    0.00009152      0.00009152              0.44      26.51
+                                      SEVERANCE TAX                                   Nov 25                                                             (13,324.00)   0.00009152      0.00009152                         (1.22)
+                                      REGULATORY TAX                                  Nov 25                                                                 (30.00)   0.00009152      0.00009152                         0.00
+                                                                                                                                                                                          Total OIL            0.44      25.29
+                                                                                                                                                                                     Total Property                      25.29
+
+
+ Property:            11429900002                              INTERSTATE 8-32 C 135, INTERSTATE 8-32 C 135, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      141,285.15               0.47           66,860.45    0.00009152      0.00009152             12.93       6.12
+                                      DEHYDRATION                                     Nov 25                                                              (3,040.00)   0.00009152      0.00009152                         0.00
+                                      REGULATORY TAX                                  Nov 25                                                                  (6.00)   0.00009152      0.00009152                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (14,609.00)   0.00009152      0.00009152                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (3,308.00)   0.00009152      0.00009152                         (0.45)
+                                                                                                                                                                                         Total NGL            12.93        5.67
+                                                                                                                                                                                     Total Property                        5.67
+
+
+ Property:            11430000001                              INTERSTATE 8-32 D 142, INTERSTATE 8-32 D 142, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         3,588.26             60.20          215,999.26    0.00009195      0.00009195              0.33      19.86
+                                      SEVERANCE TAX                                   Nov 25                                                              (9,936.00)   0.00009195      0.00009195                         (0.91)
+                                      REGULATORY TAX                                  Nov 25                                                                 (22.00)   0.00009195      0.00009195                         0.00
+                                                                                                                                                                                          Total OIL            0.33      18.95
+                                                                                                                                                                                     Total Property                      18.95
+
+
+ Property:            11430000002                              INTERSTATE 8-32 D 142, INTERSTATE 8-32 D 142, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000       74,114.59               0.47           35,073.29    0.00009195      0.00009195              6.82       3.22
+                                      SEVERANCE TAX                                   Nov 25                                                              (1,735.00)   0.00009195      0.00009195                         (0.25)
+                                      DEHYDRATION                                     Nov 25                                                              (1,595.00)   0.00009195      0.00009195                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                              (7,664.00)   0.00009195      0.00009195                         0.00
+                                      REGULATORY TAX                                  Nov 25                                                                  (3.00)   0.00009195      0.00009195                         0.00
+                                                                                                                                                                                         Total NGL             6.82        2.97
+                                                                                                                                                                                     Total Property                        2.97
+
+
+ Property:            11430100001                              INTERSTATE 8-32 D 143, INTERSTATE 8-32 D 143, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         4,502.51             60.20          271,033.54    0.00009167      0.00009167              0.41      24.85
+                                      REGULATORY TAX                                  Nov 25                                                                 (28.00)   0.00009167      0.00009167                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                             (12,468.00)   0.00009167      0.00009167                         (1.15)
+
+                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Tuesday, January 13, 2026 11:55 AM                                                                                    Page 4 of 7
+                                                                                © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E10000257010                  Owner    1080056436 OSAGE MANKA ENERGY FUND I LLC                                            Operator DIAMONDBACK E&P LLC
+
+                                                                                                                            Property Values                                                     Owner Share
+                                                                                 Production                                                                                Owner       Distribution
+                                    Type                                                                 BTU         Volume              Price                Value                                       Volume          Value
+                                                                                      Date                                                                                Interest         Interest
+                                                                                                                                                                                          Total OIL            0.41      23.70
+                                                                                                                                                                                     Total Property                      23.70
+
+
+ Property:            11430100002                              INTERSTATE 8-32 D 143, INTERSTATE 8-32 D 143, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      120,251.25               0.47           56,906.57    0.00009167      0.00009167             11.02       5.22
+                                      REGULATORY TAX                                  Nov 25                                                                  (5.00)   0.00009167      0.00009167                         0.00
+                                      DEHYDRATION                                     Nov 25                                                              (2,587.00)   0.00009167      0.00009167                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (12,434.00)   0.00009167      0.00009167                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (2,816.00)   0.00009167      0.00009167                         (0.40)
+                                                                                                                                                                                         Total NGL            11.02        4.82
+                                                                                                                                                                                     Total Property                        4.82
+
+
+ Property:            11430200001                              INTERSTATE 8-32 A 211, INTERSTATE 8-32 A 211, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         2,607.41             60.20          156,955.91    0.00009056      0.00009056              0.24      14.21
+                                      REGULATORY TAX                                  Nov 25                                                                 (16.00)   0.00009056      0.00009056                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (7,220.00)   0.00009056      0.00009056                         (0.65)
+                                                                                                                                                                                          Total OIL            0.24      13.56
+                                                                                                                                                                                     Total Property                      13.56
+
+
+ Property:            11430200002                              INTERSTATE 8-32 A 211, INTERSTATE 8-32 A 211, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      172,681.40               0.47           81,718.12    0.00009056      0.00009056             15.64       7.40
+                                      DEHYDRATION                                     Nov 25                                                              (3,715.00)   0.00009056      0.00009056                         0.00
+                                      REGULATORY TAX                                  Nov 25                                                                  (7.00)   0.00009056      0.00009056                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (4,043.00)   0.00009056      0.00009056                         (0.55)
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (17,856.00)   0.00009056      0.00009056                         0.00
+                                                                                                                                                                                         Total NGL            15.64        6.85
+                                                                                                                                                                                     Total Property                        6.85
+
+
+ Property:            11430300001                              INTERSTATE 8-32 A 212, INTERSTATE 8-32 A 212, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         4,482.18             60.20          269,809.75    0.00009191      0.00009191              0.41      24.79
+                                      SEVERANCE TAX                                   Nov 25                                                             (12,411.00)   0.00009191      0.00009191                         (1.15)
+                                      REGULATORY TAX                                  Nov 25                                                                 (28.00)   0.00009191      0.00009191                         0.00
+                                                                                                                                                                                          Total OIL            0.41      23.64
+                                                                                                                                                                                     Total Property                      23.64
+
+
+ Property:            11430300002                              INTERSTATE 8-32 A 212, INTERSTATE 8-32 A 212, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      145,129.86               0.47           68,679.89    0.00009191      0.00009191             13.34       6.32
+
+                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Tuesday, January 13, 2026 11:55 AM                                                                                    Page 5 of 7
+                                                                                © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E10000257010                  Owner    1080056436 OSAGE MANKA ENERGY FUND I LLC                                            Operator DIAMONDBACK E&P LLC
+
+                                                                                                                            Property Values                                                     Owner Share
+                                                                                 Production                                                                                Owner       Distribution
+                                    Type                                                                 BTU         Volume              Price                Value                                       Volume          Value
+                                                                                      Date                                                                                Interest         Interest
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (15,007.00)   0.00009191      0.00009191                         0.00
+                                      DEHYDRATION                                     Nov 25                                                              (3,122.00)   0.00009191      0.00009191                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (3,398.00)   0.00009191      0.00009191                         (0.48)
+                                      REGULATORY TAX                                  Nov 25                                                                  (6.00)   0.00009191      0.00009191                         0.00
+                                                                                                                                                                                         Total NGL            13.34        5.84
+                                                                                                                                                                                     Total Property                        5.84
+
+
+ Property:            11430400001                              INTERSTATE 8-32 B 221, INTERSTATE 8-32 B 221, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         3,459.20             60.20          208,230.35    0.00009195      0.00009195              0.32      19.15
+                                      REGULATORY TAX                                  Nov 25                                                                 (22.00)   0.00009195      0.00009195                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (9,579.00)   0.00009195      0.00009195                         (0.88)
+                                                                                                                                                                                          Total OIL            0.32      18.27
+                                                                                                                                                                                     Total Property                      18.27
+
+
+ Property:            11430400002                              INTERSTATE 8-32 B 221, INTERSTATE 8-32 B 221, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      124,678.34               0.47           59,001.60    0.00009195      0.00009195             11.46       5.42
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (12,892.00)   0.00009195      0.00009195                         0.00
+                                      REGULATORY TAX                                  Nov 25                                                                  (5.00)   0.00009195      0.00009195                         0.00
+                                      DEHYDRATION                                     Nov 25                                                              (2,682.00)   0.00009195      0.00009195                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (2,919.00)   0.00009195      0.00009195                         (0.41)
+                                                                                                                                                                                         Total NGL            11.46        5.01
+                                                                                                                                                                                     Total Property                        5.01
+
+
+ Property:            11430500001                              INTERSTATE 8-32 C 231, INTERSTATE 8-32 C 231, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000         2,977.02             60.20          179,204.99    0.00011824      0.00011824              0.35      21.19
+                                      SEVERANCE TAX                                   Nov 25                                                              (8,243.00)   0.00011824      0.00011824                         (0.98)
+                                      REGULATORY TAX                                  Nov 25                                                                 (19.00)   0.00011824      0.00011824                         0.00
+                                                                                                                                                                                          Total OIL            0.35      20.21
+                                                                                                                                                                                     Total Property                      20.21
+
+
+ Property:            11430500002                              INTERSTATE 8-32 C 231, INTERSTATE 8-32 C 231, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                  Nov 25          1.0000      159,382.07               0.47           75,424.47    0.00011824      0.00011824             18.85       8.92
+                                      REGULATORY TAX                                  Nov 25                                                                  (7.00)   0.00011824      0.00011824                         0.00
+                                      SEVERANCE TAX                                   Nov 25                                                              (3,732.00)   0.00011824      0.00011824                         (0.67)
+                                      DEHYDRATION                                     Nov 25                                                              (3,429.00)   0.00011824      0.00011824                         0.00
+                                      CONTRACT RELATED FEES                           Nov 25                                                             (16,481.00)   0.00011824      0.00011824                         0.00
+                                                                                                                                                                                         Total NGL            18.85        8.25
+                                                                                                                                                                                     Total Property                        8.25
+
+
+                                                                      Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                 Generated on Tuesday, January 13, 2026 11:55 AM                                                                                    Page 6 of 7
+                                                                                © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+       Check Number      E10000257010                    Owner    1080056436 OSAGE MANKA ENERGY FUND I LLC                                               Operator DIAMONDBACK E&P LLC
+
+                                                                                                                                 Property Values                                                     Owner Share
+                                                                                      Production                                                                                Owner       Distribution
+                                    Type                                                                      BTU         Volume               Price               Value                                       Volume         Value
+                                                                                           Date                                                                                Interest         Interest
+
+
+ Property:            11430600001                                INTERSTATE 8-32 C 232, INTERSTATE 8-32 C 232, State: TX, County: MIDLAND
+
+ OIL
+                                    ROYALTY INTEREST                                       Nov 25          1.0000         4,841.69             60.20          291,450.86    0.00009193      0.00009193             0.45      26.79
+                                      REGULATORY TAX                                       Nov 25                                                                 (30.00)   0.00009193      0.00009193                        0.00
+                                      SEVERANCE TAX                                        Nov 25                                                             (13,407.00)   0.00009193      0.00009193                        (1.23)
+                                                                                                                                                                                               Total OIL           0.45      25.56
+                                                                                                                                                                                          Total Property                     25.56
+
+
+ Property:            11430600002                                INTERSTATE 8-32 C 232, INTERSTATE 8-32 C 232, State: TX, County: MIDLAND
+
+ NGL
+                                    ROYALTY INTEREST                                       Nov 25          1.0000       96,397.52               0.47           45,618.26    0.00009193      0.00009193             8.86       4.19
+                                      REGULATORY TAX                                       Nov 25                                                                  (4.00)   0.00009193      0.00009193                        0.00
+                                      CONTRACT RELATED FEES                                Nov 25                                                              (9,968.00)   0.00009193      0.00009193                        0.00
+                                      SEVERANCE TAX                                        Nov 25                                                              (2,257.00)   0.00009193      0.00009193                        (0.32)
+                                      DEHYDRATION                                          Nov 25                                                              (2,074.00)   0.00009193      0.00009193                        0.00
+                                                                                                                                                                                              Total NGL            8.86        3.87
+                                                                                                                                                                                          Total Property                       3.87
+
+
+
+                                                       Owner Gross Value             Owner Deductions                         Owner Taxes          Non Revenue Deductions                 Owner Net Value
+                                    Check Total                   346.07                                                             (18.05)                                                        328.02
+
+
+
+
+                                                                           Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs
+www.energylink.com                                                                      Generated on Tuesday, January 13, 2026 11:55 AM                                                                                   Page 7 of 7
+                                                                                     © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

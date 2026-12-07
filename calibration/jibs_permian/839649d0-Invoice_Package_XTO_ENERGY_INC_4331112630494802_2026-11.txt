@@ -1,0 +1,263 @@
+                                                                                                                                                  Statement of Account
+
+
+ Partner                                          Operator                                                                    Statement
+
+ 0030494802                                                                                                                   Statement Date                            November 30, 2026
+ OSAGE MANKA ENERGY FUND III LLC                  XTO ENERGY INC                                                              Current                                               92.81
+ 2655 S COLUMBINE ST                              PO BOX 840791
+                                                                                                                              Over 30 Days from Invoice Date                         0.00
+ DENVER, CO 80210                                 DALLAS, TX 75284-0791
+                                                  (972)969 3551                                                               Over 60 Days from Invoice Date                         0.00
+                                                  JIBinquiry@exxonmobil.com                                                   Over 90 Days from Invoice Date                         0.00
+                                                                                                                              Balance                                               92.81
+
+Outstanding Invoice Details:
+Invoice Number                 Date         Description                                                                                              Debit     Credit             Balance
+4331112630494802               11/30/2026   Accounts Receivable                                                                                     92.81                           92.81
+
+
+
+
+Monday, December 7, 2026                                                     www.energylink.com                                                                                Page 1 of 1
+                                                          © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                             EnergyLink Operator Invoice - JIB
+ Partner                                                                              Operator                                                                       Invoice payable to Operator
+
+ 0030494802                                                                                                                                                          Op Accounting Month                                 November 2026
+ OSAGE MANKA ENERGY FUND III LLC                                                      XTO ENERGY INC                                                                 Invoice Number                                   4331112630494802
+ 2655 S COLUMBINE ST                                                                  PO BOX 840791
+                                                                                                                                                                     Invoice Date                                          04-Dec-2026
+ DENVER, CO 80210                                                                     DALLAS, TX 75284-0791
+                                                                                      (972)969 3551                                                                  Invoiced                                                     92.80
+                                                                                      JIBinquiry@exxonmobil.com
+
+
+
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 5093832 | Generated: Monday, December 7, 2026 9:49 AM
+
+   Venture Number                      Description                                                                                                                         Amount       Cash Call      Invoiced
+
+   451311-002                          MADISON-HAMILL 36A 1H/EG=002                                                                                                             23.84                   23.84
+   451312-002                          MADISON-HAMILL 36B 2H/EG=002                                                                                                             22.36                   22.36
+   451313-002                          MADISON-HAMILL 36C 3H/EG=002                                                                                                             20.21                   20.21
+   451314-002                          MADISON-HAMILL 36D 4H/EG=002                                                                                                             26.39                   26.39
+
+                                                                                                                                   Total Invoice (Payable in $USD)              92.80                    92.80
+
+
+
+
+                                                                                    EnergyLink can provide this data in Excel or any other requested format.
+                                                             Visit https://app.energylink.com/Features to find out more information or call EnergyLink Support at 1-888-573-3364.
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                     Generated on Monday, December 7, 2026 9:49 AM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                  5093832
+                                                                                                                                                                                                                             Page 1 of 1
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 5093832 | Generated: Monday, December 7, 2026 9:49 AM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                     Generated on Monday, December 7, 2026 9:49 AM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                 5093832
+                                                                                                                                                                                              Statement
+   Partner                                                      Operator                                                                              Invoice
+
+   0030494802                                                   XTO ENERGY INC                                                                        Invoice Number                           4331112630494802
+   OSAGE MANKA ENERGY FUND III LLC                              PO BOX 840791                                                                         Op Accounting Month                         November 2026
+   2655 S COLUMBINE ST                                          DALLAS, TX 75284-0791
+                                                                                                                                                      Invoiced                                            23.84
+   DENVER, CO 80210                                             (972)969 3551
+                                                                JIBinquiry@exxonmobil.com
+
+
+
+ Venture:               451311-002                  MADISON-HAMILL 36A 1H/EG=002
+
+                                         Operator
+               AFE:
+
+        Cost Center:                     451311-002                            MADISON-HAMILL 36A 1H/EG=002
+
+                                                                                                                                                                                    Amounts
+                                                                                                                                  Partner             Activity              Gross    Net
+                            Op Account                Minor Account Description                                                   Percent              Month
+Operating Expense
+                            EXP.A00001                Company Labor & Services                                                0.14478200               Nov 26          2,907.00      4.22
+                            EXP.A00002                Payroll Burden                                                          0.14478200               Nov 26            825.12      1.20
+                            EXP.A00003                Contract Labor & Services                                               0.14478200               Nov 26               93.04    0.13
+                            EXP.A00004                Overhead                                                                0.14478200               Nov 26          1,512.12      2.18
+                            EXP.A00005                Facility Expense                                                        0.14478200               Nov 26          2,320.69      3.36
+                            EXP.A00020                Facility - Battery Expense                                              0.14478200               Nov 26          4,832.77      7.00
+                            EXP.A00023                Fluids & Chemicals                                                      0.14478200               Nov 26          2,832.83      4.10
+                            EXP.A00036                Water/Fluid Hauling & Disposal                                          0.14478200               Nov 26          1,141.07      1.65
+                                                                                                                                       Total Operating Expense:        16,464.64    23.84
+
+
+
+
+                                                                                                                                                 Total Venture:        16,464.64    23.84
+
+
+
+
+www.energylink.com                                                          Generated on Monday, December 7, 2026 9:49 AM                                                                              Page 1 of 4
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                              Statement
+   Partner                                                      Operator                                                                              Invoice
+
+   0030494802                                                   XTO ENERGY INC                                                                        Invoice Number                           4331112630494802
+   OSAGE MANKA ENERGY FUND III LLC                              PO BOX 840791                                                                         Op Accounting Month                         November 2026
+   2655 S COLUMBINE ST                                          DALLAS, TX 75284-0791
+                                                                                                                                                      Invoiced                                            22.36
+   DENVER, CO 80210                                             (972)969 3551
+                                                                JIBinquiry@exxonmobil.com
+
+
+
+ Venture:               451312-002                  MADISON-HAMILL 36B 2H/EG=002
+
+                                         Operator
+               AFE:
+
+        Cost Center:                     451312-002                            MADISON-HAMILL 36B 2H/EG=002
+
+                                                                                                                                                                                    Amounts
+                                                                                                                                  Partner             Activity              Gross    Net
+                            Op Account                Minor Account Description                                                   Percent              Month
+Operating Expense
+                            EXP.A00001                Company Labor & Services                                                0.14443400               Nov 26          2,907.00      4.19
+                            EXP.A00002                Payroll Burden                                                          0.14443400               Nov 26            825.12      1.19
+                            EXP.A00003                Contract Labor & Services                                               0.14443400               Nov 26            112.54      0.16
+                            EXP.A00004                Overhead                                                                0.14443400               Nov 26          1,512.12      2.18
+                            EXP.A00005                Facility Expense                                                        0.14443400               Nov 26          2,556.42      3.71
+                            EXP.A00020                Facility - Battery Expense                                              0.14443400               Nov 26          5,845.22      8.44
+                            EXP.A00036                Water/Fluid Hauling & Disposal                                          0.14443400               Nov 26          1,726.04      2.49
+                                                                                                                                       Total Operating Expense:        15,484.46    22.36
+
+
+
+
+                                                                                                                                                 Total Venture:        15,484.46    22.36
+
+
+
+
+www.energylink.com                                                          Generated on Monday, December 7, 2026 9:49 AM                                                                              Page 2 of 4
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                              Statement
+   Partner                                                      Operator                                                                              Invoice
+
+   0030494802                                                   XTO ENERGY INC                                                                        Invoice Number                           4331112630494802
+   OSAGE MANKA ENERGY FUND III LLC                              PO BOX 840791                                                                         Op Accounting Month                         November 2026
+   2655 S COLUMBINE ST                                          DALLAS, TX 75284-0791
+                                                                                                                                                      Invoiced                                            20.21
+   DENVER, CO 80210                                             (972)969 3551
+                                                                JIBinquiry@exxonmobil.com
+
+
+
+ Venture:               451313-002                  MADISON-HAMILL 36C 3H/EG=002
+
+                                         Operator
+               AFE:
+
+        Cost Center:                     451313-002                            MADISON-HAMILL 36C 3H/EG=002
+
+                                                                                                                                                                                    Amounts
+                                                                                                                                  Partner             Activity              Gross    Net
+                            Op Account                Minor Account Description                                                   Percent              Month
+Operating Expense
+                            EXP.A00001                Company Labor & Services                                                0.14472400               Nov 26          2,907.00      4.22
+                            EXP.A00002                Payroll Burden                                                          0.14472400               Nov 26            825.12      1.19
+                            EXP.A00003                Contract Labor & Services                                               0.14472400               Nov 26               65.82    0.09
+                            EXP.A00004                Overhead                                                                0.14472400               Nov 26          1,512.12      2.19
+                            EXP.A00005                Facility Expense                                                        0.14472400               Nov 26          1,991.60      2.88
+                            EXP.A00020                Facility - Battery Expense                                              0.14472400               Nov 26          3,419.42      4.95
+                            EXP.A00023                Fluids & Chemicals                                                      0.14472400               Nov 26          1,465.36      2.12
+                            EXP.A00036                Water/Fluid Hauling & Disposal                                          0.14472400               Nov 26          1,777.29      2.57
+                                                                                                                                       Total Operating Expense:        13,963.73    20.21
+
+
+
+
+                                                                                                                                                 Total Venture:        13,963.73    20.21
+
+
+
+
+www.energylink.com                                                          Generated on Monday, December 7, 2026 9:49 AM                                                                              Page 3 of 4
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                              Statement
+   Partner                                                      Operator                                                                              Invoice
+
+   0030494802                                                   XTO ENERGY INC                                                                        Invoice Number                           4331112630494802
+   OSAGE MANKA ENERGY FUND III LLC                              PO BOX 840791                                                                         Op Accounting Month                         November 2026
+   2655 S COLUMBINE ST                                          DALLAS, TX 75284-0791
+                                                                                                                                                      Invoiced                                            26.39
+   DENVER, CO 80210                                             (972)969 3551
+                                                                JIBinquiry@exxonmobil.com
+
+
+
+ Venture:               451314-002                  MADISON-HAMILL 36D 4H/EG=002
+
+                                         Operator
+               AFE:
+
+        Cost Center:                     451314-002                            MADISON-HAMILL 36D 4H/EG=002
+
+                                                                                                                                                                                    Amounts
+                                                                                                                                  Partner             Activity              Gross    Net
+                            Op Account                Minor Account Description                                                   Percent              Month
+Operating Expense
+                            EXP.A00001                Company Labor & Services                                                0.14455000               Nov 26          2,906.96      4.20
+                            EXP.A00002                Payroll Burden                                                          0.14455000               Nov 26            825.12      1.19
+                            EXP.A00003                Contract Labor & Services                                               0.14455000               Nov 26            140.17      0.20
+                            EXP.A00004                Overhead                                                                0.14455000               Nov 26          1,512.12      2.19
+                            EXP.A00005                Facility Expense                                                        0.14455000               Nov 26          2,890.57      4.18
+                            EXP.A00020                Facility - Battery Expense                                              0.14455000               Nov 26          7,280.19     10.53
+                            EXP.A00036                Water/Fluid Hauling & Disposal                                          0.14455000               Nov 26          2,701.11      3.90
+                                                                                                                                       Total Operating Expense:        18,256.24    26.39
+
+
+
+
+                                                                                                                                                 Total Venture:        18,256.24    26.39
+                                                                                                                                               Total Statement:        64,169.07    92.80
+
+
+
+
+www.energylink.com                                                          Generated on Monday, December 7, 2026 9:49 AM                                                                              Page 4 of 4
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

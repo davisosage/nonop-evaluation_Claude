@@ -1,0 +1,236 @@
+                                                                                                                                                                               EnergyLink Revenue Statement
+ Owner                                                                                  Operator                                                                                   Check
+
+ 30494802                                                                               XTO ENERGY INC.                                                                            Check Number                                                  3000183654
+ OSAGE MANKA ENERGY FUND III LLC                                                        LOC 116                                                                                    Check Amount                                                       860.68
+ 2142 LOWELL BLVD                                                                       22777 SPRINGWOODS VILLAGE PARKWAY
+                                                                                                                                                                                   Check Date                                              August 07, 2026
+ DENVER, CO 80211                                                                       SPRING, TX 77389
+                                                                                        1-866-886-2613
+                                                                                        revenue_inquiry@exxonmobil.com
+
+
+
+
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 2148029 | Generated: Tuesday, August 4, 2026 7:49 PM
+
+
+
+
+                                                                                   EnergyLink can provide this data in Excel, CDEX, or any other requested format.
+                                                                Visit https://app.energylink.com/Features to find out more information or call EnergyLink Support at 1-888-573-3364.
+
+
+                                                                                                                                       Property                                                                             Owner
+
+ Production       Interest           Tax or                Owner        Distribution       BTU             Volume             Price               Value          Taxes and      Amount after      Volume           Value          Taxes and      Amount after
+    Date            Type          Deduct Code             Interest        Interest                                                                               Deductions      Taxes and                                        Deductions      Taxes and
+                                                                                                                                                                                 Deductions                                                       Deductions
+ W0249233-1                                 MADISON-HAMILL 36A 1H, State: TX, County: MARTIN
+ NATURAL GAS LIQUIDS
+  Jan 26            WI                SEV                0.00140258      0.00140258                                                                 334.68              0.00          261.55                               0.46         (0.04)           0.34
+  Jan 26                              PRO                0.00140258      0.00140258                                                                                     0.00                                                            (0.08)
+  Feb 26            WI                SEV                0.00140258      0.00140258                                                               (1,271.36)            0.00         (993.42)                          (1.77)            0.11           (1.36)
+  Feb 26                              PRO                0.00140258      0.00140258                                                                                     0.00                                                             0.30
+  May 26            WI                SEV                0.00140258      0.00140258                         13,534.63                 0.62         8,409.22             0.00        6,577.19          18.98            11.80            (0.68)           9.24
+  May 26                              PRO                0.00140258      0.00140258                                                                                     0.00                                                            (1.88)
+ OIL
+  Jun 26            WI                SEV                0.00140258      0.00140258                            946.94            87.90            83,239.64             0.00       79,404.70           1.33           116.75            (5.38)         111.37
+ RESIDUE
+  Jan 26            WI                SEV                0.00140258      0.00140258                                                                       0.00          0.00                                               0.00         (0.01)           0.23
+  Jan 26                              TRN                0.00140258      0.00140258                                                                                     0.00                                                             0.24
+  Feb 26            WI                SEV                0.00140258      0.00140258                                                                       0.00          0.00                                               0.00         (0.03)           0.40
+  Feb 26                              TRN                0.00140258      0.00140258                                                                                     0.00                                                             0.43
+  May 26            WI                GAT                0.00140258      0.00140258         0.9970           1,649.00                 1.68         2,767.07             0.00         (351.54)          2.31                3.88         (0.01)          (0.54)
+  May 26                              PRO                0.00140258      0.00140258                                                                                     0.00                                                            (0.62)
+  May 26                              TRN                0.00140258      0.00140258                                                                                     0.00                                                            (2.84)
+  May 26                              TRT                0.00140258      0.00140258                                                                                     0.00                                                            (0.95)
+ UNPROCESSED GAS, FUEL, FLARE, L & U
+  May 26            WI                SEV                0.00140258      0.00000000         1.0099             101.00                 1.71          172.51              0.00          159.50                               0.00         (0.02)          (0.02)
+                                                                                                      Total Property                                                                                                  131.12           (11.46)         119.66
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                                     Generated on Tuesday, August 4, 2026 7:49 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                   Document Id: 2148029
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                                   Page 1 of 4
+Check Number               3000183654                              Owner   30494802 OSAGE MANKA ENERGY FUND III LLC                                             Operator XTO ENERGY INC.
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 2148029 | Generated: Tuesday, August 4, 2026 7:49 PM
+
+                                                                                                                                     Property                                                                           Owner
+
+ Production     Interest            Tax or               Owner        Distribution       BTU             Volume             Price                Value          Taxes and     Amount after    Volume           Value          Taxes and      Amount after
+    Date          Type           Deduct Code            Interest        Interest                                                                                Deductions     Taxes and                                      Deductions      Taxes and
+                                                                                                                                                                               Deductions                                                     Deductions
+ W0249234-1                                MADISON-HAMILL 36B 2H, State: TX, County: MARTIN
+ NATURAL GAS LIQUIDS
+  Jan 26           WI                SEV               0.00139920      0.00139920                                                                    75.14             0.00          21.85                             0.10         (0.04)           0.04
+  Jan 26                             PRO               0.00139920      0.00139920                                                                                      0.00                                                         (0.02)
+  Feb 26           WI                SEV               0.00139920      0.00139920                                                                (1,083.50)            0.00        (846.66)                        (1.51)            0.08           (1.19)
+  Feb 26                             PRO               0.00139920      0.00139920                                                                                      0.00                                                          0.24
+  May 26           WI                SEV               0.00139920      0.00139920                         23,616.93                 0.63         14,941.10             0.00      11,685.68        33.04            20.90            (1.22)          16.34
+  May 26                             PRO               0.00139920      0.00139920                                                                                      0.00                                                         (3.34)
+ OIL
+  Jun 26           WI                SEV               0.00139920      0.00139920                          2,343.31             87.90           205,985.90             0.00     196,495.90         3.28          288.22            (13.28)         274.94
+ RESIDUE
+  Jan 26           WI                SEV               0.00139920      0.00139920                                                                        0.00          0.00                                            0.00         (0.19)           0.01
+  Jan 26                             TRN               0.00139920      0.00139920                                                                                      0.00                                                          0.20
+  Feb 26           WI                SEV               0.00139920      0.00139920                                                                        0.00          0.00                                            0.00         (0.41)          (0.07)
+  Feb 26                             TRN               0.00139920      0.00139920                                                                                      0.00                                                          0.34
+  May 26           WI                SEV               0.00139920      0.00139920          0.9975          2,786.00                 1.68          4,676.63             0.00        (529.12)        3.90                6.55         (0.01)          (0.87)
+  May 26                             GAT               0.00139920      0.00139920                                                                                      0.00                                                         (0.02)
+  May 26                             PRO               0.00139920      0.00139920                                                                                      0.00                                                         (1.05)
+  May 26                             TRN               0.00139920      0.00139920                                                                                      0.00                                                         (4.72)
+  May 26                             TRT               0.00139920      0.00139920                                                                                      0.00                                                         (1.62)
+ UNPROCESSED GAS, FUEL, FLARE, L & U
+  Jan 26           WI                SEV               0.00139920      0.00000000          1.0265            113.00                 3.71           418.82              0.00         387.33                             0.00         (0.06)          (0.06)
+  Feb 26           WI                SEV               0.00139920      0.00000000          1.0222            135.00                 4.34           586.08              0.00         542.03                             0.00         (0.07)          (0.07)
+  May 26           WI                SEV               0.00139920      0.00000000          1.0154            195.00                 1.72           334.88              0.00         309.63                             0.00         (0.05)          (0.05)
+                                                                                                     Total Property                                                                                               314.26           (25.24)         289.02
+
+ W0249235-1                                MADISON-HAMILL 36C 3H, State: TX, County: MARTIN
+ NATURAL GAS LIQUIDS
+  Jan 26           WI                SEV               0.00140202      0.00140202                                                                  719.18              0.00         561.97                             1.01         (0.05)           0.81
+  Jan 26                             PRO               0.00140202      0.00140202                                                                                      0.00                                                         (0.15)
+  Feb 26           WI                SEV               0.00140202      0.00140202                                                                (1,641.12)            0.00      (1,282.38)                        (2.29)            0.14           (1.77)
+  Feb 26                             PRO               0.00140202      0.00140202                                                                                      0.00                                                          0.38
+  May 26           WI                SEV               0.00140202      0.00140202                         30,739.47                 0.62         19,058.33             0.00      14,906.40        43.10            26.71            (1.54)          20.89
+  May 26                             PRO               0.00140202      0.00140202                                                                                      0.00                                                         (4.28)
+ OIL
+  Jun 26           WI                SEV               0.00140202      0.00140202                          1,503.05             87.90           132,123.83             0.00     126,036.74         2.11          185.24             (8.53)         176.71
+ RESIDUE
+  Jan 26           WI                SEV               0.00140202      0.00140202                                                                        0.00          0.00                                            0.00         (0.04)           0.49
+  Jan 26                             TRN               0.00140202      0.00140202                                                                                      0.00                                                          0.53
+  Feb 26           WI                SEV               0.00140202      0.00140202                                                                        0.00          0.00                                            0.00         (0.04)           0.53
+  Feb 26                             TRN               0.00140202      0.00140202                                                                                      0.00                                                          0.57
+  May 26           WI                GAT               0.00140202      0.00140202          0.9968          3,758.00                 1.68          6,308.78             0.00        (809.45)        5.27                8.84         (0.04)          (1.36)
+  May 26                             PRO               0.00140202      0.00140202                                                                                      0.00                                                         (1.42)
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                                 Generated on Tuesday, August 4, 2026 7:49 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                               Document Id: 2148029
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                               Page 2 of 4
+Check Number               3000183654                              Owner   30494802 OSAGE MANKA ENERGY FUND III LLC                                               Operator XTO ENERGY INC.
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 2148029 | Generated: Tuesday, August 4, 2026 7:49 PM
+
+                                                                                                                                     Property                                                                            Owner
+
+ Production     Interest            Tax or               Owner        Distribution       BTU             Volume             Price                Value           Taxes and     Amount after    Volume           Value          Taxes and      Amount after
+    Date          Type           Deduct Code            Interest        Interest                                                                                 Deductions     Taxes and                                      Deductions      Taxes and
+                                                                                                                                                                                Deductions                                                     Deductions
+  May 26                             TRN               0.00140202      0.00140202                                                                                       0.00                                                         (6.56)
+  May 26                             TRT               0.00140202      0.00140202                                                                                       0.00                                                         (2.18)
+ UNPROCESSED GAS, FUEL, FLARE, L & U
+  May 26           WI                SEV               0.00140202      0.00000000          1.0182            275.00                 1.72            473.57              0.00         437.87                             0.00         (0.06)          (0.06)
+                                                                                                     Total Property                                                                                                219.51           (23.27)         196.24
+
+ W0249236-1                                MADISON-HAMILL 36D 4H, State: TX, County: MARTIN
+ NATURAL GAS LIQUIDS
+  Jan 26           WI                SEV               0.00140033      0.00140033                                                                   934.45              0.00         730.18                             1.31         (0.08)           1.02
+  Jan 26                             PRO               0.00140033      0.00140033                                                                                       0.00                                                         (0.21)
+  Feb 26           WI                SEV               0.00140033      0.00140033                                                                (3,043.48)             0.00      (2,378.15)                        (4.27)            0.26           (3.33)
+  Feb 26                             PRO               0.00140033      0.00140033                                                                                       0.00                                                          0.68
+  May 26           WI                SEV               0.00140033      0.00140033                         51,436.69                 0.62         31,696.86              0.00      24,791.77        72.03            44.39            (2.58)          34.71
+  May 26                             PRO               0.00140033      0.00140033                                                                                       0.00                                                         (7.10)
+ OIL
+  Jun 26           WI                SEV               0.00140033      0.00140033                          1,909.95             87.90           167,891.90              0.00     160,156.93         2.68          235.10            (10.83)         224.27
+ RESIDUE
+  Jan 26           WI                SEV               0.00140033      0.00140033                                                                        0.00           0.00                                            0.00         (0.05)           0.65
+  Jan 26                             TRN               0.00140033      0.00140033                                                                                       0.00                                                          0.70
+  Feb 26           WI                SEV               0.00140033      0.00140033                                                                        0.00           0.00                                            0.00         (0.07)           1.00
+  Feb 26                             TRN               0.00140033      0.00140033                                                                                       0.00                                                          1.07
+  May 26           WI                SEV               0.00140033      0.00140033          0.9972          6,354.00                 1.68         10,669.12              0.00      (1,415.42)        8.90            14.94            (0.02)          (2.46)
+  May 26                             GAT               0.00140033      0.00140033                                                                                       0.00                                                         (0.06)
+  May 26                             PRO               0.00140033      0.00140033                                                                                       0.00                                                         (2.42)
+  May 26                             TRN               0.00140033      0.00140033                                                                                       0.00                                                        (11.20)
+  May 26                             TRT               0.00140033      0.00140033                                                                                       0.00                                                         (3.70)
+ UNPROCESSED GAS, FUEL, FLARE, L & U
+  May 26           WI                SEV               0.00140033      0.00000000          1.0191            471.00                 1.72            811.83              0.00         750.63                             0.00         (0.10)          (0.10)
+                                                                                                     Total Property                                                                                                291.47           (35.71)         255.76
+
+
+                                                              Owner Gross Value             Owner Deductions                           Owner Taxes              Non Revenue Deductions              Owner Net Value
+                                      Check Total                          956.36                        (50.79)                                (44.89)                                                        860.68
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                                  Generated on Tuesday, August 4, 2026 7:49 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                Document Id: 2148029
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                                Page 3 of 4
+Check Number             3000183654                              Owner     30494802 OSAGE MANKA ENERGY FUND III LLC                               Operator XTO ENERGY INC.
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 2148029 | Generated: Tuesday, August 4, 2026 7:49 PM
+
+
+                                                                                                                   Legend
+Interest Types
+                  WI - WORKING INTEREST
+Tax Codes
+                 SEV - SEVERANCE TAX
+Deduction Codes
+                 GAT - GATHERING                                                                  PRO - PROCESSING                                                         TRN - TRANSPORTATION
+                 TRT - TREATING/CONDITIONING
+
+
+
+
+                                                                                                                      Glossary
+                                Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                Production Date - Month when the product type is produced or delivered
+                                Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                Price - Product price as reported by the operator
+                                Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                  Generated on Tuesday, August 4, 2026 7:49 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                Document Id: 2148029
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                Page 4 of 4
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 2148029 | Generated: Tuesday, August 4, 2026 7:49 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                        Generated on Tuesday, August 4, 2026 7:49 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                   2148029
+
