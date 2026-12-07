@@ -8,6 +8,8 @@ H = os.path.dirname(os.path.abspath(__file__))
 d = json.load(open(os.path.join(H, "portfolio.json")))
 lst = pd.read_excel(os.path.join(H, "raw", "OMEFIII_Assets_12.7.2026.xlsx"), dtype={"API": str})
 lst["k"] = lst.API.fillna("").str.strip().str.zfill(14).str[:10]
+import sys; sys.path.insert(0, H); from portfolio_config import EXCLUDE_LEASES
+lst = lst[~lst.LEASE.isin(EXCLUDE_LEASES)]
 fit = {w["api"]: w for w in json.load(open(os.path.join(H, "pdp_fit.json")))["wells"]}
 import importlib.util
 s = importlib.util.spec_from_file_location("pd_", os.path.join(H, "pdp_data.py")); pdd = importlib.util.module_from_spec(s); s.loader.exec_module(pdd)
@@ -198,8 +200,9 @@ items = [
  ("Effective date", "1/1/2027 (Davis). Cash flow from Jan 2027; mid-month discounting, annual rates."),
  ("Prices", "Flat $70.00/bbl WTI and $3.25/MMBtu HH, every month (Davis). Sensitivities $60/$2.75 to $80/$3.75."),
  ("Interests", "WI and NRI from Davis's OMEF III list (12/7/2026), in percent (0.144782 = 0.144782%), converted to decimals in the engine. Torch Feds NRI = 0.04% x 80% = 0.032% (Davis)."),
- ("Producing wells", "123 wells, all matching deals/pdp-package-jan2027 (same APIs and interests). Each well's oil and gas fitted with a modified hyperbolic decline (b fitted, 7% terminal) on its Enverus history through Sep 2026, forecast from the fitted anchor; offset check vs same-zone offsets within 5 mi (OMEF III Portfolio PDP Model.xlsx, engine ties, All checks OK)."),
- ("Inactive producers", "Sullivan 4A, 4I, 4K, 4L and Will Trust 6-62-10-3230B2 had few producing days in their last 6 reported months: no value (multiplier 0), as in the Nov 24 package. Confirm status with SM."),
+ ("Producing wells", "113 wells (Sullivan's 10 removed per Davis), all matching deals/pdp-package-jan2027 (same APIs and interests). Each well's oil and gas fitted with a modified hyperbolic decline (b fitted, 7% terminal) on its Enverus history through Sep 2026, forecast from the fitted anchor; offset check vs same-zone offsets within 5 mi (OMEF III Portfolio PDP Model.xlsx, engine ties, All checks OK)."),
+ ("Sullivan", "The 10 Sullivan wells (SM Energy, 11_OMEF II MINERALS) are on the list but were included by mistake (Davis, 12/7/2026): removed from the valuation."),
+ ("Inactive producers", "Will Trust 6-62-10-3230B2 had few producing days in their last 6 reported months: no value (multiplier 0), as in the Nov 24 package. Confirm status with SM."),
  ("DUC timing", "First production Jan 2028 (Davis: producing 12/31/2027)."),
  ("3PUD timing", "First production Jan 2029 (Davis: producing 12/31/2028). Riley Fed (listed 1PDP, no API) is a pending permit in Enverus with no production: valued as a 3PUD."),
  ("Not valued", "Huett / Parsnip Fed 11 DUCs (NRI blank; Davis: leave at zero); Gravity (EOG, 4) and HLR 3769-17-8 (Finley, 3) 3PUDs (NRI 0); Torch Feds Parkman, Shannon, Sussex and Muddy wells (too few offsets for a type curve)."),

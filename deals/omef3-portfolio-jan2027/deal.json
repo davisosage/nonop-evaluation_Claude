@@ -8,56 +8,6 @@
  "model": "OMEF III Portfolio PDP Model.xlsx",
  "wells": [
   {
-   "api": "0512340939",
-   "name": "SULLIVAN 4K-26H-P268",
-   "zone": "CODELL"
-  },
-  {
-   "api": "0512340943",
-   "name": "SULLIVAN 4J-26H-P268",
-   "zone": "NIOBRARA C"
-  },
-  {
-   "api": "0512340941",
-   "name": "SULLIVAN 4I-26H-P268",
-   "zone": "NIOBRARA B"
-  },
-  {
-   "api": "0512340940",
-   "name": "SULLIVAN 4H-26H-P268",
-   "zone": "NIOBRARA C"
-  },
-  {
-   "api": "0512340938",
-   "name": "SULLIVAN 4A-26H-P268",
-   "zone": "CODELL"
-  },
-  {
-   "api": "0512340936",
-   "name": "SULLIVAN 4D-26H-P268",
-   "zone": "NIOBRARA B"
-  },
-  {
-   "api": "0512340934",
-   "name": "SULLIVAN 4E-26H-P268",
-   "zone": "NIOBRARA C"
-  },
-  {
-   "api": "0512340942",
-   "name": "SULLIVAN 4L-26H-P268",
-   "zone": "NIOBRARA B"
-  },
-  {
-   "api": "0512340933",
-   "name": "SULLIVAN 4F-26H-P268",
-   "zone": "CODELL"
-  },
-  {
-   "api": "0512340935",
-   "name": "SULLIVAN 4G-26H-P268",
-   "zone": "NIOBRARA B"
-  },
-  {
    "api": "4900563971",
    "name": "GRACIE FEE 4271-3-10-14W MH",
    "zone": "MOWRY"
@@ -624,19 +574,19 @@
   }
  ],
  "asking_price": 0.0,
- "price_used": 407064.0,
- "irr": 0.2000004346660531,
- "moic": 2.672897465664163,
- "pv10": 576733.9808503145,
- "npv10": 169669.9808503145,
- "max_for_20pct_irr": 407064.49591531855,
- "max_price_target_irr": 407064.49591531855,
- "net_oil_bbl": 7201.700324120505,
- "net_gas_mcf": 164829.36869364508,
+ "price_used": 388410.0,
+ "irr": 0.19999976850059786,
+ "moic": 2.692913915414429,
+ "pv10": 551273.730055098,
+ "npv10": 162863.73005509796,
+ "max_for_20pct_irr": 388409.7471379542,
+ "max_price_target_irr": 388409.7471379542,
+ "net_oil_bbl": 6964.216502505197,
+ "net_gas_mcf": 158059.10700485468,
  "closing": null,
  "decision": "Owned (portfolio valuation)",
  "price_paid": null,
  "closed": null,
- "notes": "Portfolio valuation of Davis's OMEF III list (190 rows) at flat $70/$3.25, eff 1/1/2027: total PV10 $610,736 (PDP $576,734 on 123 wells; DUC $14,723; 3PUD $19,280); PV0 $1.13MM; PV20 $426,910. Nelson = 63% of value. DUC first production Jan 2028, 3PUD Jan 2029 (Davis). Not valued: Huett Parsnip 11 DUCs (NRI blank), Gravity / HLR 3PUDs (NRI 0), Torch Feds Parkman / Shannon / Sussex / Muddy (no type curve). Riley Fed listed PDP but a pending permit: valued as 3PUD. Torch Feds NRI = 0.04% x 80%. Rollup and sensitivities: OMEF III Portfolio Valuation.xlsx (portfolio_value.py, build_workbook.py). Summary C7 price is the solver's max for 20% IRR, not an offer.",
+ "notes": "Portfolio valuation of Davis's OMEF III list at flat $70/$3.25, eff 1/1/2027, Sullivan's 10 wells removed (Davis 12/7: included by mistake): total PV10 $585,276 (PDP $551,274 on 113 wells; DUC $14,723; 3PUD $19,280); PV0 $1.09MM; PV20 $408,397. Nelson = 66% of value. DUC first production Jan 2028, 3PUD Jan 2029. Not valued: Huett Parsnip 11 DUCs (NRI blank), Gravity / HLR 3PUDs (NRI 0), Torch Feds Parkman / Shannon / Sussex / Muddy (no type curve). Riley Fed listed PDP but a pending permit: valued as 3PUD. Torch Feds NRI = 0.04% x 80%. Rollup: OMEF III Portfolio Valuation.xlsx. Summary C7 price is the solver's max for 20% IRR, not an offer.",
  "valuation_file": "OMEF III Portfolio Valuation.xlsx"
 }

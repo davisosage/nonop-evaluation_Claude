@@ -20,6 +20,8 @@ NM = E.NM; J = np.arange(NM)
 BASE = (70.0, 3.25)
 lst = pd.read_excel(os.path.join(H, "raw", "OMEFIII_Assets_12.7.2026.xlsx"), dtype={"API": str})
 lst["k"] = lst.API.fillna("").str.strip().str.zfill(14).str[:10]
+sys.path.insert(0, H); from portfolio_config import EXCLUDE_LEASES
+lst = lst[~lst.LEASE.isin(EXCLUDE_LEASES)]
 row = {r.k: r for _, r in lst.iterrows() if r.k != "0000000000"}
 
 # ---------- producing wells: monthly net cash flow per well from the PDP engine
