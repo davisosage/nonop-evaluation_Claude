@@ -11,7 +11,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 dd = F.load(D); fit = json.load(open(D + "/pdp_fit.json"))
 wb = openpyxl.load_workbook(W.TEMPLATE)
 setup = dict(basin=dd.DEAL["basin"], eff=W.d(dd.DEAL["effective"]), price=0.0, dtype=dd.DEAL["deal_type"])
-inp, wells, prices = W.engine_inputs(wb, dd, fit, setup, {}, {}, {}, getattr(dd, "WELL_BASIN", {}), {})
+inp, wells, prices = W.engine_inputs(wb, dd, fit, setup, getattr(dd, "INPUTS", {}), {}, getattr(dd, "LOE", {}), getattr(dd, "WELL_BASIN", {}), {})
 base = E.run(inp, wells, prices, "Strip")
 
 

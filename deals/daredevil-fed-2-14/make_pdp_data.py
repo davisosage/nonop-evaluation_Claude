@@ -4,10 +4,13 @@ Raw Enverus pulls in raw/ (2026-12-08): offsets_5mi.csv (offset_wells headers, 5
 prod_batch*.txt (production dataset: oil, gas, ProducingDays).
 Interests: the seller's well list gives WI 0.00073 / NRI 0.00054 per well. Read as decimals (0.073% WI, 0.054% NRI), as on the
 earlier seller well lists (Platform 53883); the implied lease NRI 0.74 (= NRI / WI) is a normal ND federal / fee burden."""
-import csv, json, os
+import csv, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import revenue_terms as RT
 H = os.path.dirname(os.path.abspath(__file__))
-WI, NRI = 0.00073, 0.00054
-LEASE_NRI = round(NRI / WI, 4)
+WI, NRI = 0.00072503, 0.00054377      # from the Slawson JIBs (0.07250300%) and revenue statements (0.00054377)
+LEASE_NRI = 0.75                       # = NRI / WI (0.75000)
+WOR = 2.3                              # water / oil, subject wells Jul-Sep 2026 (Enverus)
 SUBJ = ["3305310392", "3305310282", "3305310393", "3305310394"]
 ZONE = "MIDDLE BAKKEN"
 
@@ -91,6 +94,15 @@ MAP = dict(centroid=(47.6529, -103.3870), radius_mi=5,
 L.append(f"MAP = {MAP!r}")
 # Base case = offset-matched (downside.py): the own-history fits run oil +97% over the offsets' P50 for 24 months (1.0-1.5 MMBO
 # per well); each stream is re-declined from its actual anchor (same b) to the offsets' anchored P50 over the full overlap.
+# Realized terms from the seller's Slawson revenue statements (Jul-Sep 2026 production) and JIBs (Aug-Oct 2026): revenue_terms.py
+T = RT.TERMS
+INPUTS = dict(odiff=T["odiff"], ogath=0.0, gdiff=T["gdiff"], shrink=T["shrink"], ngly=0.0, nglp=0.0, gp=T["gp"], tax1=T["tax1"],
+              tax2=T["tax2"], loe_mcf=0.0, loe_bbl=0.0, wor=WOR, swd=RT.SWD_PER_BBL, roy=1)
+L.append("# Realized terms (revenue_terms.py): Slawson statements Jul-Sep 2026 and JIBs Aug-Oct 2026. Gas is sold wet (liquids in the")
+L.append("# gas price, no NGL stream): gdiff = wet price per sales Mcf - HH; gp = processing + ONRR fees per wellhead Mcf (NRI-borne, roy = 1).")
+L.append("# LOE = each well's JIB fixed LOE (3-month average, less SWD, workovers and the 3H's one-off Oct contract labor) + water at $3.20/bbl.")
+L.append(f"INPUTS = {INPUTS!r}")
+L.append(f"LOE = {RT.LOE_FIX!r}")
 _ds = os.path.join(H, "downside.json")
 if os.path.exists(_ds):
     L.append("# Offset-matched overrides (downside.py, %s); delete OVERRIDES for the own-history fit." % "2026-12-08")
