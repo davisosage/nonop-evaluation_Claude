@@ -1,0 +1,38 @@
+{
+ "evaluated": "2026-12-08",
+ "deal": "Antelope Butte 4174-32-29-1NH PDP",
+ "type": "PDP (Working interest)",
+ "basin": "Powder River (WY)",
+ "operator": "WRC ENERGY",
+ "effective": "2026-12",
+ "model": "Antelope Butte 4174-32-29-1NH Powder River PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "4900949422",
+   "name": "ANTELOPE BUTTE 4174-32-29-1NH",
+   "zone": "NIOBRARA A"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 15202.0,
+ "irr": 0.2000114082554032,
+ "moic": 2.14728062359839,
+ "pv10": 20266.796593064286,
+ "npv10": 5064.796593064286,
+ "max_for_20pct_irr": 15202.411236849684,
+ "max_price_target_irr": 15202.411236849684,
+ "net_oil_bbl": 794.4108294276313,
+ "net_gas_mcf": 2582.5449489950306,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Seller: Five Points Oil & Gas, LLC (well list 53891). 0.20% WI / 0.16% NRI (lease NRI 80%); decimals confirmed by the WRC statements (0.0016 NRI). Effective 12/1/2026; no asking price. Pricing, deducts and LOE from the seller's WRC revenue statements (Jun-Aug 2026 production) and JIBs (Aug-Oct 2026): oil -1.91 to WTI, shrink 25.6%, residue -1.09 to HH, NGL 109.9 bbl/MMcf at 29.2% WTI, G&P $1.63/wellhead Mcf, taxes 10.77%, LOE $25,960/mo fixed + $4.92/bbl water at 0.22 WOR ($31,790/mo JIB average). Fit: oil b 1.80, gas b 1.57; oil forecast +15% vs offsets' P50 over 24 months, +21% full overlap; downside (oil matched to offsets) max price $12,090. Back-test Aug-26: model ~$696 net vs $687 paid.",
+ "strip": "2026-12-07",
+ "price_deck": "NYMEX strip, trade date Dec 7, 2026 (CME settlements)",
+ "downside": {
+  "max_for_20pct_irr": 12090.499805694153,
+  "pv10": 15661.450017270161,
+  "basis": "oil re-declined from the actual anchor to the offsets' anchored P50 over 55 months"
+ }
+}
