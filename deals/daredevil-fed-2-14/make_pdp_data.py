@@ -100,9 +100,12 @@ INPUTS = dict(odiff=T["odiff"], ogath=0.0, gdiff=T["gdiff"], shrink=T["shrink"],
               tax2=T["tax2"], loe_mcf=0.0, loe_bbl=0.0, wor=WOR, swd=RT.SWD_PER_BBL, roy=1)
 L.append("# Realized terms (revenue_terms.py): Slawson statements Jul-Sep 2026 and JIBs Aug-Oct 2026. Gas is sold wet (liquids in the")
 L.append("# gas price, no NGL stream): gdiff = wet price per sales Mcf - HH; gp = processing + ONRR fees per wellhead Mcf (NRI-borne, roy = 1).")
-L.append("# LOE = each well's JIB fixed LOE (3-month average, less SWD, workovers and the 3H's one-off Oct contract labor) + water at $3.20/bbl.")
+L.append("# LOE = each well's JIB fixed LOE (3-month average, less SWD, workovers, equipment rental and the 3H's one-off Oct contract labor) + water at $3.20/bbl.")
 L.append(f"INPUTS = {INPUTS!r}")
 L.append(f"LOE = {RT.LOE_FIX!r}")
+L.append(f"# Remaining equipment rentals: {RT.RENTAL_MONTHS} months (Dec-26 to Feb-27) at the Aug-Oct 26 JIB average, net at the WI, in month 0")
+L.append("# (the Wells 'Closing' capex-owed column carries them); fixed LOE above excludes rentals (Davis 2026-12-08).")
+L.append(f"CAPEX_OWED = {RT.RENTAL_NET(WI)!r}")
 _ds = os.path.join(H, "downside.json")
 USE_OFFSET_MATCHED = False             # Davis 2026-12-08: base = own-history fit; offset-matched case kept in downside.json
 if USE_OFFSET_MATCHED and os.path.exists(_ds):

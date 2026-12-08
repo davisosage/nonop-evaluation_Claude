@@ -40,7 +40,13 @@ JIB = {  # well: [(invoice, total_loe, swd, workover)]
     "4H": [("2026-08", 183078.88, 9217.02 + 119384.79, 0.0), ("2026-09", 163680.83, 9207.46 + 98429.60, 0.0),
            ("2026-10", 67538.56, 8228.25 + 93.00, 0.0)],
 }
-ONE_OFF = {"3H": 103077.12}   # Oct-26 contract labor & supervision on the 3H (one invoice line), left out of the recurring fixed LOE
+ONE_OFF = {"3H": 103077.12}
+# Equipment rental (I771.526), by invoice Aug / Sep / Oct 2026: early-life rentals (flowback / ESP period), already falling in Oct.
+# Davis 2026-12-08: drop them from the fixed LOE once they come off. Assumed to run RENTAL_MONTHS after the effective date
+# (Dec-26 to Feb-27) at the Aug-Oct average, charged net in month 0 (CAPEX_OWED slot), then fixed LOE without rentals.
+RENTAL = {"1H": [7468.56 + 17915.95, 496.25 + 25633.83, 7885.50], "2H": [7468.56 + 17915.95, 181.25 + 14415.63, 31326.75],
+          "3H": [7468.56 + 33377.20, 181.25 + 40218.33, 0.08 + 23351.12], "4H": [7468.56 + 33377.20, 181.25 + 40218.33, 0.08 + 23351.12]}
+RENTAL_MONTHS = 3   # Oct-26 contract labor & supervision on the 3H (one invoice line), left out of the recurring fixed LOE
 # SWD $/bbl by activity month (SWD line / Enverus water that month): 3H Aug 2.98, Sep 3.27, Oct 3.27; 4H Aug 3.22, Sep 3.27;
 # 1H Aug 3.00 -> $3.20/bbl
 SWD_PER_BBL = 3.20
@@ -74,14 +80,17 @@ def loe():
     out = {}
     for w, rows in JIB.items():
         tot = sum(r[1] for r in rows); swd = sum(r[2] for r in rows); wo = sum(r[3] for r in rows)
+        rent = sum(RENTAL[w]) / len(rows)
         fixed = (tot - swd - wo - ONE_OFF.get(w, 0.0)) / len(rows)
-        out[APIS[w]] = dict(total=tot / len(rows), swd=swd / len(rows), workover=wo / len(rows), fixed=fixed)
+        out[APIS[w]] = dict(total=tot / len(rows), swd=swd / len(rows), workover=wo / len(rows), fixed_with_rental=fixed, rental=rent,
+                            fixed=fixed - rent)
     return out
 
 
 TERMS, INFO = terms()
 LOE = loe()
-LOE_FIX = {a: round(v["fixed"], -2) for a, v in LOE.items()}
+LOE_FIX = {a: round(v["fixed"], -2) for a, v in LOE.items()}          # without rentals
+RENTAL_NET = lambda wi: {a: round(v["rental"] * RENTAL_MONTHS * wi, 2) for a, v in LOE.items()}   # remaining rentals, net, month 0
 
 if __name__ == "__main__":
     print("terms", TERMS); print("info", {k: (round(v, 4) if v else v) for k, v in INFO.items()})
