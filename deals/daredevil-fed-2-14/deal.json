@@ -1,0 +1,48 @@
+{
+ "evaluated": "2026-12-08",
+ "deal": "Daredevil Federal 2-14 PDP",
+ "type": "PDP (Working interest)",
+ "basin": "Williston (ND)",
+ "operator": "SLAWSON EXPLORATION",
+ "effective": "2026-12",
+ "model": "Daredevil Federal 2-14 Williston PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "3305310392",
+   "name": "DAREDEVIL FEDERAL 1-2-14H",
+   "zone": "MIDDLE BAKKEN"
+  },
+  {
+   "api": "3305310282",
+   "name": "DAREDEVIL FEDERAL 2-2-14H",
+   "zone": "MIDDLE BAKKEN"
+  },
+  {
+   "api": "3305310393",
+   "name": "DAREDEVIL FEDERAL 3-2-14H",
+   "zone": "MIDDLE BAKKEN"
+  },
+  {
+   "api": "3305310394",
+   "name": "DAREDEVIL FEDERAL 4-2-14H",
+   "zone": "MIDDLE BAKKEN"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 11949.0,
+ "irr": 0.20001715282424093,
+ "moic": 1.4602059508963183,
+ "pv10": 13835.882459302491,
+ "npv10": 1886.882459302491,
+ "max_for_20pct_irr": 11949.263143848659,
+ "max_price_target_irr": 11949.263143848659,
+ "net_oil_bbl": 562.3912612775439,
+ "net_gas_mcf": 744.9032802482984,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Seller: Five Points Oil & Gas, LLC (well list 53865). No asking price. Interests read as decimals from the seller's list (WI 0.073%, NRI 0.054%, lease NRI 0.74). Effective 12/1/2026, CME strip of 12/7/2026. Base = offset-matched: the own-history fits (8-12 months, heavy downtime, choke plateau) ran oil +97% / gas +37% over the 21 offsets' anchored P50 for 24 months (1.0-1.5 MMBO per well), so each stream is re-declined from its actual anchor (same b) to the offsets' P50 over the overlap (downside.py; 2H takes the other wells' average ratio, no offset check). Max for 20% IRR $11,949 (own-history fit $33,558). Gas b at the 0.01 floor (from the offsets' median shape). 1H and 2H were essentially shut in Aug/Sep-Oct 2026 (1-4 producing days); 3H/4H partial Sep-Oct: ask the seller why.",
+ "strip": "2026-12-07",
+ "own_history_fit_max": 33557.52503509891
+}
