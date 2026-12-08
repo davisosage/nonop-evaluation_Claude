@@ -46,5 +46,3 @@ MAP = {'centroid': (47.6529, -103.387), 'radius_mi': 5, 'subject': {'3305310392'
 # LOE = each well's JIB fixed LOE (3-month average, less SWD, workovers and the 3H's one-off Oct contract labor) + water at $3.20/bbl.
 INPUTS = {'odiff': -5.0, 'ogath': 0.0, 'gdiff': 1.88, 'shrink': 0.017, 'ngly': 0.0, 'nglp': 0.0, 'gp': 1.82, 'tax1': 0.0932, 'tax2': 0.0932, 'loe_mcf': 0.0, 'loe_bbl': 0.0, 'wor': 2.3, 'swd': 3.2, 'roy': 1}
 LOE = {'3305310392': 64800.0, '3305310282': 69700.0, '3305310393': 55200.0, '3305310394': 56600.0}
-# Offset-matched overrides (downside.py, 2026-12-08); delete OVERRIDES for the own-history fit.
-OVERRIDES = {'3305310392': {'o_q': 10502.5, 'o_da': 1.7432, 'g_q': 20373.9, 'g_da': 0.6397}, '3305310282': {'o_q': 8481.0, 'o_da': 2.3357, 'g_q': 16220.6, 'g_da': 0.4804}, '3305310393': {'o_q': 15063.8, 'o_da': 2.1393, 'g_q': 23862.7, 'g_da': 0.6882}, '3305310394': {'o_q': 15463.1, 'o_da': 2.8436, 'g_q': 24654.5, 'g_da': 0.8202}}

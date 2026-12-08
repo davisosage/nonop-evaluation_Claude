@@ -92,7 +92,7 @@ MAP = dict(centroid=(47.6529, -103.3870), radius_mi=5,
            offsets={a: (float(hdr[a]["shl_lat"]), float(hdr[a]["shl_lon"]), float(hdr[a]["bhl_lat"]), float(hdr[a]["bhl_lon"]), hdr[a]["operator"]) for a in OFFS},
            excluded={a: (hdr[a]["name"], "Middle Bakken", w, float(hdr[a]["shl_lat"]), float(hdr[a]["shl_lon"]), float(hdr[a]["bhl_lat"]), float(hdr[a]["bhl_lon"])) for a, w in EXCL.items()})
 L.append(f"MAP = {MAP!r}")
-# Base case = offset-matched (downside.py): the own-history fits run oil +97% over the offsets' P50 for 24 months (1.0-1.5 MMBO
+# Offset-matched case (downside.py), now a sensitivity: the own-history fits run oil +97% over the offsets' P50 for 24 months (1.0-1.5 MMBO
 # per well); each stream is re-declined from its actual anchor (same b) to the offsets' anchored P50 over the full overlap.
 # Realized terms from the seller's Slawson revenue statements (Jul-Sep 2026 production) and JIBs (Aug-Oct 2026): revenue_terms.py
 T = RT.TERMS
@@ -104,7 +104,8 @@ L.append("# LOE = each well's JIB fixed LOE (3-month average, less SWD, workover
 L.append(f"INPUTS = {INPUTS!r}")
 L.append(f"LOE = {RT.LOE_FIX!r}")
 _ds = os.path.join(H, "downside.json")
-if os.path.exists(_ds):
+USE_OFFSET_MATCHED = False             # Davis 2026-12-08: base = own-history fit; offset-matched case kept in downside.json
+if USE_OFFSET_MATCHED and os.path.exists(_ds):
     L.append("# Offset-matched overrides (downside.py, %s); delete OVERRIDES for the own-history fit." % "2026-12-08")
     L.append(f"OVERRIDES = {json.load(open(_ds))['overrides']!r}")
 open(os.path.join(H, "pdp_data.py"), "w").write("\n".join(L) + "\n")
