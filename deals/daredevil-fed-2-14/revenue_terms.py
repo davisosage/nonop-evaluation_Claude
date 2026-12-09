@@ -46,7 +46,12 @@ ONE_OFF = {"3H": 103077.12}
 # (Dec-26 to Feb-27) at the Aug-Oct average, charged net in month 0 (CAPEX_OWED slot), then fixed LOE without rentals.
 RENTAL = {"1H": [7468.56 + 17915.95, 496.25 + 25633.83, 7885.50], "2H": [7468.56 + 17915.95, 181.25 + 14415.63, 31326.75],
           "3H": [7468.56 + 33377.20, 181.25 + 40218.33, 0.08 + 23351.12], "4H": [7468.56 + 33377.20, 181.25 + 40218.33, 0.08 + 23351.12]}
-RENTAL_MONTHS = 3   # Oct-26 contract labor & supervision on the 3H (one invoice line), left out of the recurring fixed LOE
+RENTAL_MONTHS = 3
+# 1H / 2H fixed LOE (without rentals) runs ~$45K vs ~$21K on the 3H / 4H: the excess is contract labor, trucking, repairs and
+# IE&C tied to their Jul-Oct 2026 workovers (ESPs, 1H cement squeeze, 2H re-stimulation). Davis 2026-12-09: bring them down to the
+# 3H / 4H level once that work winds down. The 1H was already down to ~$36K in Oct; the 2H (~$51K in Oct) is still flowing back
+# from its re-frac. Assumed to step down with the rentals: the excess runs the same RENTAL_MONTHS (Dec-26 to Feb-27), net in month 0.
+STEP_DOWN = ("1H", "2H")   # Oct-26 contract labor & supervision on the 3H (one invoice line), left out of the recurring fixed LOE
 # SWD $/bbl by activity month (SWD line / Enverus water that month): 3H Aug 2.98, Sep 3.27, Oct 3.27; 4H Aug 3.22, Sep 3.27;
 # 1H Aug 3.00 -> $3.20/bbl
 SWD_PER_BBL = 3.20
@@ -89,8 +94,10 @@ def loe():
 
 TERMS, INFO = terms()
 LOE = loe()
-LOE_FIX = {a: round(v["fixed"], -2) for a, v in LOE.items()}          # without rentals
-RENTAL_NET = lambda wi: {a: round(v["rental"] * RENTAL_MONTHS * wi, 2) for a, v in LOE.items()}   # remaining rentals, net, month 0
+LEVEL = sum(v["fixed"] for a, v in LOE.items() if a not in {APIS[w] for w in STEP_DOWN}) / (len(APIS) - len(STEP_DOWN))
+LOE_FIX = {a: round(LEVEL if a in {APIS[w] for w in STEP_DOWN} else v["fixed"], -2) for a, v in LOE.items()}   # long-run, no rentals
+EXCESS = {a: (v["fixed"] - LEVEL if a in {APIS[w] for w in STEP_DOWN} else 0.0) for a, v in LOE.items()}
+RENTAL_NET = lambda wi: {a: round((v["rental"] + EXCESS[a]) * RENTAL_MONTHS * wi, 2) for a, v in LOE.items()}   # rentals + 1H/2H excess, net, month 0
 
 if __name__ == "__main__":
     print("terms", TERMS); print("info", {k: (round(v, 4) if v else v) for k, v in INFO.items()})

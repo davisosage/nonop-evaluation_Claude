@@ -103,8 +103,9 @@ L.append("# gas price, no NGL stream): gdiff = wet price per sales Mcf - HH; gp 
 L.append("# LOE = each well's JIB fixed LOE (3-month average, less SWD, workovers, equipment rental and the 3H's one-off Oct contract labor) + water at $3.20/bbl.")
 L.append(f"INPUTS = {INPUTS!r}")
 L.append(f"LOE = {RT.LOE_FIX!r}")
-L.append(f"# Remaining equipment rentals: {RT.RENTAL_MONTHS} months (Dec-26 to Feb-27) at the Aug-Oct 26 JIB average, net at the WI, in month 0")
-L.append("# (the Wells 'Closing' capex-owed column carries them); fixed LOE above excludes rentals (Davis 2026-12-08).")
+L.append(f"# Remaining equipment rentals and the 1H / 2H workover-period excess over the 3H / 4H level: {RT.RENTAL_MONTHS} months (Dec-26 to Feb-27)")
+L.append("# at the Aug-Oct 26 JIB average, net at the WI, in month 0 (Wells 'Closing' capex-owed column). Fixed LOE above is the long-run level:")
+L.append("# no rentals (Davis 2026-12-08), 1H / 2H at the 3H / 4H average (Davis 2026-12-09).")
 L.append(f"CAPEX_OWED = {RT.RENTAL_NET(WI)!r}")
 _ds = os.path.join(H, "downside.json")
 USE_OFFSET_MATCHED = False             # Davis 2026-12-08: base = own-history fit; offset-matched case kept in downside.json

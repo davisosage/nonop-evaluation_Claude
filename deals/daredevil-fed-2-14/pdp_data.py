@@ -45,7 +45,8 @@ MAP = {'centroid': (47.6529, -103.387), 'radius_mi': 5, 'subject': {'3305310392'
 # gas price, no NGL stream): gdiff = wet price per sales Mcf - HH; gp = processing + ONRR fees per wellhead Mcf (NRI-borne, roy = 1).
 # LOE = each well's JIB fixed LOE (3-month average, less SWD, workovers, equipment rental and the 3H's one-off Oct contract labor) + water at $3.20/bbl.
 INPUTS = {'odiff': -5.0, 'ogath': 0.0, 'gdiff': 1.88, 'shrink': 0.017, 'ngly': 0.0, 'nglp': 0.0, 'gp': 1.82, 'tax1': 0.0932, 'tax2': 0.0932, 'loe_mcf': 0.0, 'loe_bbl': 0.0, 'wor': 2.3, 'swd': 3.2, 'roy': 1}
-LOE = {'3305310392': 45000.0, '3305310282': 46000.0, '3305310393': 20300.0, '3305310394': 21700.0}
-# Remaining equipment rentals: 3 months (Dec-26 to Feb-27) at the Aug-Oct 26 JIB average, net at the WI, in month 0
-# (the Wells 'Closing' capex-owed column carries them); fixed LOE above excludes rentals (Davis 2026-12-08).
-CAPEX_OWED = {'3305310392': 43.07, '3305310282': 51.7, '3305310393': 75.84, '3305310394': 75.84}
+LOE = {'3305310392': 21000.0, '3305310282': 21000.0, '3305310393': 20300.0, '3305310394': 21700.0}
+# Remaining equipment rentals and the 1H / 2H workover-period excess over the 3H / 4H level: 3 months (Dec-26 to Feb-27)
+# at the Aug-Oct 26 JIB average, net at the WI, in month 0 (Wells 'Closing' capex-owed column). Fixed LOE above is the long-run level:
+# no rentals (Davis 2026-12-08), 1H / 2H at the 3H / 4H average (Davis 2026-12-09).
+CAPEX_OWED = {'3305310392': 95.17, '3305310282': 105.96, '3305310393': 75.84, '3305310394': 75.84}

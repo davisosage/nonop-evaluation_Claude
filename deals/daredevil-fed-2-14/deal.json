@@ -1,5 +1,5 @@
 {
- "evaluated": "2026-12-08",
+ "evaluated": "2026-12-09",
  "deal": "Daredevil Federal 2-14 PDP",
  "type": "PDP (Working interest)",
  "basin": "Williston (ND)",
@@ -29,23 +29,23 @@
   }
  ],
  "asking_price": 0.0,
- "price_used": 35985.0,
- "irr": 0.20000594377975367,
- "moic": 2.1083678825961996,
- "pv10": 46973.11679023743,
- "npv10": 10988.116790237429,
- "max_for_20pct_irr": 35985.46602020132,
- "max_price_target_irr": 35985.46602020132,
- "net_oil_bbl": 2047.3590270647633,
- "net_gas_mcf": 2517.941313873478,
+ "price_used": 38174.0,
+ "irr": 0.1999949380892374,
+ "moic": 2.2241279842966186,
+ "pv10": 50717.112581453184,
+ "npv10": 12543.112581453184,
+ "max_for_20pct_irr": 38173.5553138238,
+ "max_price_target_irr": 38173.5553138238,
+ "net_oil_bbl": 2161.793319054657,
+ "net_gas_mcf": 2745.0554547945385,
  "closing": {
   "revenue_from": null,
-  "capex_owed": 246.45000000000002,
+  "capex_owed": 352.81,
   "prior_period_net": 0.0,
-  "month0_adjustment": -246.45000000000002
+  "month0_adjustment": -352.81
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Seller: Five Points Oil & Gas, LLC (well list 53865). No asking price. Interests confirmed by the Slawson JIBs (WI 0.072503%) and statements (NRI 0.054377%); lease NRI 0.75. Effective 12/1/2026, CME strip of 12/7/2026. Base = own-history fit (Davis 12/8): oil +97% / gas +37% over the 21 offsets' anchored P50 for 24 months; offset-matched case $8,104 (downside.json). Realized terms (revenue_terms.py, statements Jul-Sep 26, back-test +0.01%): oil WTI -$5.00; gas wet at HH +$1.88/sales Mcf, shrink 1.7%, processing + ONRR $1.82/wellhead Mcf (NRI-borne); taxes 9.32%. LOE from JIBs Aug-Oct 26 without equipment rentals (Davis 12/8): fixed 1H $45.0K, 2H $46.0K, 3H $20.3K, 4H $21.7K per well per month 8/8 + SWD $3.20/bbl at WOR 2.3; rentals ($20-35K/well/month) assumed to run Dec-26 to Feb-27, $246 net in month 0. Max for 20% IRR $35,985. JIBs show 1H/2H workovers Jul-Oct 26 (ESPs, 1H cement squeeze, 2H re-stimulation ~$2.8MM gross ACP); post-workover rates unknown. 'BPO interest' cost centers: confirm any change after payout."
+ "notes": "Seller: Five Points Oil & Gas, LLC (well list 53865). No asking price. Interests confirmed by the Slawson JIBs (WI 0.072503%) and statements (NRI 0.054377%); lease NRI 0.75. Effective 12/1/2026, CME strip of 12/7/2026. Base = own-history fit (Davis 12/8): oil +97% / gas +37% over the 21 offsets' anchored P50 for 24 months; offset-matched case $13,022 (downside.json). Realized terms (revenue_terms.py, statements Jul-Sep 26, back-test +0.01%): oil WTI -$5.00; gas wet at HH +$1.88/sales Mcf, shrink 1.7%, processing + ONRR $1.82/wellhead Mcf (NRI-borne); taxes 9.32%. LOE from JIBs Aug-Oct 26: long-run fixed without equipment rentals (Davis 12/8), 1H/2H brought down to the 3H/4H average $21.0K (Davis 12/9); 3H $20.3K, 4H $21.7K per well per month 8/8 + SWD $3.20/bbl at WOR 2.3. Rentals and the 1H/2H workover-period excess (~$24-25K/month) assumed to run Dec-26 to Feb-27, $353 net in month 0. Max for 20% IRR $38,174. JIBs show 1H/2H workovers Jul-Oct 26 (ESPs, 1H cement squeeze, 2H re-stimulation ~$2.8MM gross ACP); post-workover rates unknown. 'BPO interest' cost centers: confirm any change after payout."
 }
