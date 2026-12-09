@@ -119,6 +119,8 @@ MAP = dict(centroid=(40.9297, -104.4195), radius_mi=5,
            subject={a: (h[0], h[1], h[4], h[6], h[5], h[7]) for a, h in SUBJ.items()},
            offsets={a: (h[4], h[6], h[5], h[7], "BISON OPERATING LLC") for a, h in OFFH.items()},
            excluded=EXCL)
+L.append("# Davis, 2026-12-09: price the deal at $65/bbl WTI and $3.00/MMBtu HH flat, less the check-stub differentials above.")
+L.append("PRICE_FLAT = (65.0, 3.0)")
 L.append("MAP = " + repr(MAP))
 open(os.path.join(H, "pdp_data.py"), "w").write("\n".join(L) + "\n")
 print("last month", LAST, "| missing", miss)
