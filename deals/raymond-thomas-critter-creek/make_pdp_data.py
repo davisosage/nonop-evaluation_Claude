@@ -90,7 +90,7 @@ L = ['"""Raymond W. Thomas royalty, Critter Creek 1280-acre unit (Secs 10 & 15-T
      "Offsets: Niobrara A-C / Codell, lateral midpoint within 5 mi of the unit centroid (40.9297, -104.4195), first production",
      "2015-12 to 2018-10 (older than the unit wells), lateral >= 5,000 ft, ~1,000+ lb/ft. Excluded: " +
      "; ".join(f"{v[0]} ({v[2]})" for v in EXCL.values()) + f". Missing from the production pull: {miss or 'none'}." + '"""',
-     'DEAL = dict(name="Raymond Thomas Critter Creek 10-15 Royalty PDP", basin="DJ (CO)", deal_type="Working interest", effective="2027-01",',
+     'DEAL = dict(name="Raymond Thomas Critter Creek 10-15 Royalty PDP", basin="DJ (CO)", deal_type="Working interest", effective="2026-12",',
      '            asking_price=0, operator="BISON OPERATING (BISON OIL & GAS IV)")',
      f'LAST_MONTH = "{LAST}"',
      "# api: (well, lateral_ft, first_month, oil_bbl[], gas_mcf[], zone, wi, nri, lease_nri)", "SUBJECT = {"]
