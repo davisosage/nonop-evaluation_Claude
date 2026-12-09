@@ -1,0 +1,81 @@
+{
+ "evaluated": "2026-12-09",
+ "deal": "Raymond Thomas Critter Creek 10-15 Royalty PDP",
+ "type": "PDP (Working interest)",
+ "basin": "DJ (CO)",
+ "operator": "BISON OPERATING (BISON OIL & GAS IV)",
+ "effective": "2027-01",
+ "model": "Raymond Thomas Critter Creek DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512342508",
+   "name": "CRITTER CREEK 512-1510H",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512346993",
+   "name": "CRITTER CREEK 15-5708B",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512342510",
+   "name": "CRITTER CREEK 15-5807D",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512342509",
+   "name": "CRITTER CREEK 15-5807B",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512344709",
+   "name": "CRITTER CREEK 15-5906B",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512347302",
+   "name": "CRITTER CREEK 15-6104BE",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512347895",
+   "name": "CRITTER CREEK 15-6104XBW",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512347304",
+   "name": "CRITTER CREEK 15-6203D",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512347303",
+   "name": "CRITTER CREEK 15-6302B",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512347299",
+   "name": "CRITTER CREEK 15-6302D",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512347301",
+   "name": "CRITTER CREEK 15-6401B",
+   "zone": "NIOBRARA B"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 44082.0,
+ "irr": 0.19999650733980956,
+ "moic": 1.9571661266130962,
+ "pv10": 57425.128440623426,
+ "npv10": 13343.128440623426,
+ "max_for_20pct_irr": 44081.65055504438,
+ "max_price_target_irr": 44081.65055504438,
+ "net_oil_bbl": 1176.6483860299054,
+ "net_gas_mcf": 3146.6147113019183,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": ""
+}
