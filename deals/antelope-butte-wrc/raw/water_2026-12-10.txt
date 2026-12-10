@@ -1,0 +1,3 @@
+# Enverus production dataset, pulled 2026-12-10 (query_dataset, API_UWI_Unformatted 4900949422): WaterProd_BBL by month,
+# oldest first, 2025-03 .. 2026-09 (oil, gas and ProducingDays match prod_2026-12-08.txt; no month after 2026-09 yet)
+4900949422|2025-03|3003;7607;17441;15030;6955;4671;3409;2962;2356;1244;25;539;1434;1834;2028;1602;1359;1156;1036

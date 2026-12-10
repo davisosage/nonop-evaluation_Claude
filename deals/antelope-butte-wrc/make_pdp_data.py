@@ -109,3 +109,24 @@ TERMS = dict(odiff=-1.91, ogath=0.0, gdiff=-1.09, shrink=0.256, ngly=109.9, nglp
 with open(os.path.join(H, "pdp_data.py"), "a") as fh:
     fh.write("# Realized terms from the WRC revenue statements and JIBs, Jun-Oct 2026 (make_pdp_data.py has the working)\n")
     fh.write("INPUTS = " + repr(TERMS) + "\n")
+
+# ARIES / Access export (toolkit/aries_export.py; Davis 2026-12-10, Property and Product tables). Full reported history with
+# water from raw/water_2026-12-10.txt. Severance by product from the WRC statements (Jun-Aug 2026): oil 11.20%
+# ($154,360 / $1,378,807); gas and NGL together 8.62% ($23,172 / $268,967), since ARIES carries the NGL value in the gas price.
+wat = {}
+for line in open(os.path.join(H, "raw", "water_2026-12-10.txt")):
+    if line.startswith("#") or not line.strip():
+        continue
+    a, first, s = line.strip().split("|")
+    for i, v in enumerate(s.split(";")):
+        wat.setdefault(a, {})[ym_add(first, i)] = float(v)
+HISTORY = {SUBJ_API: [(m, prod[SUBJ_API][m][0], prod[SUBJ_API][m][1], wat.get(SUBJ_API, {}).get(m), prod[SUBJ_API][m][2])
+                      for m in sorted(prod[SUBJ_API])]}
+h = HDR[SUBJ_API]
+ARIES = dict(oil_tax=0.1120, gas_tax=0.0862, seller="Five Points Oil & Gas, LLC", county="CONVERSE", state="WY",
+             reservoir="NIOBRARA A", lot="53891",
+             headers={SUBJ_API: dict(spud="2024-10-04", completion="2025-01-12", md_ft=22077.0, tvd_ft=11566.99, lat=h[7], lon=h[8],
+                                     lat_bh=h[9], lon_bh=h[10], lbs_ft=2765.07)})
+with open(os.path.join(H, "pdp_data.py"), "a") as fh:
+    fh.write("# Full reported history (month, oil, gas, water, days) and ARIES header / severance fields, for aries_export.py\n")
+    fh.write(f"HISTORY = {HISTORY!r}\nARIES = {ARIES!r}\n")
