@@ -118,11 +118,13 @@ L.append(f"# Remaining equipment rentals and the 1H / 2H workover-period excess 
 L.append("# at the Aug-Oct 26 JIB average, net at the WI, in month 0 (Wells 'Closing' capex-owed column). Fixed LOE above is the long-run level:")
 L.append("# no rentals (Davis 2026-12-08), 1H / 2H at the 3H / 4H average (Davis 2026-12-09).")
 L.append(f"CAPEX_OWED = {RT.RENTAL_NET(WI)!r}")
+sh = {r["api"]: r for r in csv.DictReader(l for l in open(os.path.join(H, "raw", "subject_headers.csv")) if not l.startswith("#"))}
 # ARIES / Access export (toolkit/aries_export.py): severance by product from the statements, and the early fixed LOE step
 ARIES = dict(oil_tax=round(RT.INFO["oil_tax"], 4), gas_tax=round(RT.INFO["gas_tax"], 4),
              loe_early={a: (RT.RENTAL_MONTHS, round(RT.LOE_FIX[a] + v["rental"] + RT.EXCESS[a], -2)) for a, v in RT.LOE.items()},
              seller="Five Points Oil & Gas, LLC", county="MCKENZIE", state="ND", reservoir="MIDDLE BAKKEN", lot="53865",
-             headers={a: dict(lat=float(hdr[a]["shl_lat"]), lon=float(hdr[a]["shl_lon"]), lat_bh=float(hdr[a]["bhl_lat"]),
+             headers={a: dict(spud=sh[a]["spud"], completion=sh[a]["completion"], md_ft=float(sh[a]["md_ft"]), tvd_ft=float(sh[a]["tvd_ft"]),
+                              lat=float(hdr[a]["shl_lat"]), lon=float(hdr[a]["shl_lon"]), lat_bh=float(hdr[a]["bhl_lat"]),
                               lon_bh=float(hdr[a]["bhl_lon"]), lbs_ft=float(hdr[a]["lbs_ft"] or 0)) for a in SUBJ})
 L.append(f"ARIES = {ARIES!r}")
 _ds = os.path.join(H, "downside.json")

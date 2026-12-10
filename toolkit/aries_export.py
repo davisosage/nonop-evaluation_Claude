@@ -4,7 +4,8 @@ per sheet) laid out like the ARIES project tables, plus the same tables as CSV f
     python3 aries_export.py ../deals/<slug> "<model.xlsx>" [out.xlsx]
 
 Sheets / tables
-  AC_PROPERTY   one row per well: PROPNUM (API-10), names, location, interests, dates, deal fields
+  AC_PROPERTY   one row per well: PROPNUM (API-10), names, location, spud / completion / first-production dates,
+                lateral length, MD / TVD, proppant, interests, deal fields
   AC_PRODUCT    monthly history (gross 8/8): PROPNUM, P_DATE, OIL, GAS, WATER, DAYS_ON
   AC_ECONOMIC   ARIES economic lines: PROPNUM, SECTION, SEQUENCE, QUALIFIER, KEYWORD, EXPRESSION
                 (2 production forecast, 4 pricing, 5 taxes, 6 expenses, 7 ownership)
@@ -30,6 +31,10 @@ YEARS = 50                 # forecast span written to ARIES (ARIES applies its o
 
 def ym(s):
     return date(int(s[:4]), int(s[5:7]), 1)
+
+
+def dt(s):
+    return date(int(s[:4]), int(s[5:7]), int(s[8:10])) if s else None
 
 
 def ym_add(s, n):
@@ -96,7 +101,9 @@ def main(deal_dir, model, out=None):
                          OPERATOR=dd.DEAL.get("operator", ""), COUNTY=AR.get("county", ""), STATE=AR.get("state", ""),
                          RESERVOIR=AR.get("reservoir", zone), MAJOR="OIL", RSV_CAT="1PDP", BASIN=dd.DEAL["basin"],
                          LATITUDE=h.get("lat"), LONGITUDE=h.get("lon"), LATITUDE_BH=h.get("lat_bh"), LONGITUDE_BH=h.get("lon_bh"),
-                         LATERAL_FT=lat_ft, PROPPANT_LB_FT=h.get("lbs_ft"), FIRST_PROD=ym(first), EFF_DATE=ym(eff),
+                         SPUD_DATE=dt(h.get("spud")), COMPLETION_DATE=dt(h.get("completion")), FIRST_PROD=ym(first),
+                         LATERAL_LENGTH_FT=lat_ft, MD_FT=h.get("md_ft"), TVD_FT=h.get("tvd_ft"), PROPPANT_LB_FT=h.get("lbs_ft"),
+                         EFF_DATE=ym(eff),
                          WI_PCT=round(wi * 100, 6), NRI_PCT=round(nri * 100, 6), LEASE_NRI_PCT=round(lnri * 100, 4),
                          DEAL=dd.DEAL["name"], SELLER=AR.get("seller", ""), LOT=AR.get("lot", ""), MODEL=os.path.basename(model)))
         rows = hist.get(api) if hist else None
@@ -167,7 +174,7 @@ def main(deal_dir, model, out=None):
             c.font = Font(bold=True); c.fill = PatternFill("solid", fgColor="DDE5F0")
         for i, c in enumerate(cols, 1):
             ws.column_dimensions[openpyxl.utils.get_column_letter(i)].width = max(10, min(40, len(c) + 2))
-            if c in ("P_DATE", "FIRST_PROD", "EFF_DATE"):
+            if c in ("P_DATE", "FIRST_PROD", "EFF_DATE", "SPUD_DATE", "COMPLETION_DATE"):
                 for row in ws.iter_rows(min_row=2, min_col=i, max_col=i):
                     row[0].number_format = "mm/dd/yyyy"
         ws.freeze_panes = "A2"
@@ -184,7 +191,7 @@ def main(deal_dir, model, out=None):
         "Access: External Data > New Data Source > From File > Excel, pick a sheet, 'First Row Contains Column Headings', and append to",
         "the matching table (or import as a new table). One sheet = one table. Dates are real dates; PROPNUM is text (API-10).",
         "",
-        "AC_PROPERTY  well master (PROPNUM = API-10). Add or rename fields to match your AC_PROPERTY layout before appending.",
+        "AC_PROPERTY  well master (PROPNUM = API-10): spud, completion and first-production dates, lateral length, MD / TVD. Add or rename fields to match your AC_PROPERTY layout before appending.",
         "AC_PRODUCT   monthly history, gross 8/8 (Enverus), oil bbl, gas Mcf (wellhead), water bbl, producing days.",
         f"AC_ECONOMIC  ARIES economic lines, qualifier {QUAL}. Sections: 2 production, 4 pricing, 5 taxes, 6 expenses, 7 ownership.",
         "             Renumber SECTION if your project uses a different section layout.",

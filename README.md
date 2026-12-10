@@ -82,7 +82,7 @@ CSVs in `deals/<slug>/aries/`. PROPNUM is the API-10. AC_ECONOMIC holds ARIES li
 (modified hyperbolic from mid effective month, secant-effective Di, 7% terminal), 4 strip sidefile + realized price
 adjustments (wet-gas premium, shrink and G&P folded into PAJ/GAS on wellhead gas), 5 severance by product, 6 fixed LOE with any
 early step, water disposal and P&A, 7 WI / NRI in percent. Optional `HISTORY` (full monthly oil / gas / water / days) and
-`ARIES` (severance by product, early LOE step, headers) in pdp_data.py fill the extra fields; `deals/daredevil-fed-2-14` is the
+`ARIES` (severance by product, early LOE step, headers incl. spud / completion dates, MD / TVD) in pdp_data.py fill the extra fields; `deals/daredevil-fed-2-14` is the
 example. Then `python3 aries_check.py ../deals/<slug>` integrates the ARIES lines and must print "ARIES lines tie to the model".
 
 ## Lateral length rule (`toolkit/lateral.py`)
