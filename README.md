@@ -74,6 +74,17 @@ cash flow is not positive (also for Minerals, since the operator plugs it); WI p
 
 `toolkit/build_pdp_template.py` rebuilds the blank template (layout lives there; re-run `write_pdp.py` for deals after a change).
 
+## ARIES / Access export (PDP deals, Dec 2026)
+
+`python3 aries_export.py ../deals/<slug> "<model.xlsx>"` writes `<Deal> ARIES Import.xlsx` (one Access-importable table per
+sheet: AC_PROPERTY, AC_PRODUCT, AC_ECONOMIC, PRICE_DECK, FORECAST_MO, ECON_TERMS, plus a README sheet) and the same tables as
+CSVs in `deals/<slug>/aries/`. PROPNUM is the API-10. AC_ECONOMIC holds ARIES lines (qualifier OM_PDP): section 2 forecast
+(modified hyperbolic from mid effective month, secant-effective Di, 7% terminal), 4 strip sidefile + realized price
+adjustments (wet-gas premium, shrink and G&P folded into PAJ/GAS on wellhead gas), 5 severance by product, 6 fixed LOE with any
+early step, water disposal and P&A, 7 WI / NRI in percent. Optional `HISTORY` (full monthly oil / gas / water / days) and
+`ARIES` (severance by product, early LOE step, headers) in pdp_data.py fill the extra fields; `deals/daredevil-fed-2-14` is the
+example. Then `python3 aries_check.py ../deals/<slug>` integrates the ARIES lines and must print "ARIES lines tie to the model".
+
 ## Lateral length rule (`toolkit/lateral.py`)
 Type curves are kept per 10,000 ft. A curve moved to another lateral keeps a linear EUR, but its early months are not
 linear: months 1-3 (Inputs C25) get a factor of linear that falls from 100% at 10,000 ft (linear band C24 = 0 ft) in a
