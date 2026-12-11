@@ -1,0 +1,41 @@
+{
+ "evaluated": "2026-12-10",
+ "deal": "Mendez Minerals Sec 18 PDP",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "CHEVRON",
+ "effective": "2026-12",
+ "model": "Mendez Minerals Sec 18 DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0500110076",
+   "name": "PRAIRIE LE 18-031HC",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0500110074",
+   "name": "PRAIRIE LE 18-039HC",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0500109941",
+   "name": "ANDERSON 18-3-11HC",
+   "zone": "CODELL"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 18611.0,
+ "irr": 0.19999775459455016,
+ "moic": 2.361037857400246,
+ "pv10": 25383.37001079592,
+ "npv10": 6772.370010795919,
+ "max_for_20pct_irr": 18610.89420785434,
+ "max_price_target_irr": 18610.89420785434,
+ "net_oil_bbl": 630.8198988592037,
+ "net_gas_mcf": 2705.5064389967392,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": ""
+}

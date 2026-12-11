@@ -1,0 +1,108 @@
+{
+ "deal": "Mendez Minerals",
+ "model_file": "Mendez Minerals Sec 18 DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-10",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "PRAIRIE 05C",
+   "api": "0500110569",
+   "lat_ft": 9971.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.0017707031,
+   "first_sales_month_index": 7,
+   "haircut": 0.25,
+   "tc_factor": 1.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "PRAIRIE 04N",
+   "api": "0500110075",
+   "lat_ft": 10063.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.0017707031,
+   "first_sales_month_index": 7,
+   "haircut": 0.1,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  }
+ ],
+ "valuation_month": "2026-12-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 32,
+  "wells": [
+   {
+    "well": "PRAIRIE 05C",
+    "lat_ft": 9971.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0014521055530519,
+    "oil_s": 1.0019402478566488
+   },
+   {
+    "well": "PRAIRIE 04N",
+    "lat_ft": 10063.0,
+    "mode": "shaped",
+    "early_x_linear": 0.99685,
+    "oil_s": 0.9957261788743076
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 34876.0,
+ "base_case": "strip, asking price",
+ "irr": 0.19999846845664337,
+ "moic": 1.5469517725638366,
+ "npv10": 6882.969351433947,
+ "payout_months": 25,
+ "max_for_20pct_irr": 34875.91585610029,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 32,
+  "low_confidence": false,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Codell",
+    "radius": "5 mi",
+    "fit_wells": 32,
+    "low_confidence": false,
+    "oil_eur_per_10k": 285203.338897,
+    "gas_eur_per_10k": 1622876.057341,
+    "oil_b": 0.525114137207138,
+    "gas_b": 0.05000000000019459,
+    "wells": 1
+   },
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 21,
+    "low_confidence": false,
+    "oil_eur_per_10k": 228938.46074200002,
+    "gas_eur_per_10k": 1939745.825838,
+    "oil_b": 0.7136970614031473,
+    "gas_b": 1.9999999999999307,
+    "wells": 1
+   }
+  ],
+  "oil_eur_per_10k": 285203.338897,
+  "gas_eur_per_10k": 1622876.057341,
+  "oil_b": 0.525114137207138,
+  "gas_b": 0.05000000000019459,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": ""
+}
