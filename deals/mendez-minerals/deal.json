@@ -6,16 +6,40 @@
  "basin": "DJ (CO)",
  "wells": [
   {
-   "name": "PRAIRIE 05C",
-   "api": "0500110569",
-   "lat_ft": 9971.0,
+   "name": "PRAIRIE 01C",
+   "api": "0500110067",
+   "lat_ft": 9635.0,
    "wi": 0.0,
    "lease_nri": 0.8,
-   "mineral_nri": 0.0017707031,
-   "first_sales_month_index": 7,
+   "mineral_nri": 0.00118046875,
+   "first_sales_month_index": 6,
    "haircut": 0.25,
    "tc_factor": 1.0,
    "zone": "Codell"
+  },
+  {
+   "name": "PRAIRIE 02N",
+   "api": "0500110079",
+   "lat_ft": 10324.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00118046875,
+   "first_sales_month_index": 6,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "PRAIRIE 03N",
+   "api": "0500110081",
+   "lat_ft": 10336.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00118046875,
+   "first_sales_month_index": 6,
+   "haircut": 0.1,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
   },
   {
    "name": "PRAIRIE 04N",
@@ -23,11 +47,35 @@
    "lat_ft": 10063.0,
    "wi": 0.0,
    "lease_nri": 0.8,
-   "mineral_nri": 0.0017707031,
-   "first_sales_month_index": 7,
-   "haircut": 0.1,
+   "mineral_nri": 0.00118046875,
+   "first_sales_month_index": 6,
+   "haircut": 0.05,
    "tc_factor": 1.0,
    "zone": "Niobrara B"
+  },
+  {
+   "name": "PRAIRIE 05C",
+   "api": "0500110569",
+   "lat_ft": 9971.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00118046875,
+   "first_sales_month_index": 6,
+   "haircut": 0.25,
+   "tc_factor": 1.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "PRAIRIE 06N",
+   "api": "0500110570",
+   "lat_ft": 9879.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00118046875,
+   "first_sales_month_index": 6,
+   "haircut": 0.1,
+   "tc_factor": 1.0,
+   "zone": "Niobrara A"
   }
  ],
  "valuation_month": "2026-12-01",
@@ -42,11 +90,25 @@
   "offsets_shaped": 32,
   "wells": [
    {
-    "well": "PRAIRIE 05C",
-    "lat_ft": 9971.0,
+    "well": "PRAIRIE 01C",
+    "lat_ft": 9635.0,
     "mode": "shaped",
-    "early_x_linear": 1.0014521055530519,
-    "oil_s": 1.0019402478566488
+    "early_x_linear": 1.0185892538833716,
+    "oil_s": 1.0246141909194841
+   },
+   {
+    "well": "PRAIRIE 02N",
+    "lat_ft": 10324.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9838,
+    "oil_s": 0.9778738918466683
+   },
+   {
+    "well": "PRAIRIE 03N",
+    "lat_ft": 10336.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9832,
+    "oil_s": 0.9767103500016849
    },
    {
     "well": "PRAIRIE 04N",
@@ -54,22 +116,36 @@
     "mode": "shaped",
     "early_x_linear": 0.99685,
     "oil_s": 0.9957261788743076
+   },
+   {
+    "well": "PRAIRIE 05C",
+    "lat_ft": 9971.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0014521055530519,
+    "oil_s": 1.0019402478566488
+   },
+   {
+    "well": "PRAIRIE 06N",
+    "lat_ft": 9879.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0060868252930228,
+    "oil_s": 1.009513582762359
    }
   ]
  },
  "net_capex": 0,
- "asking_price": 34876.0,
+ "asking_price": 73324.0,
  "base_case": "strip, asking price",
- "irr": 0.19999846845664337,
- "moic": 1.5469517725638366,
- "npv10": 6882.969351433947,
- "payout_months": 25,
- "max_for_20pct_irr": 34875.91585610029,
+ "irr": 0.19999898385592885,
+ "moic": 1.5632901490143105,
+ "npv10": 14274.854013717071,
+ "payout_months": 26,
+ "max_for_20pct_irr": 73323.88608515637,
  "summary_c7_solved_premium": null,
  "max_for_20pct_irr_units": "$",
  "type_curve": {
   "fit_wells": 32,
-  "low_confidence": false,
+  "low_confidence": true,
   "tc_multiplier": 1,
   "zones": [
    {
@@ -81,7 +157,7 @@
     "gas_eur_per_10k": 1622876.057341,
     "oil_b": 0.525114137207138,
     "gas_b": 0.05000000000019459,
-    "wells": 1
+    "wells": 2
    },
    {
     "name": "Niobrara B",
@@ -92,6 +168,28 @@
     "gas_eur_per_10k": 1939745.825838,
     "oil_b": 0.7136970614031473,
     "gas_b": 1.9999999999999307,
+    "wells": 2
+   },
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 15,
+    "low_confidence": false,
+    "oil_eur_per_10k": 226217.289644,
+    "gas_eur_per_10k": 1224543.12412,
+    "oil_b": 0.7650056398488504,
+    "gas_b": 0.5347419495970024,
+    "wells": 1
+   },
+   {
+    "name": "Niobrara A",
+    "radius": "5 mi",
+    "fit_wells": 14,
+    "low_confidence": true,
+    "oil_eur_per_10k": 294539.34795499995,
+    "gas_eur_per_10k": 2053528.8333940003,
+    "oil_b": 0.9070262592364506,
+    "gas_b": 1.9999999999999998,
     "wells": 1
    }
   ],

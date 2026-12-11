@@ -1,5 +1,7 @@
-"""Builds deal_data.py (type curves) for the Mendez Minerals new wells in Sec 18-T1S-R66W: Chevron Prairie 04N (Niobrara B)
-and Prairie 05C (Codell), both spud 2026-11-30 from the Prairie pad in Sec 20, ~10,000 ft N-S laterals across Secs 19/18.
+"""Builds deal_data.py (type curves) for the Mendez Minerals new wells: Chevron Prairie 01C / 05C (Codell), 02N / 04N (Niobrara B),
+03N (Niobrara C), 06N (Niobrara A), spud 2026-11-29 to 12-02 from the Prairie pad in Sec 20, ~2-mile N-S laterals in the 960-ac
+Codell / Niobrara unit (Order 407-3529: Secs 18 and 19, E2 and E2W2). Niobrara A has 14 wells inside 5 mi, so its 10-mile set
+(raw/prod8.json; headers added to offsets_hdr.json) is the comparison curve.
 Raw Enverus pulls in raw/ (2026-12-10): offsets_hdr.json (offset_wells 5 mi of the DSU centroid 39.958, -104.814, first
 prod 2000+), selection.json, prod*.json (production dataset: liquids, gas, ProducingDays).
 Screen (same as the DJ Tetris standard): first production 2020-01 to 2025-09 (12+ months by 2026-09), lateral >= 5,000 ft,
@@ -9,7 +11,7 @@ H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from load import load_prod
 
 LAST_MONTH = "2026-09"
-CENTROID = (39.958, -104.814)
+CENTROID = (39.958, -104.814)   # midpoint of the six Prairie laterals (Secs 19/18 E2 + E2W2 unit)
 hdr = json.load(open(os.path.join(H, "raw", "offsets_hdr.json")))
 sel = json.load(open(os.path.join(H, "raw", "selection.json")))["sel"]
 prod = load_prod()
@@ -34,21 +36,33 @@ def series(a):
 
 
 WELLS, DAYS, excluded = {}, {}, []
-zones = {"Codell": [], "Niobrara B": []}
-for key, zn in (("tc_codell", "Codell"), ("tc_niob", "Niobrara B")):
-    for a in sel[key]:
-        r = hdr[a]; fp = r["FirstProdDate"][:7]
-        if fp > "2025-09":
-            excluded.append((a, r["WellName"], zn, f"first prod {fp} (under 12 months)")); continue
-        first, o, g, d = series(a)
-        WELLS[a] = (r["WellName"], float(r["LateralLength_FT"]), first, o, g, r["ENVInterval"], float(r["DistanceMi"]),
-                    r["ENVOperator"], round(float(r["ProppantIntensity_LBSPerFT"] or 0)))
-        DAYS[a] = d
-        zones[zn].append(a)
+ZN = {"CODELL": "Codell", "NIOBRARA B": "Niobrara B", "NIOBRARA C": "Niobrara C", "NIOBRARA A": "Niobrara A"}
+zones = {z: [] for z in ZN.values()}; ten = {z: [] for z in ZN.values()}
+
+
+def ok(r):
+    return ("2020-01" <= r["FirstProdDate"][:7] and float(r["LateralLength_FT"] or 0) >= 5000
+            and float(r["ProppantIntensity_LBSPerFT"] or 0) >= 1100)
+
+
+for a, r in sorted(hdr.items(), key=lambda kv: float(kv[1]["DistanceMi"])):
+    zn = ZN.get(r["ENVInterval"]); d = float(r["DistanceMi"])
+    if not zn or not ok(r) or d > (10 if zn == "Niobrara A" else 5):
+        continue
+    fp = r["FirstProdDate"][:7]
+    if fp > "2025-09":
+        if d <= 5: excluded.append((a, r["WellName"], zn, f"first prod {fp} (under 12 months)"))
+        continue
+    first, o, g, dd = series(a)
+    WELLS[a] = (r["WellName"], float(r["LateralLength_FT"]), first, o, g, r["ENVInterval"], d, r["ENVOperator"],
+                round(float(r["ProppantIntensity_LBSPerFT"] or 0)))
+    DAYS[a] = dd
+    if d <= 5: zones[zn].append(a)
+    ten[zn].append(a)
 # screened-out wells inside 5 mi (for the map / readout)
 for a, r in hdr.items():
     iv = r["ENVInterval"]
-    if iv not in ("CODELL", "NIOBRARA B") or a in WELLS or float(r["DistanceMi"]) > 5:
+    if iv not in ZN or a in WELLS or float(r["DistanceMi"]) > 5:
         continue
     if any(e[0] == a for e in excluded):
         continue
@@ -58,7 +72,7 @@ for a, r in hdr.items():
     excluded.append((a, r["WellName"], iv.title(), why))
 
 for zn, z in zones.items():
-    print(zn, len(z), "wells;", sum(1 for a in z if len(WELLS[a][3]) >= 24), "with 24+ months")
+    print(zn, len(z), "wells (5 mi);", len(ten[zn]), "(10 mi);", sum(1 for a in z if len(WELLS[a][3]) >= 24), "with 24+ months")
 L = ['"""Enverus monthly production (gross 8/8) and ProducingDays, pulled 2026-12-10 via the Enverus connector (production dataset).',
      "Mendez Minerals new wells, Sec 18-T1S-R66W (Chevron Prairie 04N Niobrara B, Prairie 05C Codell; DSU Secs 19/18).",
      f"DSU centroid {CENTROID} (midpoint of the two new laterals). Offsets: horizontal Codell / Niobrara B, lateral midpoint within",
@@ -68,12 +82,16 @@ L = ['"""Enverus monthly production (gross 8/8) and ProducingDays, pulled 2026-1
 for a, w in WELLS.items():
     L.append(f'"{a}": {w!r},')
 L += ["}", f'LAST_MONTH = "{LAST_MONTH}"', "ENV_EUR = {}",
-      "ZONES = {" + ", ".join(f'"{zn}": dict(radius="5 mi", note="", fit={z!r}, fit_10mi=[])' for zn, z in zones.items()) + "}",
+      "ZONES = {" + ", ".join(f'"{zn}": dict(radius="5 mi", note="", fit={z!r}, fit_10mi={(ten[zn] if len(z) < 15 else [])!r})' for zn, z in zones.items()) + "}",
       "FIT_SET = ZONES['Codell']['fit']",
       "DAYS = {" + ", ".join(f'"{a}": {d}' for a, d in DAYS.items()) + "}"]
 _c = lambda r: (float(r["Latitude"]), float(r["Longitude"]), float(r["Latitude_BH"]), float(r["Longitude_BH"]))
-deal = {"0500110569": ("PRAIRIE 05C", "Codell", 39.94464, -104.80493, 39.971848, -104.813655),
-        "0500110075": ("PRAIRIE 04N", "Niobrara B", 39.94464, -104.805037, 39.971841, -104.815177)}
+deal = {"0500110067": ("PRAIRIE 01C", "Codell", 39.94450512, -104.8051226, 39.971814, -104.821526),
+        "0500110079": ("PRAIRIE 02N", "Niobrara B", 39.94464, -104.805144, 39.97182, -104.819935),
+        "0500110081": ("PRAIRIE 03N", "Niobrara C", 39.94464, -104.80509, 39.971833, -104.816814),
+        "0500110075": ("PRAIRIE 04N", "Niobrara B", 39.94464, -104.805037, 39.971841, -104.815177),
+        "0500110569": ("PRAIRIE 05C", "Codell", 39.94464, -104.80493, 39.971848, -104.813655),
+        "0500110570": ("PRAIRIE 06N", "Niobrara A", 39.94464, -104.804876, 39.971856, -104.812044)}
 MAP = dict(centroid=CENTROID, radius_mi=5, subject=deal,
            offsets={a: (*_c(hdr[a]), hdr[a]["ENVOperator"]) for a in WELLS},
            excluded={e[0]: (e[1], e[2], e[3], *_c(hdr[e[0]])) for e in excluded})
