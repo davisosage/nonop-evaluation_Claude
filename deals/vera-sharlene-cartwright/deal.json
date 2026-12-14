@@ -1,0 +1,187 @@
+{
+ "deal": "Vera Sharlene",
+ "model_file": "Vera Sharlene Cartwright DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-14",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "CARTWRIGHT 5-61 24-1-5",
+   "api": "0512353238",
+   "lat_ft": 15545.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 7.423e-05,
+   "first_sales_month_index": -6,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "CARTWRIGHT 5-61 24-1-6",
+   "api": "0512353239",
+   "lat_ft": 15609.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 7.423e-05,
+   "first_sales_month_index": -6,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "CARTWRIGHT 5-61 24-1-7",
+   "api": "0512353240",
+   "lat_ft": 15700.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 7.423e-05,
+   "first_sales_month_index": -6,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "CARTWRIGHT 5-61 24-1-8",
+   "api": "0512353241",
+   "lat_ft": 16054.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 7.423e-05,
+   "first_sales_month_index": -6,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "CARTWRIGHT 5-61 24-1-9",
+   "api": "0512353242",
+   "lat_ft": 15338.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 7.423e-05,
+   "first_sales_month_index": -6,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "CARTWRIGHT 5-61 24-1-10",
+   "api": "0512353243",
+   "lat_ft": 15706.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 7.423e-05,
+   "first_sales_month_index": -6,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  }
+ ],
+ "valuation_month": "2027-01-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 15000.0,
+  "offsets_shaped": 20,
+  "wells": [
+   {
+    "well": "CARTWRIGHT 5-61 24-1-5",
+    "lat_ft": 15545.0,
+    "mode": "shaped",
+    "early_x_linear": 0.741825,
+    "oil_s": 0.6437967585928065
+   },
+   {
+    "well": "CARTWRIGHT 5-61 24-1-6",
+    "lat_ft": 15609.0,
+    "mode": "shaped",
+    "early_x_linear": 0.740865,
+    "oil_s": 0.6674117743917642
+   },
+   {
+    "well": "CARTWRIGHT 5-61 24-1-7",
+    "lat_ft": 15700.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7395,
+    "oil_s": 0.640994126100836
+   },
+   {
+    "well": "CARTWRIGHT 5-61 24-1-8",
+    "lat_ft": 16054.0,
+    "mode": "shaped",
+    "early_x_linear": 0.73419,
+    "oil_s": 0.6596932402465107
+   },
+   {
+    "well": "CARTWRIGHT 5-61 24-1-9",
+    "lat_ft": 15338.0,
+    "mode": "shaped",
+    "early_x_linear": 0.74493,
+    "oil_s": 0.6475479976314833
+   },
+   {
+    "well": "CARTWRIGHT 5-61 24-1-10",
+    "lat_ft": 15706.0,
+    "mode": "shaped",
+    "early_x_linear": 0.73941,
+    "oil_s": 0.6657166989023073
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 7822.0,
+ "base_case": "strip, asking price",
+ "irr": 0.20000561615551393,
+ "moic": 1.9050267896118134,
+ "npv10": 1866.0623405042559,
+ "payout_months": 49,
+ "max_for_20pct_irr": 7822.074832338262,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 22,
+  "low_confidence": false,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 22,
+    "low_confidence": false,
+    "oil_eur_per_10k": 319255.365316,
+    "gas_eur_per_10k": 723591.5303659999,
+    "oil_b": 0.8644989597596962,
+    "gas_b": 0.05000000000015519,
+    "wells": 3
+   },
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 15,
+    "low_confidence": false,
+    "oil_eur_per_10k": 319698.97285799996,
+    "gas_eur_per_10k": 691057.6871939999,
+    "oil_b": 1.0299942691087294,
+    "gas_b": 0.05000000000001162,
+    "wells": 3
+   }
+  ],
+  "oil_eur_per_10k": 319255.365316,
+  "gas_eur_per_10k": 723591.5303659999,
+  "oil_b": 0.8644989597596962,
+  "gas_b": 0.05000000000015519,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Osage 2979 CO package. RI 0.00007423 from Bison stubs (6 paid wells). 3 months history: run as type-curve wells from Jul-26.",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "package": "osage-2979-co-minerals",
+ "effective": "2027-01"
+}

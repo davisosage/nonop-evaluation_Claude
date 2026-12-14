@@ -1,0 +1,197 @@
+                                                                                                                                                                                EnergyLink Revenue Statement
+ Owner                                                                                  Operator                                                                                    Check
+
+ 0008130021                                                                             CHEVRON U.S.A. INC.                                                                         Check Number                                               E000119872
+ OSAGE OIL & GAS LLC                                                                    ON BEHALF OF THE FOLLOWING ENTITIES: Chevron U.S.A. Inc.;                                   Check Amount                                                    120.60
+ 2142 LOWELL BLVD                                                                       Chevron Midcontinent, L.P.; Noble Energy, Inc.; PDC Energy, Inc.;
+                                                                                                                                                                                    Check Date                                       September 28, 2026
+ DENVER, CO 80211                                                                       PDC Permian, Inc. and Union Oil Company of California
+                                                                                        Attn: Royalty Disbursements
+                                                                                        P.O. Box 4791
+                                                                                        Houston, TX 77210-4791
+                                                                                        1-866-212-1212 Monday through Friday
+
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3357789 | Generated: Friday, September 25, 2026 9:52 PM
+
+                                                                                                                                      Property                                                                            Owner
+
+ Sales Date       Interest           Tax or                Owner        Distribution       BTU             Volume             Price               Value          Taxes and       Amount after      Volume        Value          Taxes and      Amount after
+                    Type          Deduct Code             Interest        Interest                                                                               Deductions       Taxes and                                     Deductions      Taxes and
+                                                                                                                                                                                  Deductions                                                    Deductions
+ 030801-00003                               WHITNEY 02N -16N, State: CO, County: WELD
+ OIL
+   Jul 26           RI               CNCO                0.00003134      0.00003134                           (158.58)                            17,268.83            35.29        17,304.12           0.00             0.51          0.00            0.51
+   Jul 26           RI                MKT                0.00003134      0.00003134                              0.00                                     0.00         20.65            20.65           0.00             0.00          0.00            0.00
+   Jul 26           RI                SCO1               0.00003134      0.00003134                              0.00                                     0.00          0.00             0.00           0.00             0.00         (0.01)          (0.01)
+   Jul 26           RI                TRP                0.00003134      0.00003134                              0.00                                     0.00    (40,774.43)      (40,774.43)          0.00             0.00          0.00            0.00
+  Aug 26            RI               CNCO                0.00003134      0.00003134                         31,414.38            81.93      2,573,816.66           (3,716.86)    2,570,099.80           0.98         80.62            (0.13)          80.49
+  Aug 26            RI                MKT                0.00003134      0.00003134                              0.00                                     0.00     (4,084.22)       (4,084.22)          0.00             0.00          0.00            0.00
+  Aug 26            RI                SCO1               0.00003134      0.00003134                              0.00                                     0.00          0.00             0.00           0.00             0.00         (0.81)          (0.81)
+  Aug 26            RI                TRP                0.00003134      0.00003134                              0.00                                     0.00    (95,887.13)      (95,887.13)          0.00             0.00          0.00            0.00
+                                                                                                      Total Property                                                                                                 81.13            (0.95)          80.18
+
+ 030801-00004                               WHITNEY 02N -16N, State: CO, County: WELD
+ GAS
+  Nov 24            RI                O06                0.00000000      0.00000000                              0.00                                     0.00          0.00             0.00           0.00             0.00          0.32            0.32
+  Nov 24            RI               CNCO                0.00003134      0.00003134                              0.00                             80,205.90          (119.15)       80,086.75           0.00             2.53         (0.04)           2.49
+  Nov 24            RI                SCO1               0.00003134      0.00003134                              0.00                                     0.00          0.00             0.00           0.00             0.00         (0.02)          (0.02)
+  Nov 24            RI                TRP                0.00003134      0.00003134                              0.00                                     0.00       (771.66)         (771.66)          0.00             0.00         (0.04)          (0.04)
+  Jan 25            RI                O06                0.00000000      0.00000000                              0.00                                     0.00          0.00             0.00           0.00             0.00          1.39            1.39
+  Jan 25            RI               CNCO                0.00003134      0.00003134                             (2.00)                           382,396.05          (572.09)      381,823.96           0.00         11.96            (0.02)          11.94
+  Jan 25            RI                SCO1               0.00003134      0.00003134                              0.00                                     0.00          0.00             0.00           0.00             0.00         (0.12)          (0.12)
+  Jan 25            RI                TRP                0.00003134      0.00003134                              0.00                                     0.00       (953.95)         (953.95)          0.00             0.00         (0.01)          (0.01)
+  Feb 25            RI                O06                0.00000000      0.00000000                              0.00                                     0.00          0.00             0.00           0.00             0.00          0.92            0.92
+  Feb 25            RI               CNCO                0.00003134      0.00003134                             (3.00)                           271,761.91          (407.62)      271,354.29           0.00             8.48         (0.05)           8.43
+  Feb 25            RI                SCO1               0.00003134      0.00003134                              0.00                                     0.00          0.00             0.00           0.00             0.00         (0.08)          (0.08)
+  Aug 25            RI                O06                0.00000000      0.00000000                              0.00                                     0.00          0.00             0.00           0.00             0.00          0.28            0.28
+  Aug 25            RI               CNCO                0.00003134      0.00003134                              0.00                            140,024.45          (210.01)      139,814.44           0.00             4.47         (0.02)           4.45
+  Aug 25            RI                SCO1               0.00003134      0.00003134                              0.00                                     0.00          0.00             0.00           0.00             0.00         (0.04)          (0.04)
+  Aug 25            RI                TRP                0.00003134      0.00003134                              0.00                                     0.00         (0.12)           (0.12)          0.00             0.00          0.00            0.00
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                                Generated on Friday, September 25, 2026 9:52 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                 Document Id: 3357789
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                                 Page 1 of 3
+Check Number               E000119872                              Owner   0008130021 OSAGE OIL & GAS LLC                                                       Operator CHEVRON U.S.A. INC.
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3357789 | Generated: Friday, September 25, 2026 9:52 PM
+
+                                                                                                                                     Property                                                                         Owner
+
+ Sales Date     Interest            Tax or               Owner        Distribution       BTU             Volume             Price                Value          Taxes and      Amount after    Volume        Value          Taxes and      Amount after
+                  Type           Deduct Code            Interest        Interest                                                                                Deductions      Taxes and                                   Deductions      Taxes and
+                                                                                                                                                                                Deductions                                                  Deductions
+  Sep 25           RI                O06               0.00000000      0.00000000                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.19            0.19
+  Sep 25           RI               CNCO               0.00003134      0.00003134                              (1.00)                           107,965.90          (162.02)     107,803.88         0.00             3.42          0.00            3.42
+  Sep 25           RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00         (0.03)          (0.03)
+   Jul 26          RI               CNCO               0.00003134      0.00003134                        179,206.00                 2.26        404,222.83          (604.88)     403,617.95         5.62         12.61             0.00           12.61
+   Jul 26          RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00         (0.13)          (0.13)
+   Jul 26          RI                TRP               0.00003134      0.00003134                               0.00                                     0.00       (979.06)        (979.06)        0.00             0.00          0.00            0.00
+ PLANT PRODUCTS
+  Nov 24           RI               CNCO               0.00003134      0.00003134                               0.00                             96,548.75           498.28       97,047.03         0.00             3.08          0.00            3.08
+  Nov 24           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00     (3,976.57)      (3,976.57)        0.00             0.00         (5.71)          (5.71)
+  Nov 24           RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.03            0.03
+  Nov 24           RI                O06               0.00000000      0.00000000                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.02            0.02
+  Nov 24           RI               CNCO               0.00003134      0.00003134                               0.00                             31,961.64           176.58       32,138.22         0.00             1.10          0.01            1.11
+  Nov 24           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00       (550.37)        (550.37)        0.00             0.00         (0.96)          (0.96)
+  Jan 25           RI               CNCO               0.00003134      0.00003134                              (0.02)                           251,689.09         1,246.23      252,935.32         0.00             7.90          0.01            7.91
+  Jan 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00     (9,103.52)      (9,103.52)        0.00             0.00        (15.52)         (15.52)
+  Jan 25           RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.12            0.12
+  Jan 25           RI               CNCO               0.00003134      0.00003134                               0.00                             77,458.16           413.46       77,871.62         0.00             2.63          0.00            2.63
+  Jan 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00     (1,454.80)      (1,454.80)        0.00             0.00         (2.83)          (2.83)
+  Feb 25           RI               CNCO               0.00003134      0.00003134                               0.01                            174,329.94           883.99      175,213.93         0.00             5.47          0.02            5.49
+  Feb 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00         (0.04)          (0.04)        0.00             0.00        (10.37)         (10.37)
+  Feb 25           RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.08            0.08
+  Feb 25           RI               CNCO               0.00003134      0.00003134                              (0.01)                            44,412.99           242.91       44,655.90         0.00             1.38          0.00            1.38
+  Feb 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00         (0.06)          (0.06)        0.00             0.00         (1.61)          (1.61)
+  Aug 25           RI               CNCO               0.00003134      0.00003134                               0.06                             89,626.60           461.28       90,087.88         0.00             2.68          0.00            2.68
+  Aug 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00         (0.02)          (0.02)        0.00             0.00         (7.08)          (7.08)
+  Aug 25           RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.05            0.05
+  Aug 25           RI                O06               0.00000000      0.00000000                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.01            0.01
+  Aug 25           RI               CNCO               0.00003134      0.00003134                               0.09                             37,564.15           211.15       37,775.30         0.00             1.13          0.00            1.13
+  Aug 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00         (0.04)          (0.04)        0.00             0.00         (0.92)          (0.92)
+  Sep 25           RI                O06               0.00000000      0.00000000                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.06            0.06
+  Sep 25           RI               CNCO               0.00003134      0.00003134                               0.01                             86,771.89           402.32       87,174.21         0.00             4.36          0.00            4.36
+  Sep 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00          0.10            0.10         0.00             0.00         (3.32)          (3.32)
+  Sep 25           RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.02            0.02
+  Sep 25           RI                O06               0.00000000      0.00000000                               0.00                                     0.00          0.00            0.00         0.00             0.00          0.03            0.03
+  Sep 25           RI               CNCO               0.00003134      0.00003134                              (0.11)                            30,311.87           161.85       30,473.72         0.00             1.00          0.00            1.00
+  Sep 25           RI                PRO               0.00003134      0.00003134                               0.00                                     0.00         (0.02)          (0.02)        0.00             0.00         (0.49)          (0.49)
+  Sep 25           RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00         (0.01)          (0.01)
+   Jul 26          RI               CNCO               0.00003134      0.00003134                        802,260.99                 0.39        312,744.58          (297.70)     312,446.88        25.14         10.33             0.00           10.33
+   Jul 26          RI                PRO               0.00003134      0.00003134                               0.00                                     0.00   (173,299.07)    (173,299.07)        0.00             0.00         (2.64)          (2.64)
+   Jul 26          RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00         (0.06)          (0.06)
+   Jul 26          RI               CNCO               0.00003134      0.00003134                        104,098.50                 1.60        166,211.86          (215.68)     165,996.18         3.26             4.94          0.00            4.94
+   Jul 26          RI                PRO               0.00003134      0.00003134                               0.00                                     0.00    (22,421.78)     (22,421.78)        0.00             0.00         (0.44)          (0.44)
+   Jul 26          RI               SCO1               0.00003134      0.00003134                               0.00                                     0.00          0.00            0.00         0.00             0.00         (0.05)          (0.05)
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                            Generated on Friday, September 25, 2026 9:52 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                             Document Id: 3357789
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                             Page 2 of 3
+Check Number                 E000119872                            Owner   0008130021 OSAGE OIL & GAS LLC                                                 Operator CHEVRON U.S.A. INC.
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3357789 | Generated: Friday, September 25, 2026 9:52 PM
+
+                                                                                                                                    Property                                                                 Owner
+
+ Sales Date       Interest           Tax or              Owner        Distribution       BTU             Volume             Price              Value     Taxes and    Amount after     Volume        Value       Taxes and      Amount after
+                    Type          Deduct Code           Interest        Interest                                                                         Deductions    Taxes and                                 Deductions      Taxes and
+                                                                                                                                                                       Deductions                                                Deductions
+                                                                                                     Total Property                                                                                      89.47        (49.05)          40.42
+
+
+                                                              Owner Gross Value             Owner Deductions                         Owner Taxes        Non Revenue Deductions              Owner Net Value
+                                       Check Total                         170.60                        (48.72)                               (1.28)                                               120.60
+                                      Year to Date                         997.20                       (126.04)                               (5.77)                                               865.39
+
+
+
+                                                                                                                   Legend
+Interest Types
+                  RI - ROYALTY INTEREST
+Tax Codes
+              CNCO - CONSERVATION TAX                                                            SCO1 - COLORADO SEVERANCE WITHHOLDING
+Deduction Codes
+                 MKT - MARKETING                                                                  O06 - INTEREST PAID                                                            PRO - PROCESSING
+                 TRP - TRANSPORTATION
+
+
+
+
+                                                                                                                       Glossary
+                                  Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                  Production Date - Month when the product type is produced or delivered
+                                  Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                  Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                  BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                  Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                  Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                  Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                  Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                  Price - Product price as reported by the operator
+                                  Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                  Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                  Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                  Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                  Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                    Generated on Friday, September 25, 2026 9:52 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                     Document Id: 3357789
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                     Page 3 of 3
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 3357789 | Generated: Friday, September 25, 2026 9:52 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                     Generated on Friday, September 25, 2026 9:52 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                   3357789
+

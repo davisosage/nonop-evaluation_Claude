@@ -1,0 +1,103 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Calleja - Chevron Whitney 02N-16N",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "CHEVRON",
+ "effective": "2027-01",
+ "model": "Calleja Whitney DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512352180",
+   "name": "WHITNEY 05N",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352179",
+   "name": "WHITNEY 04N",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352181",
+   "name": "WHITNEY 06N",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352178",
+   "name": "WHITNEY 03N",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352182",
+   "name": "WHITNEY 07N",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352177",
+   "name": "WHITNEY 02N",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352184",
+   "name": "WHITNEY 09N",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352183",
+   "name": "WHITNEY 08C",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352185",
+   "name": "WHITNEY 10N",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352186",
+   "name": "WHITNEY 11N",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352187",
+   "name": "WHITNEY 12N",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352188",
+   "name": "WHITNEY 13N",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352189",
+   "name": "WHITNEY 14N",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352190",
+   "name": "WHITNEY 15N",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352191",
+   "name": "WHITNEY 16N",
+   "zone": "NIOBRARA C"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 1865.0,
+ "irr": 0.20007201519820406,
+ "moic": 2.465197346754868,
+ "pv10": 2539.1472994509536,
+ "npv10": 674.1472994509536,
+ "max_for_20pct_irr": 1865.3309477021091,
+ "max_price_target_irr": 1865.3309477021091,
+ "net_oil_bbl": 49.7224224326926,
+ "net_gas_mcf": 479.7428724799789,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Osage 2979 CO package. RI 0.00003134 from Chevron stubs; stub-calibrated pricing.",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "package": "osage-2979-co-minerals"
+}

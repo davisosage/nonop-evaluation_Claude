@@ -1,0 +1,274 @@
+{
+ "deal": "Kacha",
+ "model_file": "Kacha Mojack AB27 DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-14",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "MOJACK AB27-615 + AB27-678",
+   "api": "0512353105 / 53113",
+   "lat_ft": 10164.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 0.000108398438,
+   "first_sales_month_index": 3,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOJACK AB27-622 + AB27-685",
+   "api": "0512353117 / 53115",
+   "lat_ft": 10211.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 0.000108398438,
+   "first_sales_month_index": 3,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "MOJACK AB27-627",
+   "api": "0512353127",
+   "lat_ft": 10068.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOJACK AB27-635",
+   "api": "0512353110",
+   "lat_ft": 10295.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOJACK AB27-641",
+   "api": "0512353109",
+   "lat_ft": 10130.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOJACK AB27-646",
+   "api": "0512353116",
+   "lat_ft": 10218.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "MOJACK AB27-654",
+   "api": "0512353123",
+   "lat_ft": 10262.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOJACK AB27-659",
+   "api": "0512353119",
+   "lat_ft": 10245.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "MOJACK AB27-665",
+   "api": "0512353125",
+   "lat_ft": 10253.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOJACK AB27-673",
+   "api": "0512353128",
+   "lat_ft": 10238.0,
+   "wi": 0.0,
+   "lease_nri": 0.8125,
+   "mineral_nri": 5.4199219e-05,
+   "first_sales_month_index": 3,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara A"
+  }
+ ],
+ "valuation_month": "2027-01-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 27,
+  "wells": [
+   {
+    "well": "MOJACK AB27-615 + AB27-678",
+    "lat_ft": 10164.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9918,
+    "oil_s": 0.9879755745977747
+   },
+   {
+    "well": "MOJACK AB27-622 + AB27-685",
+    "lat_ft": 10211.0,
+    "mode": "shaped",
+    "early_x_linear": 0.98945,
+    "oil_s": 0.9853438995020749
+   },
+   {
+    "well": "MOJACK AB27-627",
+    "lat_ft": 10068.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9966,
+    "oil_s": 0.9950226357464877
+   },
+   {
+    "well": "MOJACK AB27-635",
+    "lat_ft": 10295.0,
+    "mode": "shaped",
+    "early_x_linear": 0.98525,
+    "oil_s": 0.9783597126786779
+   },
+   {
+    "well": "MOJACK AB27-641",
+    "lat_ft": 10130.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9935,
+    "oil_s": 0.9904723312393229
+   },
+   {
+    "well": "MOJACK AB27-646",
+    "lat_ft": 10218.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9891,
+    "oil_s": 0.9848560347391674
+   },
+   {
+    "well": "MOJACK AB27-654",
+    "lat_ft": 10262.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9869,
+    "oil_s": 0.980780515726463
+   },
+   {
+    "well": "MOJACK AB27-659",
+    "lat_ft": 10245.0,
+    "mode": "shaped",
+    "early_x_linear": 0.98775,
+    "oil_s": 0.9829738413588638
+   },
+   {
+    "well": "MOJACK AB27-665",
+    "lat_ft": 10253.0,
+    "mode": "shaped",
+    "early_x_linear": 0.98735,
+    "oil_s": 0.9814409998464256
+   },
+   {
+    "well": "MOJACK AB27-673",
+    "lat_ft": 10238.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9881,
+    "oil_s": 0.9828704369576997
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 10827.0,
+ "base_case": "strip, asking price",
+ "irr": 0.19999727569303194,
+ "moic": 1.8638290509060107,
+ "npv10": 2687.669457236773,
+ "payout_months": 37,
+ "max_for_20pct_irr": 10826.94703012936,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 27,
+  "low_confidence": false,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 27,
+    "low_confidence": false,
+    "oil_eur_per_10k": 439218.66174499993,
+    "gas_eur_per_10k": 2713588.050077,
+    "oil_b": 0.960914161088296,
+    "gas_b": 0.05000000000000122,
+    "wells": 6
+   },
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 25,
+    "low_confidence": false,
+    "oil_eur_per_10k": 352604.11923400004,
+    "gas_eur_per_10k": 3024803.105333,
+    "oil_b": 0.8614772587136489,
+    "gas_b": 1.61740575103367,
+    "wells": 3
+   },
+   {
+    "name": "Niobrara A",
+    "radius": "10 mi",
+    "fit_wells": 24,
+    "low_confidence": false,
+    "oil_eur_per_10k": 229643.01666999998,
+    "gas_eur_per_10k": 1649074.629721,
+    "oil_b": 0.9137296322658894,
+    "gas_b": 1.3758802044666425,
+    "wells": 1
+   }
+  ],
+  "oil_eur_per_10k": 439218.66174499993,
+  "gas_eur_per_10k": 2713588.050077,
+  "oil_b": 0.960914161088296,
+  "gas_b": 0.05000000000000122,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Osage 2979 CO package. 0.37 NMA / 1,280 ac x 18.75%. First prod 4/1/27 (Davis). 12 wells on 10 rows (615+678, 622+685 doubled).",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "package": "osage-2979-co-minerals",
+ "effective": "2027-01"
+}

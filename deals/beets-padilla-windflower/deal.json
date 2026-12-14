@@ -1,0 +1,266 @@
+{
+ "deal": "Beets & Padilla",
+ "model_file": "Beets Padilla Windflower South DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-14",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "WINDFLOWER SOUTH 1 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara A"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 2 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 3 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 4 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 5 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara A"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 6 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 7 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 8 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "WINDFLOWER SOUTH 9 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8200000000000001,
+   "mineral_nri": 0.000111267281,
+   "first_sales_month_index": 18,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  }
+ ],
+ "valuation_month": "2027-01-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 15000.0,
+  "offsets_shaped": 26,
+  "wells": [
+   {
+    "well": "WINDFLOWER SOUTH 1 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6542630779392528
+   },
+   {
+    "well": "WINDFLOWER SOUTH 2 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6513100596604657
+   },
+   {
+    "well": "WINDFLOWER SOUTH 3 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6542435311887744
+   },
+   {
+    "well": "WINDFLOWER SOUTH 4 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6805340157745269
+   },
+   {
+    "well": "WINDFLOWER SOUTH 5 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6542630779392528
+   },
+   {
+    "well": "WINDFLOWER SOUTH 6 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6805340157745269
+   },
+   {
+    "well": "WINDFLOWER SOUTH 7 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6513100596604657
+   },
+   {
+    "well": "WINDFLOWER SOUTH 8 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6542435311887744
+   },
+   {
+    "well": "WINDFLOWER SOUTH 9 (assumed)",
+    "lat_ft": 15000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.75,
+    "oil_s": 0.6805340157745269
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 8460.0,
+ "base_case": "strip, asking price",
+ "irr": 0.2000143995547845,
+ "moic": 2.416887246409231,
+ "npv10": 3485.379492603302,
+ "payout_months": 24,
+ "max_for_20pct_irr": 8460.362211360429,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 26,
+  "low_confidence": true,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 26,
+    "low_confidence": false,
+    "oil_eur_per_10k": 226171.11562700002,
+    "gas_eur_per_10k": 569084.83918,
+    "oil_b": 0.8972831456659015,
+    "gas_b": 0.09804345215021744,
+    "wells": 2
+   },
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 22,
+    "low_confidence": false,
+    "oil_eur_per_10k": 190546.471977,
+    "gas_eur_per_10k": 423301.91762399994,
+    "oil_b": 0.7897044407970425,
+    "gas_b": 0.07037361028351641,
+    "wells": 3
+   },
+   {
+    "name": "Codell",
+    "radius": "5 mi",
+    "fit_wells": 19,
+    "low_confidence": false,
+    "oil_eur_per_10k": 209977.435694,
+    "gas_eur_per_10k": 520874.178741,
+    "oil_b": 1.0164188473645055,
+    "gas_b": 0.797365813460804,
+    "wells": 2
+   },
+   {
+    "name": "Niobrara A",
+    "radius": "5 mi",
+    "fit_wells": 11,
+    "low_confidence": true,
+    "oil_eur_per_10k": 182446.304378,
+    "gas_eur_per_10k": 640983.580301,
+    "oil_b": 1.049988839351837,
+    "gas_b": 0.8693747449851545,
+    "wells": 2
+   }
+  ],
+  "oil_eur_per_10k": 226171.11562700002,
+  "gas_eur_per_10k": 569084.83918,
+  "oil_b": 0.8972831456659015,
+  "gas_b": 0.09804345215021744,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Osage 2979 CO package. 1.186851 NMA / 1,920 ac x 18%. First prod 7/1/28 (Davis). Well zones/laterals assumed (not in Enverus).",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "package": "osage-2979-co-minerals",
+ "effective": "2027-01"
+}

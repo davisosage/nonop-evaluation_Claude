@@ -1,0 +1,260 @@
+                                                                                                                                                                       EnergyLink Revenue Statement
+ Owner                                                                                  Operator                                                                             Check
+
+ 8786                                                                                   BISON IV PROPERTIES COLORADO LLC                                                     Check Number                                                   221983
+ OSAGE OIL & GAS LLC                                                                    518 17TH ST, SUITE 1800                                                              Check Amount                                                   944.55
+ 2655 S COLUMBINE ST                                                                    SUITE 300
+                                                                                                                                                                             Check Date                                            October 29, 2026
+ DENVER, CO 80210                                                                       DENVER, CO 80202
+                                                                                        720-644-6997                                                                         Check Type                                                      Check
+
+
+
+
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4144617 | Generated: Tuesday, October 27, 2026 8:09 PM
+
+
+                                                                                                                                         Property Values                                                      Owner Share
+                                                                                                 Production                                                                              Owner       Distribution
+                                       Type                                                                             BTU        Volume            Price              Value                                            Volume               Value
+                                                                                                      Date                                                                              Interest         Interest
+
+
+ Property:            COO01588                                             CARTWRIGHT 5-61 24-1-5, State: CO, County: WELD
+
+ GAS
+                                       ROYALTY INTEREST                                               Aug 26                     10,890.00                2.51     27,280.61         0.00007423      0.00007423             0.81              2.03
+                                          AD VALOREM TAX                                              Aug 26                                                        (1,364.03)       0.00007423      0.00007423                               (0.10)
+                                          CONSERVATION TAX                                            Aug 26                                                           (40.92)       0.00007423      0.00007423                               0.00
+                                          SEVERANCE TAX                                               Aug 26                                                          (272.81)       0.00007423      0.00007423                               (0.02)
+                                                                                                                                                                                                       Total GAS            0.81               1.91
+ OIL
+                                       ROYALTY INTEREST                                               Aug 26                     20,007.62            82.09      1,642,480.78        0.00007423      0.00007423             1.49            121.92
+                                          AD VALOREM TAX                                              Aug 26                                                       (82,124.04)       0.00007423      0.00007423                               (6.10)
+                                          CONSERVATION TAX                                            Aug 26                                                        (2,463.72)       0.00007423      0.00007423                               (0.18)
+                                          SEVERANCE TAX                                               Aug 26                                                       (16,424.81)       0.00007423      0.00007423                               (1.22)
+                                                                                                                                                                                                        Total OIL           1.49            114.42
+ PLANT PRODUCTS
+                                       ROYALTY INTEREST                                               Aug 26                     59,601.79                0.56     33,538.48         0.00007423      0.00007423             4.42              2.49
+                                          AD VALOREM TAX                                              Aug 26                                                        (1,676.92)       0.00007423      0.00007423                               (0.12)
+                                          CONSERVATION TAX                                            Aug 26                                                           (50.31)       0.00007423      0.00007423                               0.00
+                                          SEVERANCE TAX                                               Aug 26                                                          (335.38)       0.00007423      0.00007423                               (0.02)
+                                                                                                                                                                                      Total PLANT PRODUCTS                  4.42               2.35
+                                                                                                                                                                                                   Total Property                           118.68
+
+
+ Property:            COO01589                                             CARTWRIGHT 5-61 24-1-6, State: CO, County: WELD
+
+ GAS
+                                       ROYALTY INTEREST                                               Aug 26                     13,332.00                2.51     33,399.35         0.00007423      0.00007423             0.99              2.48
+                                          AD VALOREM TAX                                              Aug 26                                                        (1,669.97)       0.00007423      0.00007423                               (0.12)
+                                          CONSERVATION TAX                                            Aug 26                                                           (50.10)       0.00007423      0.00007423                               0.00
+                                          SEVERANCE TAX                                               Aug 26                                                          (333.99)       0.00007423      0.00007423                               (0.02)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                             Generated on Tuesday, October 27, 2026 8:09 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                             Document Id: 4144617
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                             Page 1 of 4
+       Check Number       221983                                  Owner     8786 OSAGE OIL & GAS LLC                                                             Operator BISON IV PROPERTIES COLORADO LLC
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4144617 | Generated: Tuesday, October 27, 2026 8:09 PM
+
+                                                                                                                                         Property Values                                                      Owner Share
+                                                                                                 Production                                                                              Owner       Distribution
+                                       Type                                                                             BTU        Volume            Price                  Value                                        Volume             Value
+                                                                                                      Date                                                                              Interest         Interest
+                                                                                                                                                                                                       Total GAS            0.99             2.34
+ OIL
+                                       ROYALTY INTEREST                                               Aug 26                     25,037.56            82.09          2,055,402.90    0.00007423      0.00007423             1.86          152.57
+                                          AD VALOREM TAX                                              Aug 26                                                         (102,770.15)    0.00007423      0.00007423                             (7.63)
+                                          CONSERVATION TAX                                            Aug 26                                                            (3,083.10)   0.00007423      0.00007423                             (0.23)
+                                          SEVERANCE TAX                                               Aug 26                                                           (20,554.03)   0.00007423      0.00007423                             (1.53)
+                                                                                                                                                                                                        Total OIL           1.86          143.18
+ PLANT PRODUCTS
+                                       ROYALTY INTEREST                                               Aug 26                     72,969.82                0.56         41,060.79     0.00007423      0.00007423             5.42            3.05
+                                          AD VALOREM TAX                                              Aug 26                                                            (2,053.04)   0.00007423      0.00007423                             (0.15)
+                                          CONSERVATION TAX                                            Aug 26                                                               (61.59)   0.00007423      0.00007423                             0.00
+                                          SEVERANCE TAX                                               Aug 26                                                              (410.61)   0.00007423      0.00007423                             (0.03)
+                                                                                                                                                                                      Total PLANT PRODUCTS                  5.42             2.87
+                                                                                                                                                                                                   Total Property                         148.39
+
+
+ Property:            COO01590                                             CARTWRIGHT 5-61 24-1-7, State: CO, County: WELD
+
+ GAS
+                                       ROYALTY INTEREST                                               Aug 26                     15,842.00                2.51         39,686.26     0.00007423      0.00007423             1.18            2.95
+                                          AD VALOREM TAX                                              Aug 26                                                            (1,984.31)   0.00007423      0.00007423                             (0.15)
+                                          CONSERVATION TAX                                            Aug 26                                                               (59.53)   0.00007423      0.00007423                             0.00
+                                          SEVERANCE TAX                                               Aug 26                                                              (396.86)   0.00007423      0.00007423                             (0.03)
+                                                                                                                                                                                                       Total GAS            1.18             2.77
+ OIL
+                                       ROYALTY INTEREST                                               Aug 26                     25,815.07            82.09          2,119,230.74    0.00007423      0.00007423             1.92          157.31
+                                          AD VALOREM TAX                                              Aug 26                                                         (105,961.54)    0.00007423      0.00007423                             (7.87)
+                                          CONSERVATION TAX                                            Aug 26                                                            (3,178.85)   0.00007423      0.00007423                             (0.24)
+                                          SEVERANCE TAX                                               Aug 26                                                           (21,192.31)   0.00007423      0.00007423                             (1.57)
+                                                                                                                                                                                                        Total OIL           1.92          147.63
+ PLANT PRODUCTS
+                                       ROYALTY INTEREST                                               Aug 26                     86,705.24                0.56         48,789.84     0.00007423      0.00007423             6.44            3.62
+                                          AD VALOREM TAX                                              Aug 26                                                            (2,439.49)   0.00007423      0.00007423                             (0.18)
+                                          CONSERVATION TAX                                            Aug 26                                                               (73.18)   0.00007423      0.00007423                             (0.01)
+                                          SEVERANCE TAX                                               Aug 26                                                              (487.90)   0.00007423      0.00007423                             (0.04)
+                                                                                                                                                                                      Total PLANT PRODUCTS                  6.44             3.39
+                                                                                                                                                                                                   Total Property                         153.79
+
+
+ Property:            COO01591                                             CARTWRIGHT 5-61 24-1-8, State: CO, County: WELD
+
+ GAS
+                                       ROYALTY INTEREST                                               Aug 26                     29,105.00                2.51         72,912.72     0.00007423      0.00007423             2.16            5.41
+                                          AD VALOREM TAX                                              Aug 26                                                            (3,645.64)   0.00007423      0.00007423                             (0.27)
+                                          CONSERVATION TAX                                            Aug 26                                                              (109.37)   0.00007423      0.00007423                             (0.01)
+                                          SEVERANCE TAX                                               Aug 26                                                              (729.13)   0.00007423      0.00007423                             (0.05)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                             Generated on Tuesday, October 27, 2026 8:09 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                             Document Id: 4144617
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                             Page 2 of 4
+       Check Number       221983                                  Owner     8786 OSAGE OIL & GAS LLC                                                             Operator BISON IV PROPERTIES COLORADO LLC
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4144617 | Generated: Tuesday, October 27, 2026 8:09 PM
+
+                                                                                                                                         Property Values                                                      Owner Share
+                                                                                                 Production                                                                              Owner       Distribution
+                                       Type                                                                             BTU        Volume            Price                  Value                                        Volume             Value
+                                                                                                      Date                                                                              Interest         Interest
+                                                                                                                                                                                                       Total GAS             2.16            5.08
+ OIL
+                                       ROYALTY INTEREST                                               Aug 26                     33,244.62            82.09          2,729,142.91    0.00007423      0.00007423              2.47         202.58
+                                          AD VALOREM TAX                                              Aug 26                                                         (136,457.15)    0.00007423      0.00007423                           (10.13)
+                                          CONSERVATION TAX                                            Aug 26                                                            (4,093.71)   0.00007423      0.00007423                             (0.30)
+                                          SEVERANCE TAX                                               Aug 26                                                           (27,291.43)   0.00007423      0.00007423                             (2.03)
+                                                                                                                                                                                                        Total OIL            2.47         190.12
+ PLANT PRODUCTS
+                                       ROYALTY INTEREST                                               Aug 26                    159,297.33                0.56         89,638.08     0.00007423      0.00007423             11.82           6.65
+                                          AD VALOREM TAX                                              Aug 26                                                            (4,481.90)   0.00007423      0.00007423                             (0.33)
+                                          CONSERVATION TAX                                            Aug 26                                                              (134.46)   0.00007423      0.00007423                             (0.01)
+                                          SEVERANCE TAX                                               Aug 26                                                              (896.38)   0.00007423      0.00007423                             (0.07)
+                                                                                                                                                                                      Total PLANT PRODUCTS                  11.82            6.24
+                                                                                                                                                                                                   Total Property                         201.44
+
+
+ Property:            COO01592                                             CARTWRIGHT 5-61 24-1-9, State: CO, County: WELD
+
+ GAS
+                                       ROYALTY INTEREST                                               Aug 26                     35,889.00                2.51         89,908.36     0.00007423      0.00007423              2.66           6.67
+                                          AD VALOREM TAX                                              Aug 26                                                            (4,495.42)   0.00007423      0.00007423                             (0.33)
+                                          CONSERVATION TAX                                            Aug 26                                                              (134.86)   0.00007423      0.00007423                             (0.01)
+                                          SEVERANCE TAX                                               Aug 26                                                              (899.08)   0.00007423      0.00007423                             (0.07)
+                                                                                                                                                                                                       Total GAS             2.66            6.26
+ OIL
+                                       ROYALTY INTEREST                                               Aug 26                     28,524.98            82.09          2,341,694.41    0.00007423      0.00007423              2.12         173.82
+                                          AD VALOREM TAX                                              Aug 26                                                          (117,084.72)   0.00007423      0.00007423                             (8.69)
+                                          CONSERVATION TAX                                            Aug 26                                                            (3,512.54)   0.00007423      0.00007423                             (0.26)
+                                          SEVERANCE TAX                                               Aug 26                                                           (23,416.94)   0.00007423      0.00007423                             (1.74)
+                                                                                                                                                                                                        Total OIL            2.12         163.13
+ PLANT PRODUCTS
+                                       ROYALTY INTEREST                                               Aug 26                    196,428.85                0.56        110,532.33     0.00007423      0.00007423             14.58           8.20
+                                          AD VALOREM TAX                                              Aug 26                                                            (5,526.62)   0.00007423      0.00007423                             (0.41)
+                                          CONSERVATION TAX                                            Aug 26                                                              (165.80)   0.00007423      0.00007423                             (0.01)
+                                          SEVERANCE TAX                                               Aug 26                                                            (1,105.32)   0.00007423      0.00007423                             (0.08)
+                                                                                                                                                                                      Total PLANT PRODUCTS                  14.58            7.70
+                                                                                                                                                                                                   Total Property                         177.09
+
+
+ Property:            COO01593                                             CARTWRIGHT 5-61 24-1-10, State: CO, County: WELD
+
+ GAS
+                                       ROYALTY INTEREST                                               Aug 26                     17,446.00                2.51         43,704.90     0.00007423      0.00007423              1.30           3.24
+                                          AD VALOREM TAX                                              Aug 26                                                            (2,185.25)   0.00007423      0.00007423                             (0.16)
+                                          CONSERVATION TAX                                            Aug 26                                                               (65.56)   0.00007423      0.00007423                             0.00
+                                          SEVERANCE TAX                                               Aug 26                                                              (437.05)   0.00007423      0.00007423                             (0.03)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                             Generated on Tuesday, October 27, 2026 8:09 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                             Document Id: 4144617
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                             Page 3 of 4
+       Check Number       221983                                  Owner     8786 OSAGE OIL & GAS LLC                                                             Operator BISON IV PROPERTIES COLORADO LLC
+       CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+       Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4144617 | Generated: Tuesday, October 27, 2026 8:09 PM
+
+                                                                                                                                         Property Values                                                      Owner Share
+                                                                                                 Production                                                                              Owner       Distribution
+                                       Type                                                                             BTU         Volume             Price                Value                                        Volume             Value
+                                                                                                      Date                                                                              Interest         Interest
+                                                                                                                                                                                                       Total GAS            1.30             3.05
+ OIL
+                                       ROYALTY INTEREST                                               Aug 26                     24,194.05             82.09         1,986,156.33    0.00007423      0.00007423             1.80          147.43
+                                          AD VALOREM TAX                                              Aug 26                                                           (99,307.82)   0.00007423      0.00007423                             (7.37)
+                                          CONSERVATION TAX                                            Aug 26                                                            (2,979.23)   0.00007423      0.00007423                             (0.22)
+                                          SEVERANCE TAX                                               Aug 26                                                           (19,861.56)   0.00007423      0.00007423                             (1.47)
+                                                                                                                                                                                                        Total OIL           1.80          138.37
+ PLANT PRODUCTS
+                                       ROYALTY INTEREST                                               Aug 26                     95,485.05                0.56         53,730.32     0.00007423      0.00007423             7.09            3.99
+                                          AD VALOREM TAX                                              Aug 26                                                            (2,686.52)   0.00007423      0.00007423                             (0.20)
+                                          CONSERVATION TAX                                            Aug 26                                                               (80.60)   0.00007423      0.00007423                             (0.01)
+                                          SEVERANCE TAX                                               Aug 26                                                              (537.30)   0.00007423      0.00007423                             (0.04)
+                                                                                                                                                                                      Total PLANT PRODUCTS                  7.09             3.74
+                                                                                                                                                                                                   Total Property                         145.16
+
+
+
+                                                               Owner Gross Value                Owner Deductions                      Owner Taxes           Non Revenue Deductions                 Owner Net Value
+                                        Check Total                       1,006.41                                                           (61.86)                                                         944.55
+                                       Year to Date                       1,443.87                             0.00                          (88.81)                                                       1,355.06
+
+
+
+
+                                                                                                                         Glossary
+                                   Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                   Production Date - Month when the product type is produced or delivered
+                                   Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                   Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                   BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                   Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                   Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                   Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                   Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                   Price - Product price as reported by the operator
+                                   Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                   Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                   Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                   Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                   Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                             Generated on Tuesday, October 27, 2026 8:09 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                             Document Id: 4144617
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs                                                                                                                                                             Page 4 of 4
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: aac6f970-dae1-4045-94a9-6fed8e02e9b4 | Document Id: 4144617 | Generated: Tuesday, October 27, 2026 8:09 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                     Generated on Tuesday, October 27, 2026 8:09 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                  4144617
+

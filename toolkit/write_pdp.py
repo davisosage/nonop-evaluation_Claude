@@ -65,6 +65,9 @@ def main(deal_dir, out):
     if getattr(dd, "PRICE_FLAT", None):          # deal priced on a flat deck (WTI, HH) instead of the strip (strip.py)
         import strip
         strip.apply_wb(wb, flat=dd.PRICE_FLAT)
+    elif getattr(dd, "PRICE_DECK", None):        # deal priced on a deck file (prices/deck_<trade date>_<name>.csv, e.g. strip with WTI held at $70)
+        import strip
+        strip.apply_wb(wb, path=os.path.join(ROOT, dd.PRICE_DECK))
     ws = wb["Inputs"]
     setup = dict(name=DEAL.get("name", os.path.basename(deal_dir)), operator=DEAL.get("operator", ""), dtype=DEAL.get("deal_type", "Working interest"),
                  basin=DEAL.get("basin", "DJ (CO)"), eff=d(DEAL["effective"]), price=float(DEAL.get("asking_price", 0) or 0))

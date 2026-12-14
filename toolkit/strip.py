@@ -14,13 +14,20 @@ Deck convention (kept from the original template): the strip month by month thro
 held flat at that last calendar year's average. Months before the first listed contract (the current month) use the first
 contract.
 """
-import csv, datetime as dt, glob, os, sys
+import csv, datetime as dt, glob, os, re, sys
 import openpyxl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+LABEL = {}          # deck files (prices/deck_<trade date>_<name>.csv) carry a "# DECK: <label>" line used in the notes
+
+
 def read(path):
+    LABEL.clear()
+    for ln in open(path):
+        if ln.startswith("# DECK:"):
+            LABEL["deck"] = ln[7:].strip()
     rows = [r for r in csv.reader(open(path)) if r and not r[0].startswith("#")]
     hdr = [h.strip().lower() for h in rows[0]]
     out = {}
@@ -28,7 +35,7 @@ def read(path):
         v = dict(zip(hdr, r))
         if v.get("wti") and v.get("hh"):
             out[v["month"][:7]] = (float(v["wti"]), float(v["hh"]))
-    trade = os.path.basename(path).replace("strip_", "").replace(".csv", "")
+    trade = re.search(r"\d{4}-\d{2}-\d{2}", os.path.basename(path)).group(0)
     return trade, out
 
 
@@ -68,6 +75,8 @@ def deck(strip, trade):
 
 def note(trade, last_y, flat):
     d = dt.date.fromisoformat(trade)
+    if LABEL.get("deck"):
+        return LABEL["deck"] + f" Held flat after Dec {last_y} (WTI ${flat[0]:.2f}, HH ${flat[1]:.3f}). Flat decks follow the Summary dropdown."
     return (f"NYMEX settlement strip, {d.strftime('%b')} {d.day}, {d.year} (CME Group; prices/strip_{trade}.csv), month by month "
             f"through Dec {last_y}, then held flat at the {last_y} average (WTI ${flat[0]:.2f}, HH ${flat[1]:.3f}). Months before the "
             f"first listed contract use it. Flat decks follow the Summary dropdown.")
@@ -75,6 +84,8 @@ def note(trade, last_y, flat):
 
 def short_note(trade, last_y):
     d = dt.date.fromisoformat(trade)
+    if LABEL.get("deck"):
+        return LABEL["deck"].split(";")[0]
     return f"NYMEX settlement strip, {d.strftime('%b')} {d.day}, {d.year}, held flat at the {last_y} average after {last_y}"
 
 

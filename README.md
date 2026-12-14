@@ -135,6 +135,10 @@ ALL, the SETTLE column for every contract month. Save them as `prices/strip_<tra
 `write_model.py` (it aligns row 0 to the valuation month, Inputs C37), and on both templates. `build_pdp_template.py` loads
 the newest strip itself; `write_pdp.py` takes the PDP template's. Deck: the strip through December of the trade year + 4,
 then flat at that year's average. Record the strip date in deal.json (`strip`).
+Decks Davis asks for on top of the strip (e.g. WTI held at $70 once the strip reaches $70) go in `prices/deck_<trade date>_<name>.csv`
+with a `# DECK: <label>` line: `strip.py <model> prices/deck_...csv` (Non-Op) or `PRICE_DECK = "prices/deck_...csv"` in pdp_data.py (PDP).
+Wells already producing at the valuation month (first sales before Inputs C37) run on the Non-Op template from their producing
+month at month 0 (engine.py treats them as on; set the CF tabs' row-6 Producing flag the same way, see deals/vera-sharlene-cartwright).
 
 ## Combining deals into one package
 `deals/platform-53883/combine.py` is the pattern: it re-runs each deal's model under every price deck with no price, takes

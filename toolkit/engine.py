@@ -118,9 +118,10 @@ def well_cf(oil_tc, gas_tc, w, p, strip, zones=None):
     M = p.get("minerals", False)
     nri = w["mnri"] if M else w["wi"] * w["lease_nri"]
     capex_net = w["wi"] * (w["drill"] + w["compl"] + w["fac"])
-    cf = np.zeros(n); T_prev = 0
+    cf = np.zeros(n)
     shift = p.get("delay", 0)
     first_m, compl_m = w["first_m"] + shift, w["compl_m"] + shift
+    T_prev = 1 if first_m < 0 else 0     # a well already producing at month 0 (first sales before the valuation month) is on
     for m in range(n):
         D = m - first_m + 1 if m >= first_m else 0
         if 1 <= D <= p["life"]:

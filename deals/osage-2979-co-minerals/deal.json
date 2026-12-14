@@ -1,0 +1,24 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Osage 2979 CO minerals package (6 deals)",
+ "type": "Package (Minerals: PDP + DUC + permitted)",
+ "basin": "DJ (CO)",
+ "operator": "Oxy / Chevron / Bison",
+ "model": "Osage 2979 CO Minerals Package Model.xlsx",
+ "components": [
+  "durdy-magnolia-35",
+  "kacha-mojack-ab27",
+  "beets-padilla-windflower",
+  "vera-sharlene-cartwright",
+  "valin-clover-29",
+  "calleja-whitney"
+ ],
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "price_deck": "NYMEX strip 12/11/26, WTI held at $70 once reached (Dec-27 on), HH strip (Davis 12/14)",
+ "effective": "2027-01",
+ "max_for_20pct_irr": 31339,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": ""
+}

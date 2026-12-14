@@ -1,0 +1,83 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Valin - Oxy Clover 29",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "OCCIDENTAL",
+ "effective": "2027-01",
+ "model": "Valin Clover 29 DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512352650",
+   "name": "CLOVER 29-10HZ",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352648",
+   "name": "CLOVER 29-11HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352655",
+   "name": "CLOVER 29-12HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352646",
+   "name": "CLOVER 29-9HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352649",
+   "name": "CLOVER 29-8HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352653",
+   "name": "CLOVER 29-7HZ",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352654",
+   "name": "CLOVER 29-6HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352644",
+   "name": "CLOVER 29-5HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352652",
+   "name": "CLOVER 29-4HZ",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352651",
+   "name": "CLOVER 29-2HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352645",
+   "name": "CLOVER 29-1HZ",
+   "zone": "NIOBRARA B"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 138.0,
+ "irr": 0.19905751509673353,
+ "moic": 2.5463706274649724,
+ "pv10": 188.4056866938827,
+ "npv10": 50.4056866938827,
+ "max_for_20pct_irr": 137.67706954991263,
+ "max_price_target_irr": 137.67706954991263,
+ "net_oil_bbl": 2.708899693321078,
+ "net_gas_mcf": 75.60943881261012,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Osage 2979 CO package. 0.02755 NMA / 1,600 ac x 12.5%; not yet in pay.",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "package": "osage-2979-co-minerals"
+}
