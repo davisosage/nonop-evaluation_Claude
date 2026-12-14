@@ -14,7 +14,7 @@
    "mineral_nri": 0.0,
    "first_sales_month_index": 7,
    "haircut": 0.025,
-   "tc_factor": 1.0,
+   "tc_factor": 0.85,
    "zone": "Niobrara B"
   },
   {
@@ -26,7 +26,7 @@
    "mineral_nri": 0.0,
    "first_sales_month_index": 7,
    "haircut": 0.0,
-   "tc_factor": 1.0,
+   "tc_factor": 0.85,
    "zone": "Niobrara B"
   },
   {
@@ -38,7 +38,7 @@
    "mineral_nri": 0.0,
    "first_sales_month_index": 7,
    "haircut": 0.0,
-   "tc_factor": 1.0,
+   "tc_factor": 0.85,
    "zone": "Niobrara B"
   },
   {
@@ -50,7 +50,7 @@
    "mineral_nri": 0.0,
    "first_sales_month_index": 7,
    "haircut": 0.05,
-   "tc_factor": 1.0,
+   "tc_factor": 0.85,
    "zone": "Niobrara A"
   },
   {
@@ -62,7 +62,7 @@
    "mineral_nri": 0.0,
    "first_sales_month_index": 7,
    "haircut": 0.075,
-   "tc_factor": 1.0,
+   "tc_factor": 0.85,
    "zone": "Niobrara A"
   },
   {
@@ -74,7 +74,7 @@
    "mineral_nri": 0.0,
    "first_sales_month_index": 7,
    "haircut": 0.0,
-   "tc_factor": 1.0,
+   "tc_factor": 0.85,
    "zone": "Frontier"
   },
   {
@@ -86,7 +86,7 @@
    "mineral_nri": 0.0,
    "first_sales_month_index": 7,
    "haircut": 0.0,
-   "tc_factor": 1.0,
+   "tc_factor": 0.85,
    "zone": "Frontier"
   }
  ],
@@ -106,61 +106,61 @@
     "lat_ft": 21300.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.29424313491725534
+    "oil_s": 0.46206114787055
    },
    {
     "well": "DENALI 0124-02H",
     "lat_ft": 21166.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.29424313491725534
+    "oil_s": 0.46206114787055
    },
    {
     "well": "DENALI 0124-03H",
     "lat_ft": 21107.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.29424313491725534
+    "oil_s": 0.46206114787055
    },
    {
     "well": "DENALI 0124-04H",
     "lat_ft": 21122.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.1732154446073613
+    "oil_s": 0.4154958753262527
    },
    {
     "well": "DENALI 0124-05H",
     "lat_ft": 21212.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.1732154446073613
+    "oil_s": 0.4154958753262527
    },
    {
     "well": "ARCHES 0409-17H",
     "lat_ft": 20365.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.45833262451303886
+    "oil_s": 0.5067376305223283
    },
    {
     "well": "ARCHES 0409-18H",
     "lat_ft": 20214.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.45833262451303886
+    "oil_s": 0.5067376305223283
    }
   ]
  },
  "net_capex": 151163.76401881507,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.5704034722039162,
- "moic": 4.006779308018385,
- "npv10": 228366.77411217662,
- "payout_months": 18,
- "max_for_20pct_irr": 1.0152027772106642,
- "summary_c7_solved_premium": 1.0152027772106642,
+ "irr": 0.36375142524067194,
+ "moic": 3.2437139290568013,
+ "npv10": 152983.6137929066,
+ "payout_months": 27,
+ "max_for_20pct_irr": 0.6322820829427556,
+ "summary_c7_solved_premium": 0.6322820829427556,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 43,
@@ -172,10 +172,10 @@
     "radius": "10 mi",
     "fit_wells": 43,
     "low_confidence": false,
-    "oil_eur_per_10k": 586546.1945809999,
-    "gas_eur_per_10k": 2517213.824289,
-    "oil_b": 1.7298570994969578,
-    "gas_b": 1.999999999999997,
+    "oil_eur_per_10k": 566070.951765,
+    "gas_eur_per_10k": 2486517.7379840002,
+    "oil_b": 1.0,
+    "gas_b": 1.0,
     "wells": 3
    },
    {
@@ -183,10 +183,10 @@
     "radius": "10 mi",
     "fit_wells": 21,
     "low_confidence": false,
-    "oil_eur_per_10k": 830490.758531,
-    "gas_eur_per_10k": 3292348.844953,
-    "oil_b": 1.9999999999999998,
-    "gas_b": 1.9999999999999998,
+    "oil_eur_per_10k": 790206.078675,
+    "gas_eur_per_10k": 3168113.1559890006,
+    "oil_b": 1.0,
+    "gas_b": 1.0,
     "wells": 2
    },
    {
@@ -194,23 +194,23 @@
     "radius": "10 mi",
     "fit_wells": 32,
     "low_confidence": false,
-    "oil_eur_per_10k": 353834.149934,
-    "gas_eur_per_10k": 3382909.866094,
-    "oil_b": 1.206556291446032,
-    "gas_b": 1.5975773299115286,
+    "oil_eur_per_10k": 349680.068105,
+    "gas_eur_per_10k": 3335126.916324,
+    "oil_b": 1.0,
+    "gas_b": 1.0,
     "wells": 2
    }
   ],
-  "oil_eur_per_10k": 586546.1945809999,
-  "gas_eur_per_10k": 2517213.824289,
-  "oil_b": 1.7298570994969578,
-  "gas_b": 1.999999999999997,
+  "oil_eur_per_10k": 566070.951765,
+  "gas_eur_per_10k": 2486517.7379840002,
+  "oil_b": 1.0,
+  "gas_b": 1.0,
   "ten_mile_wells": null
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "MEG Fund I LLC participation (not a purchase): 0.184499% WI / 0.161437% NRI (87.5% lease NRI), decimals tie to the CapEx workbook ($151,163.76 net). EOG Denali 0223-01H, 0124-02H/03H (Nio B) and 0124-04H/05H (Nio A), $13.25MM each; Arches 0409-17H/18H (Frontier-Turner), $7.83MM each; all ~4-mile (20,214-21,300 ft). Elections due Jan 7 2027 (pooling ~Jan 12). Dates assumed: Feb-27 drill, Jun-27 complete, Jul-27 first sales. Strip Dec 11 2026 (latest posted). Participation (0% premium): 84% IRR, 4.8x, NPV10 $258k, payout 13 mo; 20% IRR still at TC 50% or TC 60% + cost +20%. Headroom: max premium for 20% IRR 102% of net capex. Pricing/deducts from MEG Fund I's EOG statement (Glacier wells, May-Sep 26, OCR sample; statement/revenue_terms.md): oil -3.50 no oil transport, residue -0.70, shrink 21%, NGL 92 bbl/MMcf at 35% WTI, G&P $1.42, taxes 11.8%. Curves 10-mile fit sets fitted at 20,000 ft: Nio B 43 wells (oil b 1.73, gas b 2.0 cap), Nio A 21 (oil and gas b 2.0 cap), Frontier/Turner 32 (oil b 1.21, gas 1.60); tails run above offsets' P50 after ~month 20 (Nio A) / 50 (Nio B). EOG Glacier Nio A wells inside the DSU (first sales May-26) declined faster than the Nio A curve (month 5 ~35-40% below). Haircuts: Denali 01H 2.5% (Glacier 04H), 04H 5%, 05H 7.5% (Katara 1018-1918H).",
+ "notes": "MEG Fund I LLC participation (not a purchase): 0.184499% WI / 0.161437% NRI (87.5% lease NRI), decimals tie to the CapEx workbook ($151,163.76 net). EOG Denali 0223-01H, 0124-02H/03H (Nio B) and 0124-04H/05H (Nio A), $13.25MM each; Arches 0409-17H/18H (Frontier-Turner), $7.83MM each; all ~4-mile (20,214-21,300 ft). Elections due Jan 7 2027 (pooling ~Jan 12). Dates assumed: Feb-27 drill, Jun-27 complete, Jul-27 first sales. Strip Dec 11 2026 (latest posted). CONSERVATIVE CURVES (Davis, Dec 14): b pinned at 1.0 for oil and gas in all zones (fitted 1.2-2.0, three streams at the 2.0 cap) and a 0.85 well factor on every 4-mile well (EUR 85% of linear). Participation (0% premium): 51.5% IRR, 3.9x, NPV10 $183k, payout 21 mo; 20% IRR holds to TC ~62%, or TC 70% with cost +20% (18%). Max premium for 20% IRR 63%. First run (fitted b, factor 1.0): 84% IRR at 0% premium. Pricing/deducts from MEG Fund I's EOG statement (Glacier wells, May-Sep 26, OCR sample; statement/revenue_terms.md): oil -3.50 no oil transport, residue -0.70, shrink 21%, NGL 92 bbl/MMcf at 35% WTI, G&P $1.42, taxes 11.8%. 10-mile fit sets fitted at 20,000 ft: Nio B 43 wells, Nio A 21, Frontier/Turner 32. Oil EUR per well: Nio B ~1.02 MMBO, Nio A ~1.42, Frontier ~0.60. Haircuts: Denali 01H 2.5% (Glacier 04H), 04H 5%, 05H 7.5% (Katara 1018-1918H).",
  "operator": "EOG Resources",
  "strip": "2026-12-11"
 }

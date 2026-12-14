@@ -112,6 +112,9 @@ with open(os.path.join(HERE, "deal_data.py"), "w") as f:
     f.write(f"LAST_MONTH = {LAST_MONTH!r}\nENV_EUR = {{}}   # Enverus EUR fields return blank on this subscription; guardrail off\n\n")
     f.write("MODEL_LATERAL = 20000   # 4-mile deal wells (20,214-21,300 ft permits): curves fitted at 20,000 ft (Davis's 3-mile+ rule)\n")
     f.write("DIRECT_BAND = 2500\n\n")
+    f.write("# Conservative curves (Davis, Dec 14 2026): b pinned at 1.0 for oil and gas in every zone (fitted b ran 1.2-2.0, three of six\n"
+            "# streams at the 2.0 cap, tails above the offsets' P50 and steeper early declines on EOG's Glacier Nio A wells); qi / De refitted\n")
+    f.write("OIL_B = 1.0\nGAS_B = 1.0\n\n")
     f.write(f"ZONES = {ZONES!r}\n\n")
     f.write(f"DAYS = {DAYS!r}\n\nMAP = {MAP!r}\n")
 open(os.path.join(HERE, "make_deal_data.log"), "w").write("\n".join(log) + "\n")

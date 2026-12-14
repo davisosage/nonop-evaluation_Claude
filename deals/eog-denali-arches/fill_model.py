@@ -38,6 +38,9 @@ WELLS = [
     ("ARCHES 0409-18H", "49-009-50424", 20214, "Frontier", "335468", ARC, 0.0, "no parent: nearest Frontier is WRC Bald Mountain 1FH ~1.8 mi west"),
 ]
 GROSS = sum(sum(w[5]) for w in WELLS)
+# Conservative case (Davis, Dec 14 2026): EUR at 85% of linear for every 4-mile well (Wells R). Enverus lateral calibration
+# (toolkit/lateral.py) has 3-mile wells at 0.88-0.90 of 2-mile per-foot output at 36 months; 0.85 extends that to 4 miles.
+TC_FACTOR = 0.85
 NETCAPEX = GROSS * WI
 DECK = "NYMEX settlement strip, Dec 11, 2026 (CME Group; latest settlement posted when read 2026-12-14), held flat at the 2030 average after 2030"
 TIMING = ("ASSUMPTION (no dates given): elections due Jan 7 2027 (pooling hearing Jan 12); drilling Feb-27, completion Jun-27, "
@@ -69,12 +72,13 @@ for k, (nm, api, lat, zone, afe, (dr, cp, fa), hc, hnote) in enumerate(WELLS):
     note = (f"{zone} (Enverus permit {'FRONTIER (EOG: Frontier-Turner)' if zone == 'Frontier' else zone.upper()}), Enverus permit lateral "
             f"{lat:,} ft, 4-mile N-S lateral. EOG AFE {afe} (12/01/2026) gross ${dr + cp + fa:,.2f}: drilling ${dr:,.2f}, completion "
             f"${cp:,.2f}, facilities ${fa:,.2f}; MEG Fund I net ${(dr + cp + fa) * WI:,.2f} at {WI:.6%} WI, NRI {NRI:.6%} (lease NRI "
-            f"{LNRI:.2%}). Type curve: {zone} zone curve fitted at 20,000 ft. {hnote}. {TIMING}.")
+            f"{LNRI:.2%}). Type curve: {zone} zone curve fitted at 20,000 ft, b pinned at 1.0 (conservative), well factor {TC_FACTOR:.0%} for the 4-mile lateral. {hnote}. {TIMING}.")
     vals = dict(C=nm, D=api, E=lat, F=WI, G=LNRI, I=dr, J=cp, K=fa, N=D(2027, 2, 1), O=D(2027, 6, 1), P=D(2027, 7, 1),
                 S="Permitted", T=note, U=0, X=zone)
     for col, v in vals.items():
         W[f"{col}{r}"] = v
     W[f"Q{r}"] = hc
+    W[f"R{r}"] = TC_FACTOR
     for col in "NOP":
         W[f"{col}{r}"].number_format = "mmm-yy"
 W["F19"] = round(NETCAPEX, 2)
@@ -99,7 +103,8 @@ I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells Q. Parent ch
             "1018-1918H (Nio B, Apr-19, 9,656 ft) sits 0.3-0.7 mi east of Denali 03H-05H. Haircuts: Denali 01H 2.5%, 04H 5%, 05H 7.5%; "
             "Arches none (nearest Frontier 1.8 mi)")
 I["D13"] = ("Base = 1: zone curves fitted at 20,000 ft (Niobrara B TypeCurve tab, Niobrara A and Frontier on 'Zone Curves'), 10-mile "
-            "fit sets (fewer than 6 screened wells inside 5 mi in every zone). Enverus EUR fields are blank on this subscription, so 2 = base")
+            "fit sets (fewer than 6 screened wells inside 5 mi in every zone). CONSERVATIVE (Davis, Dec 14): b pinned at 1.0 for oil and gas in every "
+            "zone and a 0.85 well factor (Wells R) on the 4-mile laterals. Enverus EUR fields are blank on this subscription, so 2 = base")
 for row, v in OVR.items():
     I[f"E{row}"] = v
 I["D38"] = DECK
@@ -121,9 +126,9 @@ notes = [
     "- AFEs: Denali $13.25MM and Arches $7.83MM per 4-mile well (12/01/2026); overruns not modeled (see cost +10% rows)",
     "- Deducts / pricing from MEG Fund I's EOG statement (Glacier, May-Sep 26, OCR sample): oil -$3.50 with no oil transport, "
     "residue -$0.70, NGL 35% WTI at 92 bbl/MMcf, shrink 21%, G&P $1.42/Mcf, taxes 11.8%",
-    "- Curves: all three zones from 10-mile fit sets (fewer than 6 wells inside 5 mi); Niobrara A oil and gas b and Niobrara B gas b at "
-    "the 2.0 cap; offsets are 2-mile wells moved to 20,000 ft on the lateral rule (67.5% early factor is a placeholder)",
-    "- EOG's own Glacier Nio A wells (same DSU, 3.2 mi) declined faster than the Nio A curve in months 1-5: see the b -0.3 / fixed b 1.0 rows",
+    "- Conservative curves (Dec 14): b pinned at 1.0 in all zones (fitted 1.2-2.0, three streams at the 2.0 cap) and EUR at 85% of linear "
+    "for the 4-mile laterals (Wells R); 10-mile fit sets, offsets are 2-mile wells moved to 20,000 ft",
+    "- EOG's Glacier Nio A wells (same DSU, 3.2 mi, May-Sep 26) fall to ~10k bbl/mo by month 5; the conservative Nio A curve sits ~25% above that rate at month 5 but below their 5-month total",
     "- LOE and water: Powder River defaults, not checked against EOG JIBs",
 ]
 for k in range(8):
