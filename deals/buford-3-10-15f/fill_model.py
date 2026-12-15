@@ -18,7 +18,6 @@ D = dt.datetime
 NAME, OP, ZONE = "Buford 3-10-15F 2H / 3H / 4H / 5H", "Devon Energy Williston", "Middle Bakken"
 TITLE = f"{NAME} (Kraken Oil & Gas IV WI; {OP}; {ZONE}, Williams & McKenzie Cos ND)"
 WI = 0.0124777                                # Kraken's estimated WI per Devon's ballots (0.01247770), 25.4625 net acres
-LAT15 = 15000                                 # Davis, Dec 3 2026: every well modeled at 15,000 ft (Enverus permits 16,594-17,135 ft)
 LNRI = 0.75                                   # 0.009358 NRI / 0.012478 WI (Davis's deal table, Dec 3 2026)
 COMP = 6604753.87                             # completion column, identical on all four AFEs (tangible $2,412,881.84)
 NET = {"2H": 130889, "3H": 121114, "4H": 120751, "5H": 121226}   # Davis's deal table (net AFE at Kraken's WI)
@@ -31,11 +30,11 @@ WELLS = [  # name, API, lateral (Enverus permit), AFE no., BHL (Devon letter), g
 # Parent-child haircuts (Davis, Dec 3 2026). Parents (Enverus): Devon BUFORD 10-3 1H (33-105-03409, Middle Bakken, 1st prod
 # Jul 2014, 11,255 ft, 403 lb/ft, Secs 10 & 3, between the 2H and 3H paths; ~330 MBO cum, ~1,000 bbl/month in 2026) and Devon
 # HOUSTON 11-2 1H (33-105-02986, Jul 2013, 10,875 ft, Secs 11 & 2, ~0.5 mi east of the 5H; ~280 MBO cum). Sec 15 has no parent.
-HAIRCUT = {"2H": 0.15, "3H": 0.15, "4H": 0.075, "5H": 0.05}
+HAIRCUT = {"2H": 0.075, "3H": 0.075, "4H": 0.0375, "5H": 0.025}   # Davis, Dec 15 2026: half the Dec 3 haircuts
 SPUD = {"2H": "10/18/26", "3H": "10/16/26", "4H": "10/13/26", "5H": "10/11/26"}   # Enverus (status: spud date only)
 NETCAPEX = sum(w[5] for w in WELLS) * WI
 FIT_N = len(dd.FIT_SET)
-DECK = "NYMEX settlement strip, Dec 2, 2026 (CME Group, read 2026-12-03), held flat at the 2030 average after 2030"
+DECK = "NYMEX settlement strip, Dec 14, 2026 (CME Group, read 2026-12-15), held flat at the 2030 average after 2030"
 TIMING = ("Timing (ASSUMPTION): closing Dec-26 with the drilling capex (Enverus: spud Oct 11-18, 2026); completion Mar-27 and "
           "first sales Apr-27 (no frac or first-sales date in the packet).")
 SRC = "Devon Energy Williston well proposals and AFEs dated Sep 14 / Sep 24, 2026 (Kraken elected to participate Oct 27, 2026)"
@@ -54,13 +53,13 @@ for k, (nm, api, lat, afe_no, bhl, gross) in enumerate(WELLS):
     r = 7 + k
     sfx = nm.split()[-1]
     drill = gross - COMP
-    note = (f"DSU Secs 3, 10 & 15 T152N-R104W; {ZONE}; modeled at 15,000 ft (Davis); Enverus permit lateral {lat:,} ft (3-mile; BHL {bhl}, Devon letter). "
+    note = (f"DSU Secs 3, 10 & 15 T152N-R104W; {ZONE}; full permitted lateral {lat:,} ft (Enverus permit; 3-mile; BHL {bhl}, Devon letter). "
             f"AFE {afe_no} ${gross:,.0f} gross" + (" (from the packet)" if sfx == "2H" else " (= Davis's net / WI; completion "
             "column identical to the 2H AFE, drilling = the rest)") + f": drilling ${drill:,.0f}, completion ${COMP:,.0f} "
             f"(incl. $2,412,882 tangible completion: production equipment, tanks, flowlines), so the facility column is 0. "
             f"WI {WI:.6%} (Kraken's estimated WI on Devon's ballot), lease NRI 75% (NRI {WI * LNRI:.6%}). Enverus spud "
-            f"{SPUD[sfx]}. Child haircut {HAIRCUT[sfx]:.1%}: " + {"2H": "Buford 10-3 1H parent (2014) alongside over Secs 3 & 10", "3H": "Buford 10-3 1H parent (2014) alongside over Secs 3 & 10", "4H": "one well removed from the Buford 10-3 1H parent", "5H": "Houston 11-2 1H parent (2013) ~0.5 mi east"}[sfx] + f". {TIMING}")
-    vals = dict(C=nm, D=api, E=LAT15, F=WI, G=LNRI, I=round(drill, 2), J=COMP, K=0,
+            f"{SPUD[sfx]}. Child haircut {HAIRCUT[sfx]*100:g}%: " + {"2H": "Buford 10-3 1H parent (2014) alongside over Secs 3 & 10", "3H": "Buford 10-3 1H parent (2014) alongside over Secs 3 & 10", "4H": "one well removed from the Buford 10-3 1H parent", "5H": "Houston 11-2 1H parent (2013) ~0.5 mi east"}[sfx] + f". {TIMING}")
+    vals = dict(C=nm, D=api, E=lat, F=WI, G=LNRI, I=round(drill, 2), J=COMP, K=0,
                 N=D(2026, 12, 1), O=D(2027, 3, 1), P=D(2027, 4, 1), Q=HAIRCUT[sfx], S=f"Spud {SPUD[sfx]} (Enverus)", T=note)
     for col, v in vals.items():
         W[f"{col}{r}"] = v
@@ -83,13 +82,16 @@ I["C18"] = "Working interest"
 I["C19"] = "Williston (ND)"
 I["C20"] = 0
 I["C21"] = None
-I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells column Q (Davis, Dec 3 2026): 2H / 3H 15%, 4H 7.5%, 5H 5%. "
+I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells column Q (Davis, Dec 15 2026, half the Dec 3 set): 2H / 3H 7.5%, 4H 3.75%, 5H 2.5%. "
             "Parents: Devon's Buford 10-3 1H (2014, 403 lb/ft, Secs 10 & 3, ~330 MBO cum) inside the DSU between the 2H and 3H, and "
             "Houston 11-2 1H (2013, ~280 MBO) ~0.5 mi east of the 5H; Sec 15 has no parent. The all-wells 15% case is on Summary")
 I["D13"] = (f"Base = 1: {ZONE} offsets inside 5 mi ({FIT_N} wells, 2022-2025 completions), fitted at 15,000 ft "
             "(3-mile offsets direct, 2- and 4-mile offsets moved on the lateral rule). Enverus EUR fields are blank "
             "on this subscription, so 2 = base")
 I["D38"] = DECK
+I["E56"] = 2.25      # deal override (Davis, Dec 15 2026): LOE about 20% of net revenue in years 1-3 on the Dec 14 strip
+I["D56"] = ("Override for this deal (Williston default $2.60): $2.25/bbl water keeps LOE at about 20% of net revenue over the first 36 "
+            "producing months on the Dec 14, 2026 strip and the statement-calibrated Williston realizations (Davis, Dec 15 2026)")
 I["C37"] = D(2026, 12, 1)
 I["D37"] = "Month 0 = Dec 2026 (closing)"
 
@@ -109,10 +111,10 @@ notes = [
     "- AFEs XX-178481-484.01 (9/14/26): 2H $10,489,841 (incl. pad, mob, road); 3H-5H from Davis's net table ($9.68-9.72MM); "
     "completion $6,604,754 each; overruns not modeled (Inputs C59)",
     "- Timing: closing and drilling capex Dec-26 (spud Oct 11-18, 2026), completion Mar-27, first sales Apr-27 (ASSUMPTION)",
-    "- Laterals: all wells and the type curve at 15,000 ft (Davis, Dec 3 2026; Enverus permits 16,594-17,135 ft); capex per the AFEs; gas b fits at the 2.0 cap (offsets' gas nearly flat "
+    "- Laterals: each well at its full permitted lateral (16,594-17,135 ft; Davis, Dec 15 2026); type curve fitted at 15,000 ft and moved to each lateral on the lateral rule; capex per the AFEs; gas b fits at the 2.0 cap (offsets' gas nearly flat "
     "for 2 years), see the b sensitivities",
-    "- Parent-child: Buford 10-3 1H (2014) inside the DSU, Houston 11-2 1H (2013) to the east; haircuts 2H / 3H 15%, 4H 7.5%, "
-    "5H 5% (Wells Q). The offsets are mostly infill near 2012-14 wells, so part of the effect may already be in the curve",
+    "- Parent-child: Buford 10-3 1H (2014) inside the DSU, Houston 11-2 1H (2013) to the east; haircuts 2H / 3H 7.5%, 4H 3.75%, "
+    "5H 2.5% (Wells Q; half the Dec 3 set). The offsets are mostly infill near 2012-14 wells, so part of the effect may already be in the curve",
     "- Price, cost and tax defaults are the Williston (ND) preset, not checked against Devon's JIBs",
 ]
 for k in range(8):
@@ -124,7 +126,7 @@ ops = sorted({dd.WELLS[a][7].title() for a in dd.FIT_SET})
 T["B3"] = (f"5-mile radius comp standard. Enverus Developer API (Enverus connector): {ZONE} horizontals (ND and MT) whose "
            f"lateral midpoint is inside 5 mi of the Buford DSU centroid ({dd.MAP['centroid'][0]:.4f}, {dd.MAP['centroid'][1]:.4f}), "
            f"first production 2019-01..2025-09 (12+ months by Sep 2026), lateral >= 5,000 ft, >= 900 lb/ft: {FIT_N} wells "
-           f"({', '.join(ops)}). Fitted at 15,000 ft (Davis: model at 15,000 ft): the 31 3-mile offsets (14,343-17,347 ft) "
+           f"({', '.join(ops)}). Fitted at 15,000 ft (3-mile basis; wells then moved to their permitted laterals): the 31 3-mile offsets (14,343-17,347 ft) "
            "are direct comparisons scaled per foot, the 14 2-mile / short offsets are moved to 15,000 ft on the lateral rule; "
            "the curve is then moved to this 10,000 ft basis. Partial first months scaled on ProducingDays. Enverus EUR fields "
            "are blank on this subscription, so the guardrail is off.")
