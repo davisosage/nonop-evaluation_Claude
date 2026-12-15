@@ -1,0 +1,43 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "OMEF II Minerals - CU Downs Fed (WY)",
+ "type": "PDP (Minerals)",
+ "basin": "Powder River (WY)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "OMEF II CU Downs Fed PRB PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "4900933547",
+   "name": "CU DOWNS FED 15-223769-2XTPH",
+   "zone": "TEAPOT"
+  },
+  {
+   "api": "4900947501",
+   "name": "CU DOWNS FED 15-233769-4XTPH",
+   "zone": "TEAPOT"
+  },
+  {
+   "api": "4900947500",
+   "name": "CU DOWNS FED 15-043769-4XTPH",
+   "zone": "TEAPOT"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 161.0,
+ "irr": 0.20049703967932153,
+ "moic": 2.7712728379061016,
+ "pv10": 235.3829543904446,
+ "npv10": 74.38295439044461,
+ "max_for_20pct_irr": 161.24643615519273,
+ "max_price_target_irr": 161.24643615519273,
+ "net_oil_bbl": 6.490701787083343,
+ "net_gas_mcf": 15.847858276975305,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package (OMEF II Minerals row). WY PDP only (Davis).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

@@ -1,0 +1,222 @@
+{
+ "deal": "OMEF II Minerals",
+ "model_file": "OMEF II Ruh State DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-14",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "RUH STATE 11-12-7 7HC",
+   "api": "0512352589",
+   "lat_ft": 9558.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "RUH STATE 11-12-7 4HB (Nio A; on the Nio B curve)",
+   "api": "0512352591",
+   "lat_ft": 9624.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "RUH STATE 11-12-7 2HB (Nio A; on the Nio B curve)",
+   "api": "0512352594",
+   "lat_ft": 9632.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "RUH STATE 11-12-7 5HC (Nio A; on the Nio B curve)",
+   "api": "0512352599",
+   "lat_ft": 9653.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "RUH STATE 11-12-7 6HB",
+   "api": "0512352588",
+   "lat_ft": 9551.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "RUH STATE 11-12-7 1HC",
+   "api": "0512352596",
+   "lat_ft": 9570.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "RUH STATE 11-12-7 8HB",
+   "api": "0512352593",
+   "lat_ft": 9596.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "RUH STATE 11-12-7 3HC",
+   "api": "0512352592",
+   "lat_ft": 9605.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.88867e-05,
+   "first_sales_month_index": 9,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  }
+ ],
+ "valuation_month": "2027-01-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 20,
+  "wells": [
+   {
+    "well": "RUH STATE 11-12-7 7HC",
+    "lat_ft": 9558.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0225994477962983,
+    "oil_s": 1.0292955247781108
+   },
+   {
+    "well": "RUH STATE 11-12-7 4HB (Nio A; on the Nio B curve)",
+    "lat_ft": 9624.0,
+    "mode": "shaped",
+    "early_x_linear": 1.019160211985324,
+    "oil_s": 1.0248545803134173
+   },
+   {
+    "well": "RUH STATE 11-12-7 2HB (Nio A; on the Nio B curve)",
+    "lat_ft": 9632.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0187449062754685,
+    "oil_s": 1.024318243206591
+   },
+   {
+    "well": "RUH STATE 11-12-7 5HC (Nio A; on the Nio B curve)",
+    "lat_ft": 9653.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0176563374548415,
+    "oil_s": 1.0229123513275067
+   },
+   {
+    "well": "RUH STATE 11-12-7 6HB",
+    "lat_ft": 9551.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0229655772083268,
+    "oil_s": 1.0449822912003355
+   },
+   {
+    "well": "RUH STATE 11-12-7 1HC",
+    "lat_ft": 9570.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0219724067450178,
+    "oil_s": 1.043010365636522
+   },
+   {
+    "well": "RUH STATE 11-12-7 8HB",
+    "lat_ft": 9596.0,
+    "mode": "shaped",
+    "early_x_linear": 1.0206164523372117,
+    "oil_s": 1.0403226465650406
+   },
+   {
+    "well": "RUH STATE 11-12-7 3HC",
+    "lat_ft": 9605.0,
+    "mode": "shaped",
+    "early_x_linear": 1.02014792144861,
+    "oil_s": 1.0393952039170151
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 2399.0,
+ "base_case": "strip, asking price",
+ "irr": 0.20006635976061116,
+ "moic": 2.132211678394193,
+ "npv10": 761.4996846913389,
+ "payout_months": 31,
+ "max_for_20pct_irr": 2399.361237168282,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 20,
+  "low_confidence": true,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 20,
+    "low_confidence": false,
+    "oil_eur_per_10k": 163918.076146,
+    "gas_eur_per_10k": 935079.674804,
+    "oil_b": 0.5763580570057464,
+    "gas_b": 0.940139041611978,
+    "wells": 4
+   },
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 14,
+    "low_confidence": true,
+    "oil_eur_per_10k": 503153.29938700004,
+    "gas_eur_per_10k": 1966973.365579,
+    "oil_b": 1.4592309460457196,
+    "gas_b": 1.7237653632202872,
+    "wells": 4
+   }
+  ],
+  "oil_eur_per_10k": 163918.076146,
+  "gas_eur_per_10k": 935079.674804,
+  "oil_b": 0.5763580570057464,
+  "gas_b": 0.940139041611978,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package (OMEF II Minerals row). First prod 10/1/27 (Davis). Nio A on Nio B curve."
+}

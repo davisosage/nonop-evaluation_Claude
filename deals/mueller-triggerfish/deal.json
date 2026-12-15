@@ -1,0 +1,68 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Mueller Trust",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "Mueller Trust Triggerfish DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512352768",
+   "name": "TRIGGERFISH 7-63 29-25-1",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352765",
+   "name": "TRIGGERFISH 7-63 29-25-2",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352764",
+   "name": "TRIGGERFISH 7-63 29-25-3",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352766",
+   "name": "TRIGGERFISH 7-63 29-25-4",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352763",
+   "name": "TRIGGERFISH 7-63 29-25-5",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352761",
+   "name": "TRIGGERFISH 7-63 29-25-6",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352767",
+   "name": "TRIGGERFISH 7-63 29-25-7",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352762",
+   "name": "TRIGGERFISH 7-63 29-25-8",
+   "zone": "NIOBRARA C"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 6791.0,
+ "irr": 0.20004853976963743,
+ "moic": 1.3908701117540836,
+ "pv10": 7645.537250855437,
+ "npv10": 854.5372508554374,
+ "max_for_20pct_irr": 6791.343054897003,
+ "max_price_target_irr": 6791.343054897003,
+ "net_oil_bbl": 70.28878375241446,
+ "net_gas_mcf": 2117.75226566998,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. NRI 0.00024641 (stub).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

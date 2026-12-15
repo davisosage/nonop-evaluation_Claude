@@ -1,0 +1,168 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Susan Rand",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "Susan Rand DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512352663",
+   "name": "WHITETAIL FED 7-62 33-9-4",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352661",
+   "name": "WHITETAIL FED 7-62 33-9-2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352662",
+   "name": "WHITETAIL FED 7-62 33-9-3",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352658",
+   "name": "WHITETAIL FED 7-62 33-9-5",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352660",
+   "name": "WHITETAIL FED 7-62 33-9-6",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352659",
+   "name": "WHITETAIL FED 7-62 33-9-1",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352657",
+   "name": "WHITETAIL FED 7-62 33-9-7",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512335000",
+   "name": "DUTCH LAKE 08-10H",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512339995",
+   "name": "WILL 6-62-15-0164B2B",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512339994",
+   "name": "WILL 6-62-15-0164C2B",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512339993",
+   "name": "WILL 6-62-15-0263BH2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512340124",
+   "name": "WILL 6-62-15-0461BH2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512339996",
+   "name": "WILL 6-62-15-0263CH2",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512340123",
+   "name": "WILL 6-62-15-0362AH2",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512339998",
+   "name": "WILL 6-62-15-0362BH2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512344018",
+   "name": "WILL TRUST 6-62-10-1719BN2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512340122",
+   "name": "WILL 6-62-15-0560BH2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512344023",
+   "name": "WILL TRUST 6-62-10-1719BS2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512344025",
+   "name": "WILL TRUST 6-62-10-3230B2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512340120",
+   "name": "WILL 6-62-15-0560CH2",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512344024",
+   "name": "WILL TRUST 6-62-10-3335B2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512344019",
+   "name": "WILL TRUST 6-62-10-1614B2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512340119",
+   "name": "WILL 6-62-15-0461CH2",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512344014",
+   "name": "WILL TRUST 6-62-10-4846BN2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512344017",
+   "name": "WILL TRUST 6-62-10-4951B2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512344133",
+   "name": "WILL TRUST 6-62-10-6462BSB",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512346836",
+   "name": "WHITETAIL A-4-9XRLNB",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512341166",
+   "name": "WHITETAIL 21-4-9XRLNB",
+   "zone": "NIOBRARA B"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 10897.0,
+ "irr": 0.1999899345537679,
+ "moic": 2.4290233349854664,
+ "pv10": 14679.841543501661,
+ "npv10": 3782.8415435016614,
+ "max_for_20pct_irr": 10896.740512828841,
+ "max_price_target_irr": 10896.740512828841,
+ "net_oil_bbl": 346.86612283728226,
+ "net_gas_mcf": 1732.5032842480848,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. SM / Civitas stub NRIs; extras not modeled (Davis).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

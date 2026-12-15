@@ -1,0 +1,17 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "OMEF III minerals package (15 deals, Dec 2026)",
+ "type": "Package (Minerals: PDP + DUC + permitted)",
+ "basin": "DJ (CO) + Powder River (WY)",
+ "operator": "Oxy / Chevron / Bison / Verdad / SM / Civitas / Devon / Anschutz",
+ "model": "OMEF III Minerals Package Model.xlsx",
+ "components": ["nelson-carson", "jeff-ford-benelli", "huett-dittmer", "huett-parsnip", "steinbock-legacy", "steinbock-mountain-view", "omef2-barracuda", "omef2-ruh-state", "omef2-acacia", "omef2-cu-downs", "omef2-gracie-fee", "susan-rand", "beckman-blacktip", "thermo-lupton", "mueller-triggerfish"],
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "price_deck": "NYMEX strip 12/11/26, WTI held at $70 once reached (Dec-27 on), HH strip (Davis)",
+ "effective": "2027-01",
+ "max_for_20pct_irr": 392773,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Valuation of OMEF III's existing minerals (no asking prices)."
+}

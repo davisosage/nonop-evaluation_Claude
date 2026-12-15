@@ -1,0 +1,63 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Jeff Ford",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "Jeff Ford Benelli DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512352822",
+   "name": "BENELLI 7-60 12-24-1",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352823",
+   "name": "BENELLI 7-60 12-24-6",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352824",
+   "name": "BENELLI 7-60 12-24-5",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352825",
+   "name": "BENELLI 7-60 12-24-4",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352826",
+   "name": "BENELLI 7-60 12-24-7",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352827",
+   "name": "BENELLI 7-60 12-24-2",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352828",
+   "name": "BENELLI 7-60 12-24-3",
+   "zone": "NIOBRARA C"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 8786.0,
+ "irr": 0.20000870690504668,
+ "moic": 2.5606049272096034,
+ "pv10": 11939.867155963695,
+ "npv10": 3153.867155963695,
+ "max_for_20pct_irr": 8786.183831990711,
+ "max_price_target_irr": 8786.183831990711,
+ "net_oil_bbl": 283.633255188535,
+ "net_gas_mcf": 1706.3244241941936,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. Stub NRI (Bison).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

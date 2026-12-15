@@ -1,0 +1,241 @@
+{
+ "deal": "OMEF II Minerals",
+ "model_file": "OMEF II Acacia DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-14",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "ACACIA 17-7HZ (Codell; on the Nio B curve)",
+   "api": "0512352621",
+   "lat_ft": 10318.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "ACACIA 17-3HZ (Codell; on the Nio B curve)",
+   "api": "0512352625",
+   "lat_ft": 10331.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "ACACIA 17-6HZ (Codell; on the Nio B curve)",
+   "api": "0512352620",
+   "lat_ft": 10336.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "ACACIA 17-14HZ (producing Jun-25)",
+   "api": "0512352632",
+   "lat_ft": 10541.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 2.226e-05,
+   "first_sales_month_index": -19,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "ACACIA 17-2HZ",
+   "api": "0512352626",
+   "lat_ft": 10543.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.1,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "ACACIA 17-4HZ",
+   "api": "0512352633",
+   "lat_ft": 10583.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.1,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "ACACIA 17-8HZ",
+   "api": "0512352624",
+   "lat_ft": 10133.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.0,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "ACACIA 17-1HZ",
+   "api": "0512352629",
+   "lat_ft": 10400.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "ACACIA 17-5HZ",
+   "api": "0512352631",
+   "lat_ft": 10407.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 1.04180859e-05,
+   "first_sales_month_index": 12,
+   "haircut": 0.05,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  }
+ ],
+ "valuation_month": "2027-01-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 27,
+  "wells": [
+   {
+    "well": "ACACIA 17-7HZ (Codell; on the Nio B curve)",
+    "lat_ft": 10318.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9841,
+    "oil_s": 0.9812509953872511
+   },
+   {
+    "well": "ACACIA 17-3HZ (Codell; on the Nio B curve)",
+    "lat_ft": 10331.0,
+    "mode": "shaped",
+    "early_x_linear": 0.98345,
+    "oil_s": 0.9804785493667479
+   },
+   {
+    "well": "ACACIA 17-6HZ (Codell; on the Nio B curve)",
+    "lat_ft": 10336.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9832,
+    "oil_s": 0.9801813785630332
+   },
+   {
+    "well": "ACACIA 17-14HZ (producing Jun-25)",
+    "lat_ft": 10541.0,
+    "mode": "shaped",
+    "early_x_linear": 0.97295,
+    "oil_s": 0.9679700456279303
+   },
+   {
+    "well": "ACACIA 17-2HZ",
+    "lat_ft": 10543.0,
+    "mode": "shaped",
+    "early_x_linear": 0.97285,
+    "oil_s": 0.9678506951558054
+   },
+   {
+    "well": "ACACIA 17-4HZ",
+    "lat_ft": 10583.0,
+    "mode": "shaped",
+    "early_x_linear": 0.97085,
+    "oil_s": 0.965463728703257
+   },
+   {
+    "well": "ACACIA 17-8HZ",
+    "lat_ft": 10133.0,
+    "mode": "shaped",
+    "early_x_linear": 0.99335,
+    "oil_s": 0.9879874894870693
+   },
+   {
+    "well": "ACACIA 17-1HZ",
+    "lat_ft": 10400.0,
+    "mode": "shaped",
+    "early_x_linear": 0.98,
+    "oil_s": 0.9639921414264693
+   },
+   {
+    "well": "ACACIA 17-5HZ",
+    "lat_ft": 10407.0,
+    "mode": "shaped",
+    "early_x_linear": 0.97965,
+    "oil_s": 0.9633668597430297
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 801.0,
+ "base_case": "strip, asking price",
+ "irr": 0.19999795073004178,
+ "moic": 1.9773613740851754,
+ "npv10": 239.29035098634182,
+ "payout_months": 56,
+ "max_for_20pct_irr": 800.9963361266962,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 27,
+  "low_confidence": false,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 27,
+    "low_confidence": false,
+    "oil_eur_per_10k": 386152.230714,
+    "gas_eur_per_10k": 875279.319289,
+    "oil_b": 1.5447655299818648,
+    "gas_b": 0.8253330598683927,
+    "wells": 3
+   },
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 16,
+    "low_confidence": false,
+    "oil_eur_per_10k": 189156.796402,
+    "gas_eur_per_10k": 761942.479237,
+    "oil_b": 0.6361989242536664,
+    "gas_b": 0.05000000000000001,
+    "wells": 6
+   }
+  ],
+  "oil_eur_per_10k": 386152.230714,
+  "gas_eur_per_10k": 875279.319289,
+  "oil_b": 1.5447655299818648,
+  "gas_b": 0.8253330598683927,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package (OMEF II Minerals row). PUD first prod 1/1/28 (Davis); 17-14HZ producing. Codell on Nio B curve."
+}

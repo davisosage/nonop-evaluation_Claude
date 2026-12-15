@@ -1,0 +1,88 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Nelson",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "Nelson Carson DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512351249",
+   "name": "NELSON 35-5HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512351243",
+   "name": "NELSON 35-8HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512351251",
+   "name": "NELSON 35-2HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512351254",
+   "name": "NELSON 35-3HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512351250",
+   "name": "NELSON 35-17HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512351252",
+   "name": "NELSON 35-15HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512351242",
+   "name": "NELSON 35-19HZ",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512351246",
+   "name": "NELSON 35-16HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512351244",
+   "name": "NELSON 35-13HZ",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512351253",
+   "name": "NELSON 35-11HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512348121",
+   "name": "CARSON 1-2HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512348110",
+   "name": "CARSON 1-4HZ",
+   "zone": "NIOBRARA B"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 189029.0,
+ "irr": 0.20000029515746243,
+ "moic": 2.6857280430869825,
+ "pv10": 271184.2274092391,
+ "npv10": 82155.2274092391,
+ "max_for_20pct_irr": 189029.163465604,
+ "max_price_target_irr": 189029.163465604,
+ "net_oil_bbl": 3625.3929048076184,
+ "net_gas_mcf": 120212.6896252281,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. Stub NRIs (Oxy).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

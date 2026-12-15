@@ -1,0 +1,271 @@
+{
+ "deal": "Steinbock",
+ "model_file": "Steinbock Mountain View DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-14",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "MOUNTAIN VIEW 01N + MOUNTAIN VIEW 02N + MOUNTAIN VIEW 03N + MOUNTAIN VIEW 04N",
+   "api": "",
+   "lat_ft": 14710.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.0001587636,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara A"
+  },
+  {
+   "name": "MOUNTAIN VIEW 05N + MOUNTAIN VIEW 06N",
+   "api": "",
+   "lat_ft": 14710.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 7.93818e-05,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara A"
+  },
+  {
+   "name": "MOUNTAIN VIEW 12N + MOUNTAIN VIEW 13N",
+   "api": "",
+   "lat_ft": 16450.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 7.93818e-05,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "MOUNTAIN VIEW 14N + MOUNTAIN VIEW 15N",
+   "api": "",
+   "lat_ft": 16450.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 7.93818e-05,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "MOUNTAIN VIEW 16N + MOUNTAIN VIEW 17N + MOUNTAIN VIEW 18N",
+   "api": "",
+   "lat_ft": 16450.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.0001190727,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "MOUNTAIN VIEW 19N + MOUNTAIN VIEW 20N",
+   "api": "",
+   "lat_ft": 10830.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 7.93818e-05,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOUNTAIN VIEW 21N + MOUNTAIN VIEW 22N",
+   "api": "",
+   "lat_ft": 10830.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 7.93818e-05,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOUNTAIN VIEW 23N + MOUNTAIN VIEW 24N",
+   "api": "",
+   "lat_ft": 10830.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 7.93818e-05,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOUNTAIN VIEW 07N + MOUNTAIN VIEW 08N",
+   "api": "",
+   "lat_ft": 15820.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 7.93818e-05,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "MOUNTAIN VIEW 09N + MOUNTAIN VIEW 10N + MOUNTAIN VIEW 11N",
+   "api": "",
+   "lat_ft": 15820.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.0001190727,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  }
+ ],
+ "valuation_month": "2027-01-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 25,
+  "wells": [
+   {
+    "well": "MOUNTAIN VIEW 01N + MOUNTAIN VIEW 02N + MOUNTAIN VIEW 03N + MOUNTAIN VIEW 04N",
+    "lat_ft": 14710.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7645,
+    "oil_s": 0.7048963221702625
+   },
+   {
+    "well": "MOUNTAIN VIEW 05N + MOUNTAIN VIEW 06N",
+    "lat_ft": 14710.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7645,
+    "oil_s": 0.7048963221702625
+   },
+   {
+    "well": "MOUNTAIN VIEW 12N + MOUNTAIN VIEW 13N",
+    "lat_ft": 16450.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7282500000000001,
+    "oil_s": 0.6672500630795543
+   },
+   {
+    "well": "MOUNTAIN VIEW 14N + MOUNTAIN VIEW 15N",
+    "lat_ft": 16450.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7282500000000001,
+    "oil_s": 0.6672500630795543
+   },
+   {
+    "well": "MOUNTAIN VIEW 16N + MOUNTAIN VIEW 17N + MOUNTAIN VIEW 18N",
+    "lat_ft": 16450.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7282500000000001,
+    "oil_s": 0.6672500630795543
+   },
+   {
+    "well": "MOUNTAIN VIEW 19N + MOUNTAIN VIEW 20N",
+    "lat_ft": 10830.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9585,
+    "oil_s": 0.9485089268378759
+   },
+   {
+    "well": "MOUNTAIN VIEW 21N + MOUNTAIN VIEW 22N",
+    "lat_ft": 10830.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9585,
+    "oil_s": 0.9485089268378759
+   },
+   {
+    "well": "MOUNTAIN VIEW 23N + MOUNTAIN VIEW 24N",
+    "lat_ft": 10830.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9585,
+    "oil_s": 0.9485089268378759
+   },
+   {
+    "well": "MOUNTAIN VIEW 07N + MOUNTAIN VIEW 08N",
+    "lat_ft": 15820.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7377,
+    "oil_s": 0.6837845347912512
+   },
+   {
+    "well": "MOUNTAIN VIEW 09N + MOUNTAIN VIEW 10N + MOUNTAIN VIEW 11N",
+    "lat_ft": 15820.0,
+    "mode": "shaped",
+    "early_x_linear": 0.7377,
+    "oil_s": 0.6837845347912512
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 17464.0,
+ "base_case": "strip, asking price",
+ "irr": 0.20001268158321794,
+ "moic": 1.8077361288658798,
+ "npv10": 4324.712753309242,
+ "payout_months": 30,
+ "max_for_20pct_irr": 17464.411491567622,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 25,
+  "low_confidence": true,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara A",
+    "radius": "5 mi",
+    "fit_wells": 25,
+    "low_confidence": false,
+    "oil_eur_per_10k": 307747.46935500007,
+    "gas_eur_per_10k": 3099999.470172,
+    "oil_b": 0.6721524437494918,
+    "gas_b": 1.3008369771745858,
+    "wells": 2
+   },
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 15,
+    "low_confidence": false,
+    "oil_eur_per_10k": 293305.072552,
+    "gas_eur_per_10k": 1916159.556934,
+    "oil_b": 0.6446695621338115,
+    "gas_b": 0.7333415264691013,
+    "wells": 3
+   },
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 11,
+    "low_confidence": true,
+    "oil_eur_per_10k": 286452.340256,
+    "gas_eur_per_10k": 1987912.6886570002,
+    "oil_b": 0.6851480941599416,
+    "gas_b": 0.9749889194375959,
+    "wells": 5
+   }
+  ],
+  "oil_eur_per_10k": 307747.46935500007,
+  "gas_eur_per_10k": 3099999.470172,
+  "oil_b": 0.6721524437494918,
+  "gas_b": 1.3008369771745858,
+  "ten_mile_wells": null
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. NRI 0.0000396909 (file). First prod Jul-27."
+}

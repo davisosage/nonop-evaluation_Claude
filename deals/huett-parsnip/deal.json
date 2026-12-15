@@ -1,0 +1,271 @@
+{
+ "deal": "Huett",
+ "model_file": "Huett Parsnip DJ Non-Op Model.xlsx",
+ "evaluated": "2026-12-14",
+ "type": "Minerals",
+ "basin": "DJ (CO)",
+ "wells": [
+  {
+   "name": "PARSNIP FED 20-1HZ + PARSNIP FED 20-4HZ",
+   "api": "",
+   "lat_ft": 11030.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.0002861328125,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "PARSNIP FED 20-7HZ",
+   "api": "0512353352",
+   "lat_ft": 11666.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "PARSNIP FED 20-10HZ",
+   "api": "0512353355",
+   "lat_ft": 12374.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.075,
+   "tc_factor": 1.0,
+   "zone": "Codell"
+  },
+  {
+   "name": "PARSNIP FED 20-2HZ",
+   "api": "0512353347",
+   "lat_ft": 10855.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "PARSNIP FED 20-5HZ",
+   "api": "0512353350",
+   "lat_ft": 11317.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "PARSNIP FED 20-8HZ",
+   "api": "0512353353",
+   "lat_ft": 11916.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "PARSNIP FED 20-11HZ",
+   "api": "0512353356",
+   "lat_ft": 12564.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.075,
+   "tc_factor": 1.0,
+   "zone": "Niobrara B"
+  },
+  {
+   "name": "PARSNIP FED 20-3HZ",
+   "api": "0512353348",
+   "lat_ft": 11006.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "PARSNIP FED 20-6HZ",
+   "api": "0512353351",
+   "lat_ft": 11534.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  },
+  {
+   "name": "PARSNIP FED 20-9HZ",
+   "api": "0512353354",
+   "lat_ft": 12117.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00014306640625,
+   "first_sales_month_index": 6,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara C"
+  }
+ ],
+ "valuation_month": "2027-01-01",
+ "lateral_rule": {
+  "band_ft": 0.0,
+  "early_months": 3,
+  "early_pct": 0.75,
+  "full_ft": 5000.0,
+  "early_pct2": 0.675,
+  "full2_ft": 10000.0,
+  "model_lateral": 10000.0,
+  "offsets_shaped": 10,
+  "wells": [
+   {
+    "well": "PARSNIP FED 20-1HZ + PARSNIP FED 20-4HZ",
+    "lat_ft": 11030.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9485,
+    "oil_s": 0.9309473201403687
+   },
+   {
+    "well": "PARSNIP FED 20-7HZ",
+    "lat_ft": 11666.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9167,
+    "oil_s": 0.8888245682357232
+   },
+   {
+    "well": "PARSNIP FED 20-10HZ",
+    "lat_ft": 12374.0,
+    "mode": "shaped",
+    "early_x_linear": 0.8813,
+    "oil_s": 0.8428243841060763
+   },
+   {
+    "well": "PARSNIP FED 20-2HZ",
+    "lat_ft": 10855.0,
+    "mode": "shaped",
+    "early_x_linear": 0.95725,
+    "oil_s": 0.9376085137503102
+   },
+   {
+    "well": "PARSNIP FED 20-5HZ",
+    "lat_ft": 11317.0,
+    "mode": "shaped",
+    "early_x_linear": 0.93415,
+    "oil_s": 0.9043412922988823
+   },
+   {
+    "well": "PARSNIP FED 20-8HZ",
+    "lat_ft": 11916.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9042,
+    "oil_s": 0.8620218165508784
+   },
+   {
+    "well": "PARSNIP FED 20-11HZ",
+    "lat_ft": 12564.0,
+    "mode": "shaped",
+    "early_x_linear": 0.8718,
+    "oil_s": 0.8173475952671075
+   },
+   {
+    "well": "PARSNIP FED 20-3HZ",
+    "lat_ft": 11006.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9497,
+    "oil_s": 0.9339401969438472
+   },
+   {
+    "well": "PARSNIP FED 20-6HZ",
+    "lat_ft": 11534.0,
+    "mode": "shaped",
+    "early_x_linear": 0.9233,
+    "oil_s": 0.8995823783830441
+   },
+   {
+    "well": "PARSNIP FED 20-9HZ",
+    "lat_ft": 12117.0,
+    "mode": "shaped",
+    "early_x_linear": 0.89415,
+    "oil_s": 0.8621886472730029
+   }
+  ]
+ },
+ "net_capex": 0,
+ "asking_price": 20361.0,
+ "base_case": "strip, asking price",
+ "irr": 0.20001432699754407,
+ "moic": 1.5143129082868825,
+ "npv10": 3746.822586376613,
+ "payout_months": 25,
+ "max_for_20pct_irr": 20361.429587557734,
+ "summary_c7_solved_premium": null,
+ "max_for_20pct_irr_units": "$",
+ "type_curve": {
+  "fit_wells": 10,
+  "low_confidence": true,
+  "tc_multiplier": 1,
+  "zones": [
+   {
+    "name": "Niobrara B",
+    "radius": "5 mi",
+    "fit_wells": 10,
+    "low_confidence": true,
+    "oil_eur_per_10k": 241491.05835299997,
+    "gas_eur_per_10k": 1491028.795802,
+    "oil_b": 0.8617900414632961,
+    "gas_b": 0.6165276160666147,
+    "wells": 4
+   },
+   {
+    "name": "Codell",
+    "radius": "5 mi",
+    "fit_wells": 9,
+    "low_confidence": true,
+    "oil_eur_per_10k": 273009.76941,
+    "gas_eur_per_10k": 956273.818082,
+    "oil_b": 0.6561236137020026,
+    "gas_b": 0.05000000000033304,
+    "wells": 3
+   },
+   {
+    "name": "Niobrara C",
+    "radius": "5 mi",
+    "fit_wells": 8,
+    "low_confidence": true,
+    "oil_eur_per_10k": 231983.40602000002,
+    "gas_eur_per_10k": 963007.139664,
+    "oil_b": 0.586943924653654,
+    "gas_b": 0.05000000000058765,
+    "wells": 3
+   }
+  ],
+  "oil_eur_per_10k": 241491.05835299997,
+  "gas_eur_per_10k": 1491028.795802,
+  "oil_b": 0.8617900414632961,
+  "gas_b": 0.6165276160666147,
+  "ten_mile_wells": 11
+ },
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. 1.465 NMA x 12.5% / 1,280-ac DSU ASSUMED. First prod Jul-27 (file)."
+}

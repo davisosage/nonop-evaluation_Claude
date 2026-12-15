@@ -1,0 +1,148 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Thermo Lupton",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "Thermo Lupton DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512342097",
+   "name": "THERMO 38N-33HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512342076",
+   "name": "THERMO 38C-33HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512342077",
+   "name": "THERMO 16N-33HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512342058",
+   "name": "THERMO 15C-33HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512342059",
+   "name": "THERMO 36N-33HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512342057",
+   "name": "THERMO 15N-33HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512342056",
+   "name": "THERMO 37N-33HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512341555",
+   "name": "CARTER 36N-33HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512341551",
+   "name": "CARTER 14C-33HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512342055",
+   "name": "THERMO 37C-33HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512341793",
+   "name": "TEDFORD 28N-28HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512342273",
+   "name": "FL GREENS FEDERAL 4N-5HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512342278",
+   "name": "FL GREENS FEDERAL 30C-5HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512342281",
+   "name": "FL GREENS FEDERAL 30N-5HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512343898",
+   "name": "BURGE FED 34C-5HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512343897",
+   "name": "BURGE FED 30N-8HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512343896",
+   "name": "BURGE FED 13C-5HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512343899",
+   "name": "BURGE FED 13N-5HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512345464",
+   "name": "SPEAK FED 12C-5HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512345462",
+   "name": "SPEAK FED 33N2-5HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512345463",
+   "name": "SPEAK FED 33N-5HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512345461",
+   "name": "SPEAK FED 32N2-5HZ",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512345460",
+   "name": "SPEAK FED 32C-5HZ",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512345459",
+   "name": "SPEAK FED 32N-5HZ",
+   "zone": "NIOBRARA"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 35290.0,
+ "irr": 0.19999403368642987,
+ "moic": 2.0352311700275494,
+ "pv10": 46439.03596599767,
+ "npv10": 11149.035965997668,
+ "max_for_20pct_irr": 35289.507675616594,
+ "max_price_target_irr": 35289.507675616594,
+ "net_oil_bbl": 595.990652805254,
+ "net_gas_mcf": 14807.073153345105,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. Stub NRIs (Oxy).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

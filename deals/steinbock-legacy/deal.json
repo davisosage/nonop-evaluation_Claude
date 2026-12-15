@@ -1,0 +1,48 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Steinbock (legacy PDP)",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "Steinbock Legacy DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512340398",
+   "name": "BERNHARDT 6G-323",
+   "zone": "NIOBRARA"
+  },
+  {
+   "api": "0512346404",
+   "name": "SCHNEIDER HD 11-019HN",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512340397",
+   "name": "BERNHARDT 6G-403",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512346413",
+   "name": "SCHNEIDER HD 11-019HNX",
+   "zone": "NIOBRARA A"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 1030.0,
+ "irr": 0.1998955543498302,
+ "moic": 2.7428668012006368,
+ "pv10": 1465.2012730642625,
+ "npv10": 435.2012730642625,
+ "max_for_20pct_irr": 1029.6954026743408,
+ "max_price_target_irr": 1029.6954026743408,
+ "net_oil_bbl": 29.71446787383649,
+ "net_gas_mcf": 398.7193230961059,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. Hansen / Bernhardt 24-1 P&A, excluded.",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

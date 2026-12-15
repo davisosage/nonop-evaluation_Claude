@@ -1,0 +1,98 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "Huett (Dittmer PDP)",
+ "type": "PDP (Minerals)",
+ "basin": "DJ (CO)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "Huett Dittmer DJ PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "0512352426",
+   "name": "DITTMER 01H",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352427",
+   "name": "DITTMER 02H",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352429",
+   "name": "DITTMER 04H",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352428",
+   "name": "DITTMER 03H",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352433",
+   "name": "DITTMER 08H",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352431",
+   "name": "DITTMER 06H",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352432",
+   "name": "DITTMER 07H",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352430",
+   "name": "DITTMER 05H",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352435",
+   "name": "DITTMER 10H",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "0512352437",
+   "name": "DITTMER 12H",
+   "zone": "NIOBRARA C"
+  },
+  {
+   "api": "0512352438",
+   "name": "DITTMER 13H",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "0512352434",
+   "name": "DITTMER 09H",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352439",
+   "name": "DITTMER 14H",
+   "zone": "CODELL"
+  },
+  {
+   "api": "0512352441",
+   "name": "DITTMER 16H",
+   "zone": "NIOBRARA C"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 507.0,
+ "irr": 0.1996611367077179,
+ "moic": 2.2982706201267877,
+ "pv10": 677.2437127097141,
+ "npv10": 170.24371270971415,
+ "max_for_20pct_irr": 506.5979178052948,
+ "max_price_target_irr": 506.5979178052948,
+ "net_oil_bbl": 13.03656370137757,
+ "net_gas_mcf": 140.52024192932734,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package. Stub NRI (Bison).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}

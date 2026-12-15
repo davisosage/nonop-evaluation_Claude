@@ -1,0 +1,53 @@
+{
+ "evaluated": "2026-12-14",
+ "deal": "OMEF II Minerals - Gracie Fee (WY)",
+ "type": "PDP (Minerals)",
+ "basin": "Powder River (WY)",
+ "operator": "",
+ "effective": "2027-01",
+ "model": "OMEF II Gracie Fee PRB PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "4900563971",
+   "name": "GRACIE FEE 4271-3-10-14W MH",
+   "zone": "MOWRY"
+  },
+  {
+   "api": "4900579243",
+   "name": "GRACIE FEE 4271-3-10-16 NBH",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "4900579242",
+   "name": "GRACIE FEE 4271-3-10-15 NBH",
+   "zone": "NIOBRARA B"
+  },
+  {
+   "api": "4900579241",
+   "name": "GRACIE FEE 4271-3-10-14 NBH",
+   "zone": "NIOBRARA A"
+  },
+  {
+   "api": "4900579240",
+   "name": "GRACIE FEE 4271-3-10-13 NBH",
+   "zone": "NIOBRARA B"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 4051.0,
+ "irr": 0.2000340437819812,
+ "moic": 2.8391322404388664,
+ "pv10": 5781.006765307987,
+ "npv10": 1730.0067653079868,
+ "max_for_20pct_irr": 4051.386681606247,
+ "max_price_target_irr": 4051.386681606247,
+ "net_oil_bbl": 139.89425367599358,
+ "net_gas_mcf": 809.0730826312656,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "OMEF III minerals package (OMEF II Minerals row). WY PDP only; Gracie + Riley Fed (Anschutz stubs).",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+}
