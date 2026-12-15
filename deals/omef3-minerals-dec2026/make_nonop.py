@@ -18,7 +18,15 @@ CFG = {
  "acacia": dict(hfile="areaF_acacia_10mi.json", centroid=(40.115, -104.463), model_lateral=None,
     desc="Oxy Acacia 17-1 to 17-8HZ (permitted) + 17-14HZ (producing Jun-25), ~10,300-10,600 ft S laterals"),
  "blacktip": dict(fp_from="2017-01", hfile="areaD_ruh_14mi.json", centroid=(40.565, -104.400), model_lateral=15000,
-    desc="Bison Blacktip / Blacktip 4.0, 16 wells (permits in process), 8 x 15,000 ft + 8 x 20,000 ft, T7N-R63W Secs 1, 2, 11, 12, 13, 14, 24"),
+    desc="Bison Blacktip / Blacktip 4.0, 16 wells (permits in process), 8 x 15,000 ft + 8 x 20,000 ft, T7N-R63W Secs 1, 2, 11, 12, 13, 14, 24",
+    # Dec 14 re-check: one modern-design curve for every Blacktip well instead of separate Nio B / Nio C curves (the B fit set was
+    # mostly 2017 SM 7,400 ft wells, the C set mostly 2025 Bison wells, so the split was vintage, not zone). Fit set = Bison's 2025
+    # wells around the unit (Triggerfish 7-63, Barracuda 7-62, Whitetail Fed 7-62: 12-13 months, Nio A / B / C) for the early level,
+    # plus the only long-history modern wells in the area for b: Chevron Wells Ranch AE29 (Aug-19, 86 months) and Bison Whitetail A-4-9 (Nov-18).
+    fit_apis=["0512352768", "0512352765", "0512352764", "0512352766", "0512352763", "0512352761", "0512352767", "0512352762",
+              "0512352800", "0512352801", "0512352802", "0512352803", "0512352804", "0512352805", "0512352806", "0512352807",
+              "0512352657", "0512352658", "0512352659", "0512352660", "0512352661", "0512352662",
+              "0512338643", "0512338648", "0512348166", "0512338651", "0512348162", "0512346836"], zone_name="Niobrara"),
 }
 FP_FROM = "2020-01"
 def ok(r):
@@ -48,6 +56,14 @@ def build(deal_dir, key, subject, extra_py=""):
         if zn and ok(r) and a in prod: cand[zn].append((float(r["DistanceMi"]), a))
     zones, notes = {}, {}
     want = {v[1] for v in subject.values()}
+    if c.get("fit_apis"):
+        from common import dist, mid
+        fa = [a for a in c["fit_apis"] if a in H and a in prod]
+        for a in fa: H[a]["DistanceMi"] = str(round(dist(c["centroid"][0], c["centroid"][1], *mid(H[a])), 2))
+        zones[c["zone_name"]] = dict(radius="7 mi (hand-picked modern-design set)",
+            note="One modern-design curve for all zones (Dec 14 re-check): Bison 2025 Triggerfish / Barracuda / Whitetail Fed + Chevron Wells Ranch AE29 (2019) + Bison Whitetail A-4-9 (2018)",
+            fit=fa, fit_10mi=[])
+        cand = {}
     for zn, L in cand.items():
         if zn not in want: continue
         five = [a for d, a in L if d <= 5]

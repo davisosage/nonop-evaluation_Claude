@@ -28,6 +28,6 @@ ACACIA = {"0512352632": ("ACACIA 17-14HZ (producing Jun-25)", "Niobrara B", 40.1
           "0512352620": ("ACACIA 17-6HZ (Codell; on the Nio B curve)", "Niobrara B", 40.134146, -104.467812, 40.095116, -104.458599, 10336),
           "0512352621": ("ACACIA 17-7HZ (Codell; on the Nio B curve)", "Niobrara B", 40.134182, -104.467786, 40.15266, -104.458311, 10318),
           "0512352624": ("ACACIA 17-8HZ", "Niobrara C", 40.134218, -104.467759, 40.094982, -104.453903, 10133)}
-_BZ = ["Niobrara B", "Niobrara C", "Niobrara B", "Niobrara C", "Niobrara B", "Niobrara C", "Niobrara B", "Niobrara C"]
+_BZ = ["Niobrara"] * 8   # landing zones unknown (Dec 14 re-check: one modern-design curve for all 16)
 BLACKTIP = {**{f"BT{k + 1}": (f"BLACKTIP {k + 1} (assumed)", z, 40.5880, -104.390 - 0.0028 * k, 40.5465, -104.390 - 0.0028 * k, 15000) for k, z in enumerate(_BZ)},
             **{f"BT4{k + 1}": (f"BLACKTIP 4.0 {k + 1} (assumed)", z, 40.5880, -104.412 - 0.0028 * k, 40.5330, -104.412 - 0.0028 * k, 20000) for k, z in enumerate(_BZ)}}

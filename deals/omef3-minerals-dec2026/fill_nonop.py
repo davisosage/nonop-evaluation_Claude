@@ -31,7 +31,7 @@ DEALS = {
     timing="First production Jan 1, 2028 for the 8 permits (Davis 12/14); 17-14HZ has produced since Jun-25 (month 0 picks it up at producing month 20)."),
  "blacktip": dict(dir="beckman-blacktip", S=N.BLACKTIP, nri=0.000428296095, op="Bison", seller="Beckman Johnston",
     title="Beckman Johnston: Bison Blacktip / Blacktip 4.0, 16 wells (permits in process), T7N-R63W Secs 1, 2, 11-14, 24, minerals",
-    nri_note="Interest: NRI {pct} on all 16 wells (Davis 12/14; property file). Wells not in Enverus: zones (Niobrara B / C) and spacing ASSUMED; 8 x 15,000 ft and 8 x 20,000 ft per the file.",
+    nri_note="Interest: NRI {pct} on all 16 wells (Davis 12/14; property file). Wells not in Enverus: 8 x 15,000 ft and 8 x 20,000 ft per the file; landing zones and positions ASSUMED, so every well runs on one modern-design Niobrara curve (Bison 2025 wells around the unit + 2018-19 long-history wells).",
     spud=D(2028, 7, 1), frac=D(2028, 10, 1), fs=D(2029, 1, 1), status="Permits in process", ovr=BISON,
     timing="First production Jan 1, 2029 (property file); spud Jul-28 / frac Oct-28 assumed."),
 }
@@ -78,10 +78,12 @@ for k, g in enumerate(groups):
     nri = sum((0.00002226 if a == "0512352632" else NRI) for a, _ in g)
     fs = D(2025, 6, 1) if any(a == "0512352632" for a, _ in g) else c["fs"]
     sp = D(2024, 12, 14) if fs < D(2026, 1, 1) else c["spud"]; fr = D(2025, 4, 28) if fs < D(2026, 1, 1) else c["frac"]
+    if key == "blacktip" and lat >= 19000:
+        c = dict(c, timing=c["timing"] + " 20,000 ft (4-mile) wells at 0.85 x the linear-scaled curve (Davis's EOG Denali convention, Dec 2026): no 4-mile DJ history to prove linear scaling.")
     note = ((f"{n} WELLS ON ONE ROW (template holds 10): mineral NRI x {n}, average lateral. " if n > 1 else "") + c["nri_note"].format(pct=pct)
             + " " + c["timing"])
     vals = dict(C=names[:120], D=(g[0][0] if g[0][0][:2] == "05" and n == 1 else None), E=lat, F=0, G=0.8, I=0, J=0, K=0, N=sp, O=fr, P=fs,
-                Q=round(sum(HC[key][0].get(a, 0) for a, _ in g) / n, 4), R=1, S=("Producing" if fs < D(2026, 1, 1) else c["status"]), T=note[:1000], U=nri, X=g[0][1][1])
+                Q=round(sum(HC[key][0].get(a, 0) for a, _ in g) / n, 4), R=(0.85 if key == "blacktip" and lat >= 19000 else 1), S=("Producing" if fs < D(2026, 1, 1) else c["status"]), T=note[:1000], U=nri, X=(None if key == "blacktip" else g[0][1][1]))
     for col, v in vals.items(): W[f"{col}{r}"] = v
     for col in "NOP": W[f"{col}{r}"].number_format = "mmm-yy"
 I = wb["Inputs"]

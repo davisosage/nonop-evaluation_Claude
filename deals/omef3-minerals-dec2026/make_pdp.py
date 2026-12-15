@@ -8,6 +8,12 @@ from deals_cfg import PDP, STUB_OVERRIDE
 DEALS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 H = os.path.dirname(os.path.abspath(__file__))
 LAST = "2026-09"
+# Modern long-history offsets for the young Bison wells north of Greeley (7N-62/63W): the default pick (nearest 25, 2014+) was
+# mostly 2014 Crow Creek / Wells Ranch ~4,000 ft wells, whose shape pinned b at 0.01-0.17 on Triggerfish and Barracuda (Dec 14 re-check).
+# Area D has only these 6 wells from 2018-24 with >= 7,000 ft laterals and >= 1,100 lb/ft: Chevron Wells Ranch AE29 (Aug-19, 10.6-10.9k ft,
+# 86 months) and Bison Whitetail A-4-9 (Nov-18, 9.5k ft, 95 months).
+MODERN_D = ["0512338643", "0512338648", "0512348166", "0512338651", "0512348162", "0512346836"]
+OFFSET_OVERRIDE = {"mueller-triggerfish": MODERN_D, "omef2-barracuda": MODERN_D, "susan-rand": [a for a in MODERN_D if a != "0512346836"]}
 BISON = {"odiff": -2.89, "ogath": 0, "gp": 2.44, "tax1": 0.0493, "tax2": 0.0493}
 OXY = {"odiff": -2.82, "ogath": 0}
 INPUTS = {"jeff-ford-benelli": BISON, "huett-dittmer": BISON, "omef2-barracuda": BISON, "mueller-triggerfish": BISON,
@@ -61,9 +67,10 @@ def main(slug):
            'PRICE_DECK = "prices/deck_2026-12-11_wti70.csv"   # NYMEX strip 12/11/26, WTI held at $70 from Dec-27 (Davis 12/14)',
            f'LAST_MONTH = "{LAST}"', f"ZONE_GROUPS = {ZG!r}", "SUBJECT = {"] + L + ["}", "OFFSETS = {"]
     used = []
-    for a in S["offsets"]:
+    last_sub = max(L_[L_.index('"20') + 1:L_.index('"20') + 8] for L_ in L)
+    for a in OFFSET_OVERRIDE.get(slug, S["offsets"]):
         r = A.get(a) or HD.get(a)
-        if not r or a not in prod or r["FirstProdDate"][:7] >= first_sub: continue
+        if not r or a not in prod or r["FirstProdDate"][:7] >= (last_sub if slug in OFFSET_OVERRIDE else first_sub): continue
         f, o, g, d = series(prod[a], max(prod[a])); DAYS[a] = d; used.append(a)
         out.append(f'"{a}": ({r["WellName"]!r}, {float(r["LateralLength_FT"] or 5000)}, "{f}", {o}, {g}, {r["ENVInterval"]!r}, {float(r["DistanceMi"])}),')
     out += ["}", "DAYS = {" + ", ".join(f'"{a}": {d}' for a, d in DAYS.items()) + "}"]

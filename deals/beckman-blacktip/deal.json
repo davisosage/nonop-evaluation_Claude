@@ -6,7 +6,7 @@
  "basin": "DJ (CO)",
  "wells": [
   {
-   "name": "BLACKTIP 1 (assumed) + BLACKTIP 3 (assumed)",
+   "name": "BLACKTIP 1 (assumed) + BLACKTIP 2 (assumed)",
    "api": "",
    "lat_ft": 15000.0,
    "wi": 0.0,
@@ -15,10 +15,10 @@
    "first_sales_month_index": 24,
    "haircut": 0.025,
    "tc_factor": 1.0,
-   "zone": "Niobrara B"
+   "zone": "Niobrara"
   },
   {
-   "name": "BLACKTIP 5 (assumed) + BLACKTIP 7 (assumed)",
+   "name": "BLACKTIP 3 (assumed) + BLACKTIP 4 (assumed)",
    "api": "",
    "lat_ft": 15000.0,
    "wi": 0.0,
@@ -27,10 +27,34 @@
    "first_sales_month_index": 24,
    "haircut": 0.025,
    "tc_factor": 1.0,
-   "zone": "Niobrara B"
+   "zone": "Niobrara"
   },
   {
-   "name": "BLACKTIP 4.0 1 (assumed) + BLACKTIP 4.0 3 (assumed)",
+   "name": "BLACKTIP 5 (assumed) + BLACKTIP 6 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00085659219,
+   "first_sales_month_index": 24,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara"
+  },
+  {
+   "name": "BLACKTIP 7 (assumed) + BLACKTIP 8 (assumed)",
+   "api": "",
+   "lat_ft": 15000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.00085659219,
+   "first_sales_month_index": 24,
+   "haircut": 0.025,
+   "tc_factor": 1.0,
+   "zone": "Niobrara"
+  },
+  {
+   "name": "BLACKTIP 4.0 1 (assumed) + BLACKTIP 4.0 2 (assumed)",
    "api": "",
    "lat_ft": 20000.0,
    "wi": 0.0,
@@ -38,11 +62,11 @@
    "mineral_nri": 0.00085659219,
    "first_sales_month_index": 24,
    "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara B"
+   "tc_factor": 0.85,
+   "zone": "Niobrara"
   },
   {
-   "name": "BLACKTIP 4.0 5 (assumed) + BLACKTIP 4.0 7 (assumed)",
+   "name": "BLACKTIP 4.0 3 (assumed) + BLACKTIP 4.0 4 (assumed)",
    "api": "",
    "lat_ft": 20000.0,
    "wi": 0.0,
@@ -50,47 +74,11 @@
    "mineral_nri": 0.00085659219,
    "first_sales_month_index": 24,
    "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara B"
+   "tc_factor": 0.85,
+   "zone": "Niobrara"
   },
   {
-   "name": "BLACKTIP 2 (assumed) + BLACKTIP 4 (assumed)",
-   "api": "",
-   "lat_ft": 15000.0,
-   "wi": 0.0,
-   "lease_nri": 0.8,
-   "mineral_nri": 0.00085659219,
-   "first_sales_month_index": 24,
-   "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara C"
-  },
-  {
-   "name": "BLACKTIP 6 (assumed) + BLACKTIP 8 (assumed)",
-   "api": "",
-   "lat_ft": 15000.0,
-   "wi": 0.0,
-   "lease_nri": 0.8,
-   "mineral_nri": 0.00085659219,
-   "first_sales_month_index": 24,
-   "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara C"
-  },
-  {
-   "name": "BLACKTIP 4.0 2 (assumed)",
-   "api": "",
-   "lat_ft": 20000.0,
-   "wi": 0.0,
-   "lease_nri": 0.8,
-   "mineral_nri": 0.000428296095,
-   "first_sales_month_index": 24,
-   "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara C"
-  },
-  {
-   "name": "BLACKTIP 4.0 4 (assumed)",
+   "name": "BLACKTIP 4.0 5 (assumed)",
    "api": "",
    "lat_ft": 20000.0,
    "wi": 0.0,
@@ -98,8 +86,8 @@
    "mineral_nri": 0.000428296095,
    "first_sales_month_index": 24,
    "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara C"
+   "tc_factor": 0.85,
+   "zone": "Niobrara"
   },
   {
    "name": "BLACKTIP 4.0 6 (assumed)",
@@ -110,8 +98,20 @@
    "mineral_nri": 0.000428296095,
    "first_sales_month_index": 24,
    "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara C"
+   "tc_factor": 0.85,
+   "zone": "Niobrara"
+  },
+  {
+   "name": "BLACKTIP 4.0 7 (assumed)",
+   "api": "",
+   "lat_ft": 20000.0,
+   "wi": 0.0,
+   "lease_nri": 0.8,
+   "mineral_nri": 0.000428296095,
+   "first_sales_month_index": 24,
+   "haircut": 0.025,
+   "tc_factor": 0.85,
+   "zone": "Niobrara"
   },
   {
    "name": "BLACKTIP 4.0 8 (assumed)",
@@ -122,8 +122,8 @@
    "mineral_nri": 0.000428296095,
    "first_sales_month_index": 24,
    "haircut": 0.025,
-   "tc_factor": 1.0,
-   "zone": "Niobrara C"
+   "tc_factor": 0.85,
+   "zone": "Niobrara"
   }
  ],
  "valuation_month": "2027-01-01",
@@ -138,123 +138,102 @@
   "offsets_shaped": 20,
   "wells": [
    {
-    "well": "BLACKTIP 1 (assumed) + BLACKTIP 3 (assumed)",
+    "well": "BLACKTIP 1 (assumed) + BLACKTIP 2 (assumed)",
     "lat_ft": 15000.0,
     "mode": "shaped",
     "early_x_linear": 0.75,
-    "oil_s": 0.6932807260797255
+    "oil_s": 0.5806968262831477
    },
    {
-    "well": "BLACKTIP 5 (assumed) + BLACKTIP 7 (assumed)",
+    "well": "BLACKTIP 3 (assumed) + BLACKTIP 4 (assumed)",
     "lat_ft": 15000.0,
     "mode": "shaped",
     "early_x_linear": 0.75,
-    "oil_s": 0.6932807260797255
+    "oil_s": 0.5806968262831477
    },
    {
-    "well": "BLACKTIP 4.0 1 (assumed) + BLACKTIP 4.0 3 (assumed)",
-    "lat_ft": 20000.0,
-    "mode": "shaped",
-    "early_x_linear": 0.675,
-    "oil_s": 0.608431343125508
-   },
-   {
-    "well": "BLACKTIP 4.0 5 (assumed) + BLACKTIP 4.0 7 (assumed)",
-    "lat_ft": 20000.0,
-    "mode": "shaped",
-    "early_x_linear": 0.675,
-    "oil_s": 0.608431343125508
-   },
-   {
-    "well": "BLACKTIP 2 (assumed) + BLACKTIP 4 (assumed)",
+    "well": "BLACKTIP 5 (assumed) + BLACKTIP 6 (assumed)",
     "lat_ft": 15000.0,
     "mode": "shaped",
     "early_x_linear": 0.75,
-    "oil_s": 0.53618673210246
+    "oil_s": 0.5806968262831477
    },
    {
-    "well": "BLACKTIP 6 (assumed) + BLACKTIP 8 (assumed)",
+    "well": "BLACKTIP 7 (assumed) + BLACKTIP 8 (assumed)",
     "lat_ft": 15000.0,
     "mode": "shaped",
     "early_x_linear": 0.75,
-    "oil_s": 0.53618673210246
+    "oil_s": 0.5806968262831477
    },
    {
-    "well": "BLACKTIP 4.0 2 (assumed)",
+    "well": "BLACKTIP 4.0 1 (assumed) + BLACKTIP 4.0 2 (assumed)",
     "lat_ft": 20000.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.4424790839140308
+    "oil_s": 0.4872917223829456
    },
    {
-    "well": "BLACKTIP 4.0 4 (assumed)",
+    "well": "BLACKTIP 4.0 3 (assumed) + BLACKTIP 4.0 4 (assumed)",
     "lat_ft": 20000.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.4424790839140308
+    "oil_s": 0.4872917223829456
+   },
+   {
+    "well": "BLACKTIP 4.0 5 (assumed)",
+    "lat_ft": 20000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.675,
+    "oil_s": 0.4872917223829456
    },
    {
     "well": "BLACKTIP 4.0 6 (assumed)",
     "lat_ft": 20000.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.4424790839140308
+    "oil_s": 0.4872917223829456
+   },
+   {
+    "well": "BLACKTIP 4.0 7 (assumed)",
+    "lat_ft": 20000.0,
+    "mode": "shaped",
+    "early_x_linear": 0.675,
+    "oil_s": 0.4872917223829456
    },
    {
     "well": "BLACKTIP 4.0 8 (assumed)",
     "lat_ft": 20000.0,
     "mode": "shaped",
     "early_x_linear": 0.675,
-    "oil_s": 0.4424790839140308
+    "oil_s": 0.4872917223829456
    }
   ]
  },
  "net_capex": 0,
- "asking_price": 94529.0,
+ "asking_price": 117334.0,
  "base_case": "strip, asking price",
- "irr": 0.20000069860206238,
- "moic": 2.9929809197729145,
- "npv10": 49954.51903289051,
+ "irr": 0.19999920339866195,
+ "moic": 3.0936971316414206,
+ "npv10": 63425.34156051808,
  "payout_months": 23,
- "max_for_20pct_irr": 94529.23932997085,
+ "max_for_20pct_irr": 117333.65727102043,
  "summary_c7_solved_premium": null,
  "max_for_20pct_irr_units": "$",
  "type_curve": {
-  "fit_wells": 20,
-  "low_confidence": true,
+  "fit_wells": 28,
+  "low_confidence": false,
   "tc_multiplier": 1,
-  "zones": [
-   {
-    "name": "Niobrara B",
-    "radius": "5 mi",
-    "fit_wells": 20,
-    "low_confidence": false,
-    "oil_eur_per_10k": 167779.738366,
-    "gas_eur_per_10k": 1021559.5736809999,
-    "oil_b": 0.5994725282165007,
-    "gas_b": 1.125258594059995,
-    "wells": 4
-   },
-   {
-    "name": "Niobrara C",
-    "radius": "5 mi",
-    "fit_wells": 14,
-    "low_confidence": true,
-    "oil_eur_per_10k": 481519.926032,
-    "gas_eur_per_10k": 2391760.240946,
-    "oil_b": 1.4371995913404547,
-    "gas_b": 1.6724162470821722,
-    "wells": 6
-   }
-  ],
-  "oil_eur_per_10k": 167779.738366,
-  "gas_eur_per_10k": 1021559.5736809999,
-  "oil_b": 0.5994725282165007,
-  "gas_b": 1.125258594059995,
+  "zones": [],
+  "oil_eur_per_10k": 453148.665049,
+  "gas_eur_per_10k": 2348882.238416,
+  "oil_b": 1.2278283445967244,
+  "gas_b": 1.2548554540170327,
   "ten_mile_wells": null
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "OMEF III minerals package. NRI 0.000428296 all 16 wells (Davis). 7N-63W Secs 1, 2, 11-14, 24; zones assumed. First prod Jan-29."
+ "notes": "OMEF III minerals package. NRI 0.000428296 all 16 wells (Davis). 7N-63W Secs 1, 2, 11-14, 24; zones assumed. First prod Jan-29. Dec 14 re-check: one modern curve (Bison 2025 Triggerfish/Barracuda/Whitetail Fed + 2018-19 long-history wells), 4-mile wells 0.85x.",
+ "package": "omef3-minerals-dec2026",
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
 }

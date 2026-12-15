@@ -162,7 +162,5 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "OMEF III minerals package. SM / Civitas stub NRIs; extras not modeled (Davis).",
- "package": "omef3-minerals-dec2026",
- "strip": "strip 2026-12-11, WTI held at $70 from Dec-27"
+ "notes": "OMEF III minerals package. SM / Civitas stub NRIs; extras not modeled (Davis)."
 }

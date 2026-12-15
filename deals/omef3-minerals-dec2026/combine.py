@@ -192,7 +192,8 @@ def write(flows, meta):
              "- Interests: stub decimals from the Dec-2026 Oxy, Bison, SM, Anschutz, Civitas statements where shown, else the OMEF III property file (APO_NRI). Parsnip: 1.465 NMA x 12.5% / 1,280-ac DSU ASSUMED (no NRI in the file).",
              "- Realized terms: Bison (oil -$2.89, gas G&P $2.44/Mcf, taxes 4.93%), Oxy (oil -$2.82, no transport to the royalty), Anschutz WY (oil -$3.64, taxes 11.2%) from the stubs; basin defaults elsewhere.",
              "- Left out: Hansen O / Hansen BC O / Bernhardt 24-1 (P&A); SM / Civitas Ruh 6-62-11, SM Sullivan 4A-4K, Anadarko Westminster 11-25A, Perry 01-30-D (Davis: do not model).",
-             "- Parent haircuts: Parsnip 2.5-7.5%, Mountain View / Ruh / Blacktip 2.5%, Acacia 0-10% (17-14HZ inside the DSU). Blacktip zones and well positions assumed."]
+             "- Parent haircuts: Parsnip 2.5-7.5%, Mountain View / Ruh / Blacktip 2.5%, Acacia 0-10% (17-14HZ inside the DSU). Blacktip zones and well positions assumed.",
+             "- Dec 14 re-check: Triggerfish (Mueller) and Barracuda now decline on the only long-history modern wells nearby (Chevron Wells Ranch AE29 2019, Bison Whitetail A-4-9 2018) instead of 2014 ~4,000 ft wells; Blacktip runs all 16 wells on one curve from Bison's 2025 wells + those long-history wells, 4-mile wells at 0.85x."]
     for k, t in enumerate(notes):
         x = S.cell(r0 + len(ORDER) + 5 + k, 2, t); x.font = B if k == 0 else Font()
     S.column_dimensions["B"].width = 44; S.column_dimensions["C"].width = 38
