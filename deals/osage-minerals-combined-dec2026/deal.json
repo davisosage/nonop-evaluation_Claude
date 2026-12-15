@@ -1,0 +1,16 @@
+{
+ "evaluated": "2026-12-15",
+ "deal": "Osage combined minerals portfolio (Osage 2979 CO + OMEF III, 21 deals, Dec 2026)",
+ "type": "Package (Minerals: PDP + DUC + permitted)",
+ "basin": "DJ (CO) + Powder River (WY)",
+ "operator": "Oxy / Chevron / Bison / Verdad / SM / Civitas / Devon / Anschutz",
+ "model": "Osage Combined Minerals Portfolio Model.xlsx",
+ "components": ["osage-2979-co-minerals", "omef3-minerals-dec2026"],
+ "strip": "strip 2026-12-11, WTI held at $70 from Dec-27",
+ "effective": "2027-01",
+ "max_for_20pct_irr": 458375,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Roll-up of the two package models; each deal's cash flow from its own model engine."
+}
