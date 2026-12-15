@@ -35,10 +35,10 @@ WELLS = [  # name, API, permit lateral (casing point to TD MD), drilling AFE no.
 # and three 1st Three Forks wells; every Martens lateral crosses all of them at right angles. On the DSU's south line:
 # Chord's Ogden 41-9HU (Middle Bakken, 3-mile E-W, 2019, 678 lb/ft, 416 MBO cum, ~2,700 bbl/month) ~1,300 ft south of the
 # 9H along its whole lateral.
-HAIRCUT = {"3H": 0.20, "5H": 0.20, "7H": 0.20, "9H": 0.25}
+HAIRCUT = {"3H": 0.10, "5H": 0.10, "7H": 0.10, "9H": 0.125}   # Davis, Dec 15 2026: half the Dec 4 set (20 / 20 / 20 / 25%)
 NETCAPEX = sum(w[4] + COMP + FAC for w in WELLS) * WI
 FIT_N = len(dd.FIT_SET)
-DECK = "NYMEX settlement strip, Dec 3, 2026 (CME Group, latest posted when read 2026-12-04), held flat at the 2030 average after 2030"
+DECK = "NYMEX settlement strip, Dec 14, 2026 (CME Group, read 2026-12-15), held flat at the 2030 average after 2030"
 TIMING = ("Timing (SOGC letters / AFEs): spud Feb 21, 2027, drilling AFEs start Mar 14 / Mar 30 / Apr 15 / May 2, 2027 "
           "(drilling capex and the premium in those months), completion and facilities Jun-27 (frac Jun 15), first sales "
           "Sep-27 (flowback Aug 15, 2027; first full month).")
@@ -61,7 +61,7 @@ for k, (nm, api, lat, afe_no, drill, bhl, dm) in enumerate(WELLS):
             f"but the permits, AFEs and TVDs say Middle Bakken); modeled at 15,000 ft; permit lateral {lat:,} ft (3-mile; BHL {bhl}). "
             f"AFEs: drilling {afe_no} ${drill:,.2f}, completion ${COMP:,.0f}, facilities ${FAC:,.2f} (each well carries the "
             f"same facilities AFE for the 4-well bulk + test facility; modeled as billed per well, ASSUMPTION). WI {WI:.6%}, "
-            f"NRI {NRI:.6%} (lease NRI {LNRI:.1%}). Child haircut {HAIRCUT[sfx]:.0%}: crosses eight producing 1-mile N-S MB parents "
+            f"NRI {NRI:.6%} (lease NRI {LNRI:.1%}). Child haircut {HAIRCUT[sfx]*100:g}%: crosses eight producing 1-mile N-S MB parents "
             f"(2010-2017, ~2.0 MMBO cum)" + ("; plus Chord's Ogden 41-9HU (3-mile MB, 2019, 416 MBO) ~1,300 ft south along the whole lateral" if sfx == "9H" else "")
             + f". {TIMING}")
     vals = dict(C=nm, D=api, E=LAT15, F=WI, G=LNRI, I=round(drill, 2), J=COMP, K=FAC,
@@ -84,10 +84,13 @@ I["D10"] = ("Paid with each well's drilling capex (Mar-May 2027) on top of the n
 I["B11"] = f"Type curve multiplier (100% = 5 mi {ZONE} offsets base)"
 I["B13"] = f"Type curve (1 = 5 mi {ZONE} offsets base, 2 = Enverus fit-set P50 on our shape)"
 I["C18"] = "Working interest"
+LOE_FIXED, LOE_WATER = float(os.environ.get("LOE_FIXED", 9000)), float(os.environ.get("LOE_WATER", 2.00))
+I["E52"] = LOE_FIXED                            # Davis, Dec 15 2026: bring LOE down from the Williston default ($12,000)
+I["E56"] = LOE_WATER                            # and water from $2.60/bbl
 I["C19"] = "Williston (ND)"
 I["C20"] = 0
 I["C21"] = None
-I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells column Q (ASSUMPTION, Dec 4 2026): 3H / 5H / 7H 20%, 9H 25%. "
+I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells column Q (ASSUMPTION, Dec 4 2026): 3H / 5H / 7H 10%, 9H 12.5% (Davis, Dec 15 2026: half the Dec 4 set). "
             "Parents: eight producing 1-mile N-S SOGC MB wells inside the DSU (2010-2017, ~2.0 MMBO cum, plus the P&A'd 1-4H and "
             "three TF wells) crossed by every Martens lateral; Chord's Ogden 41-9HU (3-mile MB, 2019, 416 MBO) on the south line "
             "~1,300 ft from the 9H. The 0% and all-wells 15% cases are on Summary")
@@ -117,10 +120,11 @@ notes = [
     "- Laterals: wells and the type curve at 15,000 ft (permits 15,396 ft); only one 3-mile offset passes the screen, so the "
     "curve rests on 2-mile offsets moved to 3 miles on the lateral rule; oil b 1.16 climbs with the fit window",
     "- Parent-child: eight producing 1-mile N-S MB parents in the DSU (~2.0 MMBO) crossed by every lateral; Ogden 41-9HU "
-    "(2019) on the south line by the 9H; haircuts 3H / 5H / 7H 20%, 9H 25% (Wells Q). Some offsets are themselves infill",
+    "(2019) on the south line by the 9H; haircuts 3H / 5H / 7H 10%, 9H 12.5% (Wells Q; half the Dec 4 set). Some offsets are themselves infill",
     "- Spacing: 4 MB wells ~965 ft apart plus the section-line 1LNH (proposal to follow) on the north line; SOGC's design "
     "(1,500 lb/ft) is heavier than most offsets (median ~1,040 lb/ft)",
-    "- Price, cost and tax defaults are the Williston (ND) preset, not checked against SOGC's JIBs",
+    f"- LOE lowered for this deal (Davis, Dec 15): fixed ${LOE_FIXED:,.0f}/well/month and water ${LOE_WATER:.2f}/bbl (Williston "
+    "defaults $12,000 / $2.60); other price, cost and tax defaults are the Williston (ND) preset, not checked against SOGC's JIBs",
 ]
 for k in range(8):
     S[f"B{79 + k}"] = notes[k] if k < len(notes) else None

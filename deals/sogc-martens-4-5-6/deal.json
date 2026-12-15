@@ -1,7 +1,7 @@
 {
  "deal": "Martens 4-5-6 3H / 5H / 7H / 9H (Lime Rock Resources III-CV WI; SOGC LLC (Sinclair); Middle Bakken, Mountrail Co ND)",
  "model_file": "Martens 4-5-6 Williston Non-Op Model.xlsx",
- "evaluated": "2026-12-04",
+ "evaluated": "2026-12-15",
  "type": "Working interest",
  "basin": "Williston (ND)",
  "wells": [
@@ -13,7 +13,7 @@
    "lease_nri": 0.7999938910779194,
    "mineral_nri": 0.0,
    "first_sales_month_index": 9,
-   "haircut": 0.2,
+   "haircut": 0.1,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -25,7 +25,7 @@
    "lease_nri": 0.7999938910779194,
    "mineral_nri": 0.0,
    "first_sales_month_index": 9,
-   "haircut": 0.2,
+   "haircut": 0.1,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -37,7 +37,7 @@
    "lease_nri": 0.7999938910779194,
    "mineral_nri": 0.0,
    "first_sales_month_index": 9,
-   "haircut": 0.2,
+   "haircut": 0.1,
    "tc_factor": 1.0,
    "zone": null
   },
@@ -49,7 +49,7 @@
    "lease_nri": 0.7999938910779194,
    "mineral_nri": 0.0,
    "first_sales_month_index": 9,
-   "haircut": 0.25,
+   "haircut": 0.125,
    "tc_factor": 1.0,
    "zone": null
   }
@@ -98,12 +98,12 @@
  "net_capex": 53307.2845025952,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.08080342240909388,
- "moic": 1.3358120179176212,
- "npv10": -3142.2593827624364,
- "payout_months": 76,
- "max_for_20pct_irr": -0.07562368753539385,
- "summary_c7_solved_premium": -0.07562368753539385,
+ "irr": 0.11755838845531708,
+ "moic": 1.527743126808108,
+ "npv10": 2940.299626108144,
+ "payout_months": 58,
+ "max_for_20pct_irr": 0.008521080584025632,
+ "summary_c7_solved_premium": 0.008521080584025632,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 28,
@@ -119,6 +119,6 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Lime Rock Resources III-CV bid package (no ask). Wells and type curve at 15,000 ft (permits 15,396 ft); only 1 three-mile offset passes the screen, 27 two-mile offsets moved on the lateral rule. Oil b 1.16 (rises 0.20 at 18 mo -> 1.16 at 86 mo); gas b 1.24. Parent-child haircuts (Osage Manka assumption): 3H/5H/7H 20%, 9H 25% - eight producing 1-mile N-S SOGC MB parents (2010-2017, ~2.0 MMBO) inside the DSU crossed by every lateral; Chord Ogden 41-9HU (3-mile MB, 2019, 416 MBO) on the south line by the 9H. Max premium for 20%: -7.6% base; +18.8% with no haircut; +0.2% at 15% all wells; +6.4% at 10%. Facilities AFE $1.17MM on each well modeled per well (if one pad facility split 4 ways: +0.9% base / +29.7% no haircut). Strip Dec 3, 2026 (latest posted when read Dec 4).",
- "strip": "2026-12-03"
+ "notes": "Dec 15 2026 re-run (Davis): parent-child haircuts halved to 3H/5H/7H 10%, 9H 12.5%; LOE lowered for this deal to fixed $9,000/well/month and water $2.00/bbl (Williston defaults $12,000 / $2.60) -> LOE 18.1% of net revenue in years 1-3; strip Dec 14, 2026. Max premium for 20%: +0.9% (no haircut +13.2%; Dec 4 haircuts -11.5%; facilities AFE as one pad facility split 4 ways +10.1%). Wells and type curve at 15,000 ft (permits 15,396 ft); only 1 three-mile offset passes the screen. Oil b 1.16, gas b 1.24. Parents: eight producing 1-mile N-S SOGC MB wells (2010-2017, ~2.0 MMBO) crossed by every lateral; Chord Ogden 41-9HU on the south line by the 9H.",
+ "strip": "2026-12-14"
 }
