@@ -111,6 +111,7 @@ notes = [
     "- AFEs XX-178481-484.01 (9/14/26): 2H $10,489,841 (incl. pad, mob, road); 3H-5H from Davis's net table ($9.68-9.72MM); "
     "completion $6,604,754 each; overruns not modeled (Inputs C59)",
     "- Timing: closing and drilling capex Dec-26 (spud Oct 11-18, 2026), completion Mar-27, first sales Apr-27 (ASSUMPTION)",
+    "- Type curve: post-2020 Kraken offsets (Foster 4-9-16, Heen S, Heen) weighted 2x (Davis, Dec 15 2026); oil EUR +6% vs equal weights",
     "- Laterals: each well at its full permitted lateral (16,594-17,135 ft; Davis, Dec 15 2026); type curve fitted at 15,000 ft and moved to each lateral on the lateral rule; capex per the AFEs; gas b fits at the 2.0 cap (offsets' gas nearly flat "
     "for 2 years), see the b sensitivities",
     "- Parent-child: Buford 10-3 1H (2014) inside the DSU, Houston 11-2 1H (2013) to the east; haircuts 2H / 3H 7.5%, 4H 3.75%, "
@@ -128,6 +129,8 @@ T["B3"] = (f"5-mile radius comp standard. Enverus Developer API (Enverus connect
            f"first production 2019-01..2025-09 (12+ months by Sep 2026), lateral >= 5,000 ft, >= 900 lb/ft: {FIT_N} wells "
            f"({', '.join(ops)}). Fitted at 15,000 ft (3-mile basis; wells then moved to their permitted laterals): the 31 3-mile offsets (14,343-17,347 ft) "
            "are direct comparisons scaled per foot, the 14 2-mile / short offsets are moved to 15,000 ft on the lateral rule; "
+           "the 11 post-2020 Kraken offsets next to the DSU (Foster 4-9-16 #1-4H, Heen S 152-104-5-17 1H/2H, Heen South 5-8-17 #6H/7H, "
+           "Heen 153-104-35-26 3H/4H, Heen 35-26 #5H) count 2x in the monthly mean (Davis, Dec 15 2026); "
            "the curve is then moved to this 10,000 ft basis. Partial first months scaled on ProducingDays. Enverus EUR fields "
            "are blank on this subscription, so the guardrail is off.")
 wb.save(f)

@@ -70,55 +70,55 @@
     "lat_ft": 17135.0,
     "mode": "shaped",
     "early_x_linear": 0.717975,
-    "oil_s": 0.6495981873604869
+    "oil_s": 0.6456089994232259
    },
    {
     "well": "BUFORD 3-10-15F 3H",
     "lat_ft": 16806.0,
     "mode": "shaped",
     "early_x_linear": 0.72291,
-    "oil_s": 0.6552547143434021
+    "oil_s": 0.6513009347570843
    },
    {
     "well": "BUFORD 3-10-15F 4H",
     "lat_ft": 16594.0,
     "mode": "shaped",
     "early_x_linear": 0.72609,
-    "oil_s": 0.6589042259182568
+    "oil_s": 0.6549772881960809
    },
    {
     "well": "BUFORD 3-10-15F 5H",
     "lat_ft": 16658.0,
     "mode": "shaped",
     "early_x_linear": 0.72513,
-    "oil_s": 0.6578022692077097
+    "oil_s": 0.6538666014251017
    }
   ]
  },
  "net_capex": 493980.089042692,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.3943328272328477,
- "moic": 1.8015933821796266,
- "npv10": 266189.3676731653,
+ "irr": 0.4190840235222484,
+ "moic": 1.9065355794752257,
+ "npv10": 299279.67100050184,
  "payout_months": 20,
- "max_for_20pct_irr": 0.4850076859292655,
- "summary_c7_solved_premium": 0.4850076859292655,
+ "max_for_20pct_irr": 0.5291001389587827,
+ "summary_c7_solved_premium": 0.5291001389587827,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 45,
   "low_confidence": false,
   "tc_multiplier": 1,
   "zones": [],
-  "oil_eur_per_10k": 398672.722533,
-  "gas_eur_per_10k": 1629046.02229,
-  "oil_b": 0.5167430142834937,
-  "gas_b": 1.9999999979758594,
+  "oil_eur_per_10k": 423457.5067380001,
+  "gas_eur_per_10k": 1632636.4284350001,
+  "oil_b": 0.5668766694213108,
+  "gas_b": 1.9999999999972788,
   "ten_mile_wells": null
  },
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Dec 15 2026 re-run: each well at its full permitted lateral (16,594-17,135 ft), type curve fitted at 15,000 ft (3-mile offsets direct, 2-mile offsets moved on the lateral rule); NYMEX strip Dec 14 2026 with WTI held at $75 once it reaches $75 (May-27 on), HH on the strip; parent-child haircuts 2H/3H 7.5%, 4H 3.75%, 5H 2.5% (half the Dec 3 set); Williston default water $2.60/bbl gives LOE 19.9% of net revenue in years 1-3. Gas b at the 2.0 cap.",
+ "notes": "Dec 15 2026 re-run: each well at its full permitted lateral (16,594-17,135 ft), type curve fitted at 15,000 ft (3-mile offsets direct, 2-mile offsets moved on the lateral rule) with the 11 post-2020 Kraken offsets (Foster 4-9-16, Heen S, Heen) weighted 2x; NYMEX strip Dec 14 2026 with WTI held at $75 once it reaches $75 (May-27 on), HH on the strip; parent-child haircuts 2H/3H 7.5%, 4H 3.75%, 5H 2.5% (half the Dec 3 set); Williston default water $2.60/bbl gives LOE 19.9% of net revenue in years 1-3. Gas b at the 2.0 cap.",
  "strip": "2026-12-14 (deck_2026-12-14_wti75: WTI held at $75 from May-27)"
 }

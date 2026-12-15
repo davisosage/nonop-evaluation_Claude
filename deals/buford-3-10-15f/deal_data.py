@@ -62,6 +62,9 @@ FIT_SET = ['3310506463', '3310506168', '3310506137', '3310506167', '3310506118',
 MODEL_LATERAL = 15000   # 3-mile basis (Davis, Dec 3 2026: everything in the Buford model at 15,000 ft)
 DIRECT_BAND = 2500
 
+# Davis, Dec 15 2026: a little more weight on the post-2020 Kraken offsets next to the DSU (Foster 4-9-16, Heen S, Heen)
+WEIGHTS = {'3310506463': 2.0, '3310506168': 2.0, '3310506137': 2.0, '3310506167': 2.0, '3310506118': 2.0, '3310506117': 2.0, '3310505719': 2.0, '3310505683': 2.0, '3310505016': 2.0, '3310505015': 2.0, '3310506116': 2.0}   # 2x in the monthly mean
+
 ENV_EUR = {}   # Enverus EUR fields return blank on this subscription; guardrail off
 
 FIT_SET_10MI = []   # 45 wells inside 5 mi: no 10-mile comparison curve needed
