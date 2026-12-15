@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Osage minerals portfolio map</title>
+<meta name="claude:search" content="An interactive map of a minerals and royalty portfolio: every well lateral drawn from surface to bottom hole and coloured by status (producing, drilled but uncompleted, permitted), with numbered markers for each deal. People filter by status or package, zoom and pan, and click a deal to see its operator, county, well counts and value. Clean white map with green, amber and blue laterals, like a land or leasing map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e9f3ee);--mute:light-dark(#5b6170,#9fb2a8);--line:light-dark(#e3e6ea,#1d3328);--panel:light-dark(#f6f8f7,#0c1d15);--sig:#00a862;--mist:light-dark(#eafaf2,#0f2a1d);--pdp:#00a862;--duc:#e8890c;--per:#3466e0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:28px 0 18px}
+header h1{font-size:clamp(28px,4.2vw,46px);max-width:24ch}
+header p{color:var(--mute);margin:10px 0 0;max-width:72ch}
+.band{background:var(--sig);color:#fff}
+.band .wrap{display:flex;flex-wrap:wrap;gap:14px 40px;padding-top:16px;padding-bottom:16px;align-items:baseline}
+.fig b{display:block;font:600 clamp(26px,3.4vw,38px)/1.05 "Space Grotesk",sans-serif}
+.fig span{font-size:14px;opacity:.9}
+</style>
+<header class="wrap">
+<h1>239 wells across 21 deals, almost all in Weld County</h1>
+<p>Every lateral in both packages, drawn surface to bottom hole and coloured by status. Two OMEF II units sit in the Powder River Basin, Wyoming (inset). Numbers mark each deal; click one to zoom in and see its details.</p>
+</header>
+<div class="band"><div class="wrap">
+<div class="fig"><b>$500,778</b><span>Selected value: PV15 producing + PV20 DUC / permitted</span></div>
+<div class="fig"><b>146</b><span>Producing wells</span></div>
+<div class="fig"><b>42</b><span>DUCs</span></div>
+<div class="fig"><b>51</b><span>Permitted</span></div>
+</div></div>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 0}
+.chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--bg);cursor:pointer}
+.chip[aria-pressed=false]{opacity:.45}
+.chip i{width:22px;height:4px;border-radius:2px;display:inline-block}
+.chip:focus-visible,.zb:focus-visible,.deal:focus-visible{outline:3px solid var(--sig);outline-offset:2px}
+.sep{width:1px;height:28px;background:var(--line);margin:0 4px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:minmax(0,1fr)}}
+.mapbox{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel);touch-action:none}
+#map{display:block;width:100%;height:min(72vh,680px);cursor:grab}
+#map.drag{cursor:grabbing}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.zb{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);font-size:20px;cursor:pointer}
+.inset{position:absolute;left:10px;top:10px;width:min(34%,230px);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px}
+.inset svg{display:block;width:100%;height:auto}
+.inset small{display:block;font-size:12px;color:var(--mute);padding:0 2px 4px}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:260px;display:none;z-index:3}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+</style>
+<main class="wrap">
+<div class="tools" id="tools">
+<button class="chip" data-s="PDP" aria-pressed="true"><i style="background:var(--pdp)"></i>Producing 146</button>
+<button class="chip" data-s="DUC" aria-pressed="true"><i style="background:var(--duc)"></i>DUC 42</button>
+<button class="chip" data-s="Permit" aria-pressed="true"><i style="background:var(--per)"></i>Permitted 51</button>
+<span class="sep"></span>
+<button class="chip" data-p="Osage 2979 CO" aria-pressed="true">Osage 2979 CO</button>
+<button class="chip" data-p="OMEF III" aria-pressed="true">OMEF III</button>
+</div>
+<div class="grid">
+<div>
+<div class="mapbox" id="box">
+<svg id="map" role="img" aria-label="Map of well laterals in Weld County, Colorado"></svg>
+<div class="zoom"><button class="zb" id="zin" aria-label="Zoom in">+</button><button class="zb" id="zout" aria-label="Zoom out">−</button><button class="zb" id="zre" aria-label="Reset view">⟲</button></div>
+<div class="inset"><small>Powder River Basin, WY (not to main scale)</small><svg id="wy" viewBox="0 0 230 150"></svg></div>
+<div id="tip"></div>
+</div>
+<p class="note">Laterals from Enverus well headers (surface to bottom-hole location). Blacktip (7N-63W) and Windflower South (8N-65W) are not yet permitted in Enverus; their laterals are drawn from the section descriptions (Blacktip: 8 wells in Secs 2-11-14, 8 in Secs 1-12-13-24; Windflower: Secs 34-36) and are approximate (dashed). Town markers for reference.</p>
+</div>
+<style>
+.side{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.side h2{font-size:18px;padding:12px 14px;border-bottom:1px solid var(--line)}
+#list{max-height:min(72vh,640px);overflow:auto}
+.deal{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:2px 10px;width:100%;text-align:start;padding:10px 14px;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;min-height:44px}
+.deal:hover,.deal.on{background:var(--mist)}
+.deal .n{grid-row:span 2;width:26px;height:26px;border-radius:13px;background:var(--ink);color:var(--bg);font:600 13px/26px Inter,sans-serif;text-align:center}
+.deal .t{font-weight:600;font-size:15px}
+.deal .v{font-weight:600;font-size:15px;text-align:end}
+.deal .s{grid-column:2/4;font-size:13px;color:var(--mute)}
+.deal.off{opacity:.35}
+</style>
+<aside class="side"><h2>Deals, by selected value</h2><div id="list"></div></aside>
+</div>
+
+<style>
+#info{margin:18px 0 40px;padding:16px 18px;border-left:4px solid var(--sig);background:var(--mist);border-radius:0 8px 8px 0;min-height:64px}
+#info h2{font-size:22px;margin-bottom:6px}
+#info p{margin:0;font-size:15px}
+</style>
+<section id="info" aria-live="polite"><h2>Pick a deal</h2><p>Click a numbered marker or a deal in the list to zoom to its wells.</p></section>
+</main>
+
+<script>
+{
+const D=__DATA__, TOWNS=__TOWNS__, WY=__WY__;
+const COL={PDP:"var(--pdp)",DUC:"var(--duc)",Permit:"var(--per)"}, LAB={PDP:"Producing",DUC:"DUC",Permit:"Permitted"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=v=>"$"+Math.round(v).toLocaleString("en-US");
+const NS="http://www.w3.org/2000/svg";
+const svg=document.getElementById("map"), wy=document.getElementById("wy"), tip=document.getElementById("tip"), box=document.getElementById("box");
+const K=Math.cos(40.3*Math.PI/180), S=1000;
+const X=lon=>(lon+105.05)*K*S, Y=lat=>(40.70-lat)*S;
+const co=D.deals.map((d,i)=>i).filter(i=>D.deals[i].st==="CO");
+const order=D.deals.map((d,i)=>i).sort((a,b)=>D.deals[b].v-D.deals[a].v);
+const num={}; order.forEach((i,k)=>num[i]=k+1);
+const ctr=i=>{const w=D.wells.filter(w=>w[0]===i);let a=0,b=0;w.forEach(x=>{a+=x[3][0]+x[3][2];b+=x[3][1]+x[3][3]});return[a/(2*w.length),b/(2*w.length)]};
+const C=D.deals.map((d,i)=>ctr(i));
+const st={s:new Set(["PDP","DUC","Permit"]),p:new Set(["Osage 2979 CO","OMEF III"]),sel:null};
+// base view
+const V0=[X(-105.03),Y(40.68),X(-103.98)-X(-105.03),Y(39.96)-Y(40.68)];
+let V=V0.slice();
+const g=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e};
+// graticule
+const grid=g("g",{});
+for(let lat=40.0;lat<=40.6001;lat+=0.1){g("line",{x1:X(-105.05),x2:X(-103.9),y1:Y(lat),y2:Y(lat),stroke:"var(--line)","vector-effect":"non-scaling-stroke"},grid);}
+for(let lon=-105.0;lon<=-104.0001;lon+=0.1){g("line",{y1:Y(40.72),y2:Y(39.9),x1:X(lon),x2:X(lon),stroke:"var(--line)","vector-effect":"non-scaling-stroke"},grid);}
+const lab=g("g",{fill:"var(--mute)"});
+const gl=[];
+for(let lat=40.0;lat<=40.6001;lat+=0.1) gl.push(["lat",lat]);
+for(let lon=-105.0;lon<=-104.0001;lon+=0.2) gl.push(["lon",lon]);
+const gt=gl.map(([k,v])=>{const t=g("text",{},lab);t.textContent=k==="lat"?v.toFixed(1)+"°N":(-v).toFixed(1)+"°W";t.dataset.k=k;t.dataset.v=v;return t});
+// towns
+const tw=g("g",{});
+const tl=TOWNS.map(([n,la,lo])=>{g("circle",{cx:X(lo),cy:Y(la),r:3,fill:"var(--mute)",class:"tdot"},tw);const t=g("text",{x:X(lo),y:Y(la),fill:"var(--mute)"},tw);t.textContent=n;return t});
+// wells
+const wl=g("g",{"stroke-linecap":"round"});
+const lines=D.wells.map(w=>{if(D.deals[w[0]].st!=="CO")return null;const c=w[3];const L=g("line",{x1:X(c[1]),y1:Y(c[0]),x2:X(c[3]),y2:Y(c[2]),stroke:COL[w[2]],"stroke-width":2.4,"vector-effect":"non-scaling-stroke"},wl);
+ if(D.deals[w[0]].a)L.setAttribute("stroke-dasharray","5 3");L.dataset.w=D.wells.indexOf(w);return L});
+// markers
+const mk=g("g",{});
+const marks=D.deals.map((d,i)=>{if(d.st!=="CO")return null;const G=g("g",{class:"mk",tabindex:0,role:"button","aria-label":d.n},mk);G.style.cursor="pointer";
+ const c=g("circle",{fill:"var(--ink)",stroke:"var(--bg)"},G);const t=g("text",{fill:"var(--bg)","text-anchor":"middle","font-weight":600},G);t.textContent=num[i];
+ G.addEventListener("click",()=>pick(i));G.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(i)}});return{G,c,t}});
+// scale bar
+const sb=g("g",{});const sbl=g("line",{stroke:"var(--ink)","stroke-width":3,"vector-effect":"non-scaling-stroke"},sb);const sbt=g("text",{fill:"var(--ink)"},sb);
+function draw(){
+ svg.setAttribute("viewBox",V.join(" "));
+ const u=Math.max(V[2]/svg.clientWidth,V[3]/svg.clientHeight);
+ gt.forEach(t=>{t.setAttribute("font-size",11*u);if(t.dataset.k==="lat"){t.setAttribute("x",V[0]+4*u);t.setAttribute("y",Y(+t.dataset.v)-3*u)}else{t.setAttribute("x",X(+t.dataset.v)+3*u);t.setAttribute("y",V[1]+V[3]-6*u)}});
+ tw.querySelectorAll(".tdot").forEach(c=>c.setAttribute("r",2.6*u));
+ tl.forEach((t,k)=>{t.setAttribute("font-size",12*u);t.setAttribute("x",X(TOWNS[k][2])+5*u);t.setAttribute("y",Y(TOWNS[k][1])+4*u)});
+ marks.forEach((m,i)=>{if(!m)return;const[x,y]=[X(C[i][1]),Y(C[i][0])];m.c.setAttribute("cx",x);m.c.setAttribute("cy",y);m.c.setAttribute("r",11*u);m.c.setAttribute("stroke-width",2*u);
+  m.t.setAttribute("x",x);m.t.setAttribute("y",y+4.2*u);m.t.setAttribute("font-size",12*u)});
+ // 5 or 10 mile bar
+ const mi=V[2]/(K*S)*53>30?10:(V[2]/(K*S)*53>8?2:1);
+ const bx=V[0]+16*u, by=V[1]+V[3]-48*u, L=mi/(69.17*K)*K*S;
+ sbl.setAttribute("x1",bx);sbl.setAttribute("x2",bx+L);sbl.setAttribute("y1",by);sbl.setAttribute("y2",by);
+ sbt.setAttribute("x",bx);sbt.setAttribute("y",by-6*u);sbt.setAttribute("font-size",12*u);sbt.textContent=mi+" mi";
+}
+function vis(){
+ D.wells.forEach((w,k)=>{const L=lines[k];if(!L)return;const d=D.deals[w[0]];const on=st.s.has(w[2])&&st.p.has(d.pkg);L.style.display=on?"":"none";
+  L.style.opacity=st.sel===null||st.sel===w[0]?1:.18});
+ marks.forEach((m,i)=>{if(!m)return;const d=D.deals[i];m.G.style.display=st.p.has(d.pkg)?"":"none";m.G.style.opacity=st.sel===null||st.sel===i?1:.35});
+ document.querySelectorAll(".deal").forEach(b=>{const i=+b.dataset.i;b.classList.toggle("on",st.sel===i);b.classList.toggle("off",!st.p.has(D.deals[i].pkg))});
+ drawWY();
+}
+// list
+const counts=d=>["PDP","DUC","Permit"].filter(s=>d.k[s]).map(s=>d.k[s]+" "+(s==="Permit"?"permitted":s)).join(" + ");
+document.getElementById("list").innerHTML=order.map(i=>{const d=D.deals[i];return `<button class="deal" data-i="${i}"><span class="n">${num[i]}</span><span class="t">${esc(d.n)}</span><span class="v">${fmt(d.v)}</span><span class="s">${esc(d.op)} · ${esc(d.co)}, ${esc(d.st)} · ${esc(counts(d))}</span></button>`}).join("");
+document.querySelectorAll(".deal").forEach(b=>b.addEventListener("click",()=>pick(+b.dataset.i)));
+function pick(i){
+ if(st.sel===i){st.sel=null;V=V0.slice();info(null);draw();vis();return}
+ st.sel=i;const d=D.deals[i];info(i);
+ if(d.st==="CO"){const w=D.wells.filter(w=>w[0]===i).map(w=>w[3]);const xs=w.flatMap(c=>[X(c[1]),X(c[3])]),ys=w.flatMap(c=>[Y(c[0]),Y(c[2])]);
+  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);const pad=Math.max(x1-x0,y1-y0)*0.9+18;
+  const cx=(x0+x1)/2,cy=(y0+y1)/2,ar=svg.clientWidth/svg.clientHeight;let w2=Math.max(x1-x0+2*pad,(y1-y0+2*pad)*ar);V=[cx-w2/2,cy-w2/ar/2,w2,w2/ar]}
+ draw();vis();
+}
+function info(i){
+ const el=document.getElementById("info");
+ if(i===null){el.innerHTML="<h2>Pick a deal</h2><p>Click a numbered marker or a deal in the list to zoom to its wells.</p>";return}
+ const d=D.deals[i];
+ el.innerHTML=`<h2>${num[i]}. ${esc(d.n)}</h2><p>${esc(d.pkg)} · Operator ${esc(d.op)} · ${esc(d.co)} County, ${esc(d.st)} · ${esc(counts(d))} · Selected value <b>${fmt(d.v)}</b>${d.a?" · Lateral positions approximate (not yet permitted in Enverus)":""}. Click again to zoom back out.</p>`;
+}
+// Wyoming inset
+function drawWY(){
+ const ws=D.wells.filter(w=>D.deals[w[0]].st==="WY");
+ const x=lo=>(lo+106.0)/1.1*230, y=la=>(43.85-la)/1.15*150;
+ let h="";WY.forEach(([n,la,lo])=>{h+=`<circle cx="${x(lo)}" cy="${y(la)}" r="2.2" fill="var(--mute)"/><text x="${x(lo)+4}" y="${y(la)+4}" font-size="10" fill="var(--mute)">${esc(n)}</text>`});
+ ws.forEach(w=>{const d=D.deals[w[0]];if(!st.s.has(w[2])||!st.p.has(d.pkg))return;const c=w[3];
+  h+=`<line x1="${x(c[1])}" y1="${y(c[0])}" x2="${x(c[3])}" y2="${y(c[2])}" stroke="${COL[w[2]]}" stroke-width="2.4" stroke-linecap="round" opacity="${st.sel===null||st.sel===w[0]?1:.25}"/>`});
+ D.deals.forEach((d,i)=>{if(d.st!=="WY"||!st.p.has(d.pkg))return;const cx=x(C[i][1])-14,cy=y(C[i][0]);
+  h+=`<g class="wmk" data-i="${i}" style="cursor:pointer"><circle cx="${cx}" cy="${cy}" r="9" fill="var(--ink)"/><text x="${cx}" y="${cy+3.5}" font-size="10" font-weight="600" text-anchor="middle" fill="var(--bg)">${num[i]}</text></g>`});
+ wy.innerHTML=h;wy.querySelectorAll(".wmk").forEach(m=>m.addEventListener("click",()=>pick(+m.dataset.i)));
+}
+// tooltip
+svg.addEventListener("pointermove",e=>{const t=e.target;let s="";
+ if(t.dataset&&t.dataset.w!==undefined){const w=D.wells[+t.dataset.w];s=`<b>${esc(w[1])}</b><br>${esc(D.deals[w[0]].n)} · ${LAB[w[2]]}`}
+ else{const G=t.closest&&t.closest(".mk");if(G){const i=marks.findIndex(m=>m&&m.G===G);const d=D.deals[i];s=`<b>${esc(d.n)}</b><br>${esc(d.op)} · ${esc(counts(d))}<br>${fmt(d.v)}`}}
+ if(!s||drag){tip.style.display="none";return}
+ const r=box.getBoundingClientRect();tip.innerHTML=s;tip.style.display="block";
+ let lx=e.clientX-r.left+12,ly=e.clientY-r.top+12;if(lx+tip.offsetWidth>r.width)lx-=tip.offsetWidth+24;tip.style.left=lx+"px";tip.style.top=ly+"px"});
+svg.addEventListener("pointerleave",()=>tip.style.display="none");
+// pan / zoom
+let drag=null;
+const toSvg=(cx,cy)=>{const r=svg.getBoundingClientRect();const u=Math.max(V[2]/r.width,V[3]/r.height);const ox=(r.width*u-V[2])/2,oy=(r.height*u-V[3])/2;return[V[0]-ox+(cx-r.left)*u,V[1]-oy+(cy-r.top)*u,u]};
+function zoom(f,cx,cy){const r=svg.getBoundingClientRect();const[px,py]=cx===undefined?[V[0]+V[2]/2,V[1]+V[3]/2]:toSvg(cx,cy);
+ const nw=Math.min(Math.max(V[2]*f,V0[2]/60),V0[2]*1.6),k=nw/V[2];V=[px-(px-V[0])*k,py-(py-V[1])*k,V[2]*k,V[3]*k];draw()}
+svg.addEventListener("wheel",e=>{e.preventDefault();zoom(e.deltaY>0?1.2:1/1.2,e.clientX,e.clientY)},{passive:false});
+const pts=new Map();
+svg.addEventListener("pointerdown",e=>{if(e.target.closest&&e.target.closest(".mk"))return;svg.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);
+ drag={x:e.clientX,y:e.clientY,V:V.slice(),moved:false,d:pts.size===2?dist():0};svg.classList.add("drag")});
+const dist=()=>{const p=[...pts.values()];return Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1])};
+svg.addEventListener("pointermove",e=>{if(!drag||!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);
+ if(pts.size===2){const d=dist();if(drag.d){const p=[...pts.values()];zoom(drag.d/d,(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2)}drag.d=d;return}
+ const r=svg.getBoundingClientRect(),u=Math.max(drag.V[2]/r.width,drag.V[3]/r.height);V=[drag.V[0]-(e.clientX-drag.x)*u,drag.V[1]-(e.clientY-drag.y)*u,drag.V[2],drag.V[3]];draw()});
+const up=e=>{pts.delete(e.pointerId);if(!pts.size){drag=null;svg.classList.remove("drag")}};
+svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+document.getElementById("zin").onclick=()=>zoom(1/1.5);document.getElementById("zout").onclick=()=>zoom(1.5);
+document.getElementById("zre").onclick=()=>{V=V0.slice();st.sel=null;info(null);draw();vis()};
+// filters
+document.querySelectorAll("#tools .chip").forEach(b=>b.addEventListener("click",()=>{const on=b.getAttribute("aria-pressed")==="true";b.setAttribute("aria-pressed",!on);
+ const set=b.dataset.s?st.s:st.p,key=b.dataset.s||b.dataset.p;on?set.delete(key):set.add(key);vis()}));
+const ro=new ResizeObserver(draw);ro.observe(svg);
+draw();vis();
+}
+</script>
+</body>
+</html>
