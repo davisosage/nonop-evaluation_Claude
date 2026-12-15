@@ -10,7 +10,8 @@ sys.path.insert(0, ".")
 import engine as E
 M = E.load_model("../deals/eog-denali-arches/EOG Denali Arches Powder River Non-Op Model.xlsx")
 o, g = M["oil"], M["gas"]
-ORRI, NRI_SOLD = 0.075, 0.80
+NRI_SOLD = float(sys.argv[1]) if len(sys.argv) > 1 else 0.80   # NRI delivered to the buyer
+ORRI = round(0.875 - NRI_SOLD, 4)                                  # ORRI kept = lease NRI 87.5% - NRI sold
 t = np.arange(400)
 pv = lambda cf, r: float((cf / (1 + r) ** ((t + 0.5) / 12)).sum())
 
@@ -29,16 +30,16 @@ keep = report("Keep the WI (87.5% NRI), 0% premium", cash(M["wells"], premium=0)
 ow = []
 for w in M["wells"]:
     w = copy.deepcopy(w); w["mnri"] = w["wi"] * ORRI; ow.append(w)
-orri = report("ORRI kept (7.5% x WI; bears G&P)", cash(ow, minerals=True, price=0, price_mult=1, min_gp=1))
+orri = report(f"ORRI kept ({ORRI:.1%} x WI; bears G&P)", cash(ow, minerals=True, price=0, price_mult=1, min_gp=1))
 orri_free = report("  same ORRI if cost-free (no G&P)", cash(ow, minerals=True, price=0, price_mult=1, min_gp=0))
 bw = []
 for w in M["wells"]:
     w = copy.deepcopy(w); w["lease_nri"] = NRI_SOLD; bw.append(w)
-buy = report("Buyer's WI at 80% NRI, 0% premium", cash(bw, premium=0))
+buy = report(f"Buyer WI at {NRI_SOLD:.1%} NRI, 0% premium", cash(bw, premium=0))
 r = E.run(M, o, g, wells=bw, premium=0)
 mp = E.max_premium(M, o, g, wells=bw)
 net = sum(w["wi"] * (w["drill"] + w["compl"] + w["fac"]) for w in bw)
-print(f"Buyer at 0% premium: IRR {r['irr']:.1%}, MOIC {r['moic']:.2f}x; max premium for 20% IRR {mp:.1%} of ${net:,.0f} net capex = ${mp * net:,.0f} "
+print(f"NRI sold {NRI_SOLD:.1%}, ORRI kept {ORRI:.1%}"); print(f"Buyer at 0% premium: IRR {r['irr']:.1%}, MOIC {r['moic']:.2f}x; max premium for 20% IRR {mp:.1%} of ${net:,.0f} net capex = ${mp * net:,.0f} "
       "(paid at drilling)")
 print(f"\nSell + keep ORRI: ORRI PV10 ${pv(orri, .10):,.0f} + promote (buyer PV20) ${pv(buy, .20):,.0f} = ${pv(orri, .10) + pv(buy, .20):,.0f}"
       f"   vs keep the WI: NPV10 ${pv(keep, .10):,.0f}")
