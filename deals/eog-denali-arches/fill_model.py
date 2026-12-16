@@ -1,6 +1,6 @@
 """Deal-specific workbook edits for EOG Denali 0223-01H / 0124-02H..05H (Niobrara B / A) and Arches 0409-17H / -18H
 (Frontier-Turner), T41N-R74W Sec 35 + T40N-R74W Secs 1-4, 9-16, 21-24 (10,840-acre DSU), Converse Co WY. MEG Fund I LLC
-participation at 0.184499% WI. Run on a copy of the template before strip.py and write_model.py:
+participation at 0.152403% WI / 0.121479% NRI (Davis, Dec 16 2026). Run on a copy of the template before strip.py and write_model.py:
     python3 fill_model.py <template copy.xlsx>
 Recalculate afterwards."""
 import datetime as dt
@@ -16,13 +16,16 @@ dd = importlib.util.module_from_spec(_s); _s.loader.exec_module(dd)
 
 D = dt.datetime
 TITLE = "EOG Denali 0223-01H / 0124-02H..05H + Arches 0409-17H / 18H (Niobrara B / A, Frontier-Turner; Converse Co WY)"
-WI = 0.00184499                 # MEG Fund I WI as a decimal (0.184499%): CapEx workbook net = gross AFE x 0.00184499
-NRI = 0.00161437                # MEG Fund I NRI (decimal) -> lease NRI 87.50%
+WI = 0.00152403                 # Davis Dec 16 2026: WI 0.152403% (given in percent form) for every Denali and Arches well
+# (was 0.184499% / 0.161437% from the MEG Fund I CapEx workbook)
+NRI = 0.00121479                # NRI 0.121479% -> lease NRI 79.71%
 LNRI = NRI / WI
 # AFE splits (EOG AFEs dated 12/01/2026): drilling = drilling + land (Denali: less the $65,000 bonus line that sits outside the
 # AFE total); completion = completion + flowback; facility = facility column + IAL + FAC sheets.
 DEN = (4511797.06, 7410542.91, 1331327.50)          # = $13,253,667.47
-ARC = (3604823.00, 2795692.57, 1431327.50)          # = $7,831,843.07
+# Arches re-run (Davis, Dec 16 2026): $10.5MM gross per well (AFE $7,831,843.07); the extra $2,668,156.93 is added to completion
+# (assumed heavier frac than the AFE's light Frontier job); drilling and facilities kept at the AFE
+ARC = (3604823.00, 10500000.00 - 3604823.00 - 1431327.50, 1431327.50)          # = $10,500,000.00
 # name, API, Enverus permit lateral, zone, AFE no., split, haircut, haircut note
 WELLS = [
     ("DENALI 0223-01H", "49-009-50620", 21300, "Niobrara B", "335731", DEN, 0.025,
@@ -42,7 +45,7 @@ GROSS = sum(sum(w[5]) for w in WELLS)
 # (toolkit/lateral.py) has 3-mile wells at 0.88-0.90 of 2-mile per-foot output at 36 months; 0.85 extends that to 4 miles.
 TC_FACTOR = 0.85
 NETCAPEX = GROSS * WI
-DECK = "NYMEX settlement strip, Dec 11, 2026 (CME Group; latest settlement posted when read 2026-12-14), held flat at the 2030 average after 2030"
+DECK = "NYMEX settlement strip, Dec 15, 2026 (CME Group; latest settlement posted when read 2026-12-16), held flat at the 2030 average after 2030"
 TIMING = ("ASSUMPTION (no dates given): elections due Jan 7 2027 (pooling hearing Jan 12); drilling Feb-27, completion Jun-27, "
           "first sales Jul-27 (EOG's Glacier wells in the same DSU: spud Nov-25, completed Apr-26, first sales May-26)")
 # EOG realized terms from MEG Fund I's EOG statement (Glacier 3510-01H / 3511-02H..04H, May-Sep 2026; statement/revenue_terms.md)
@@ -70,7 +73,7 @@ for k in range(10):
 for k, (nm, api, lat, zone, afe, (dr, cp, fa), hc, hnote) in enumerate(WELLS):
     r = 7 + k
     note = (f"{zone} (Enverus permit {'FRONTIER (EOG: Frontier-Turner)' if zone == 'Frontier' else zone.upper()}), Enverus permit lateral "
-            f"{lat:,} ft, 4-mile N-S lateral. EOG AFE {afe} (12/01/2026) gross ${dr + cp + fa:,.2f}: drilling ${dr:,.2f}, completion "
+            f"{lat:,} ft, 4-mile N-S lateral. {"capex per Davis Dec 16 (EOG AFE " + afe + " was $7,831,843.07)" if zone == "Frontier" else "EOG AFE " + afe + " (12/01/2026)"} gross ${dr + cp + fa:,.2f}: drilling ${dr:,.2f}, completion "
             f"${cp:,.2f}, facilities ${fa:,.2f}; MEG Fund I net ${(dr + cp + fa) * WI:,.2f} at {WI:.6%} WI, NRI {NRI:.6%} (lease NRI "
             f"{LNRI:.2%}). Type curve: {zone} zone curve fitted at 20,000 ft, b pinned at 1.0 (conservative), well factor {TC_FACTOR:.0%} for the 4-mile lateral. {hnote}. {TIMING}.")
     vals = dict(C=nm, D=api, E=lat, F=WI, G=LNRI, I=dr, J=cp, K=fa, N=D(2027, 2, 1), O=D(2027, 6, 1), P=D(2027, 7, 1),
@@ -82,7 +85,7 @@ for k, (nm, api, lat, zone, afe, (dr, cp, fa), hc, hnote) in enumerate(WELLS):
     for col in "NOP":
         W[f"{col}{r}"].number_format = "mmm-yy"
 W["F19"] = round(NETCAPEX, 2)
-W["G19"] = (f"MEG Fund I CapEx workbook: $151,163.76 net (5 x $24,452.88 + 2 x $14,449.67) = gross AFEs ${GROSS:,.2f} x {WI:.6%}")
+W["G19"] = (f"Gross ${GROSS:,.2f} (Denali AFEs 5 x $13,253,667.47; Arches 2 x $10,500,000 per Davis Dec 16) x {WI:.6%} WI")
 
 I = wb["Inputs"]
 I["B2"] = TITLE + ": MEG Fund I Participation Model Inputs"
@@ -114,7 +117,7 @@ I["D37"] = "Month 0 = Dec 2026 (evaluation month)"
 S = wb["Summary"]
 S["B2"] = TITLE + ": Participate or Not (MEG Fund I)"
 S["B3"] = (f"Non-op economics at EOG's AFEs for MEG Fund I's {WI:.6%} WI ({LNRI:.2%} lease NRI, {NRI:.6%} NRI) in five 4-mile Niobrara "
-           f"wells (Denali 01H-03H Nio B, 04H-05H Nio A, $13.25MM each) and two 4-mile Frontier-Turner wells (Arches 17H / 18H, $7.83MM "
+           f"wells (Denali 01H-03H Nio B, 04H-05H Nio A, $13.25MM each) and two 4-mile Frontier-Turner wells (Arches 17H / 18H, $10.5MM gross per Davis vs $7.83MM AFE, "
            f"each); gross ${GROSS:,.0f}, net ${NETCAPEX:,.0f}. Participation pays no premium: read the 0% premium row; C7 is solved "
            f"for a 20% IRR as headroom. Pricing and deducts from MEG Fund I's EOG statement (Glacier wells, May-Sep 2026). " + TIMING)
 S["D6"] = '=IF(C6="Strip","' + DECK + '","Flat "&C6&" (oil / gas)")'
@@ -123,7 +126,7 @@ S["B78"] = "Confirm with EOG"
 notes = [
     "- Elections due 5:00 pm MST Thu Jan 7 2027 (statutory pooling hearing ~Jan 12 2027); participation pays no premium",
     "- Timing: no spud / frac / first-sales dates given; Feb-27 drilling / Jun-27 completion / Jul-27 first sales assumed",
-    "- AFEs: Denali $13.25MM and Arches $7.83MM per 4-mile well (12/01/2026); overruns not modeled (see cost +10% rows)",
+    "- Capex: Denali $13.25MM AFE; Arches $10.5MM per well (Davis, vs $7.83MM AFE; +$2.67MM on completion); overruns: see cost +10% rows",
     "- Deducts / pricing from MEG Fund I's EOG statement (Glacier, May-Sep 26, OCR sample): oil -$3.50 with no oil transport, "
     "residue -$0.70, NGL 35% WTI at 92 bbl/MMcf, shrink 21%, G&P $1.42/Mcf, taxes 11.8%",
     "- Conservative curves (Dec 14): b pinned at 1.0 in all zones (fitted 1.2-2.0, three streams at the 2.0 cap) and EUR at 85% of linear "
