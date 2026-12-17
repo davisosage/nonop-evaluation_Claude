@@ -1,0 +1,2392 @@
+[
+ {
+  "deal": "Durdy",
+  "well": "MAGNOLIA 35-1HZ",
+  "api": "05-123-53474",
+  "status": "Permit",
+  "nri": 2.8998854e-05,
+  "pv15": 451.7197087883427,
+  "pv20": 404.85763767981564,
+  "shared": false
+ },
+ {
+  "deal": "Durdy",
+  "well": "MAGNOLIA 35-2HZ",
+  "api": "05-123-53475",
+  "status": "Permit",
+  "nri": 2.8998854e-05,
+  "pv15": 560.2026450275791,
+  "pv20": 500.3444213440673,
+  "shared": false
+ },
+ {
+  "deal": "Durdy",
+  "well": "MAGNOLIA 35-3HZ",
+  "api": "05-123-53476",
+  "status": "Permit",
+  "nri": 2.8998854e-05,
+  "pv15": 407.91261268175896,
+  "pv20": 367.41376479670686,
+  "shared": false
+ },
+ {
+  "deal": "Durdy",
+  "well": "MAGNOLIA 35-4HZ",
+  "api": "05-123-53477",
+  "status": "Permit",
+  "nri": 2.8998854e-05,
+  "pv15": 450.15657401028574,
+  "pv20": 403.4787190264169,
+  "shared": false
+ },
+ {
+  "deal": "Durdy",
+  "well": "MAGNOLIA 35-5HZ",
+  "api": "05-123-53478",
+  "status": "Permit",
+  "nri": 2.8998854e-05,
+  "pv15": 607.2255256762729,
+  "pv20": 533.9792487159723,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-615",
+  "api": "05-123-53105",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 1076.8053452929505,
+  "pv20": 968.5292386696759,
+  "shared": true
+ },
+ {
+  "deal": "Kacha",
+  "well": "AB27-678",
+  "api": "",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 1076.8053452929505,
+  "pv20": 968.5292386696759,
+  "shared": true
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-622",
+  "api": "05-123-53117",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 977.5942587044229,
+  "pv20": 891.1040731800595,
+  "shared": true
+ },
+ {
+  "deal": "Kacha",
+  "well": "AB27-685",
+  "api": "",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 977.5942587044229,
+  "pv20": 891.1040731800595,
+  "shared": true
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-627",
+  "api": "05-123-53127",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 1068.030898150205,
+  "pv20": 960.8613593413686,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-635",
+  "api": "05-123-53110",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 1088.7034421856638,
+  "pv20": 978.9154107289907,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-641",
+  "api": "05-123-53109",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 1020.018005407413,
+  "pv20": 917.5281095381362,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-646",
+  "api": "05-123-53116",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 953.7378604460134,
+  "pv20": 869.3462079632708,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-654",
+  "api": "05-123-53123",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 1031.4285255145605,
+  "pv20": 927.4919569986507,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-659",
+  "api": "05-123-53119",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 955.9865691926146,
+  "pv20": 871.3490451907243,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-665",
+  "api": "05-123-53125",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 1030.6531582848243,
+  "pv20": 926.8153054751599,
+  "shared": false
+ },
+ {
+  "deal": "Kacha",
+  "well": "MOJACK AB27-673",
+  "api": "05-123-53128",
+  "status": "DUC",
+  "nri": 5.4199219e-05,
+  "pv15": 626.2046739619672,
+  "pv20": 573.4352250191613,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 1",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 999.8615717495911,
+  "pv20": 852.7410844537181,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 2",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1054.0886005482819,
+  "pv20": 889.0877515115668,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 3",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1227.216712978167,
+  "pv20": 1042.7212662339512,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 4",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1082.6392958807096,
+  "pv20": 927.5190083816558,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 5",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1025.554189611348,
+  "pv20": 874.621352180144,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 6",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1082.6392958807096,
+  "pv20": 927.5190083816558,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 7",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1081.1165133828533,
+  "pv20": 911.8848733451968,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 8",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1227.216712978167,
+  "pv20": 1042.7212662339512,
+  "shared": false
+ },
+ {
+  "deal": "Beets & Padilla",
+  "well": "WINDFLOWER SOUTH 9",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000111267281,
+  "pv15": 1082.6392958807096,
+  "pv20": 927.5190083816558,
+  "shared": false
+ },
+ {
+  "deal": "Vera Sharlene",
+  "well": "CARTWRIGHT 5-61 24-1-5",
+  "api": "05-123-53238",
+  "status": "PDP",
+  "nri": 7.423e-05,
+  "pv15": 1400.7674586741152,
+  "pv20": 1265.873364588592,
+  "shared": false
+ },
+ {
+  "deal": "Vera Sharlene",
+  "well": "CARTWRIGHT 5-61 24-1-6",
+  "api": "05-123-53239",
+  "status": "PDP",
+  "nri": 7.423e-05,
+  "pv15": 1482.1657151333472,
+  "pv20": 1352.1645575709827,
+  "shared": false
+ },
+ {
+  "deal": "Vera Sharlene",
+  "well": "CARTWRIGHT 5-61 24-1-7",
+  "api": "05-123-53240",
+  "status": "PDP",
+  "nri": 7.423e-05,
+  "pv15": 1343.9679997284572,
+  "pv20": 1214.4408066877136,
+  "shared": false
+ },
+ {
+  "deal": "Vera Sharlene",
+  "well": "CARTWRIGHT 5-61 24-1-8",
+  "api": "05-123-53241",
+  "status": "PDP",
+  "nri": 7.423e-05,
+  "pv15": 1448.1274088551029,
+  "pv20": 1320.754327720863,
+  "shared": false
+ },
+ {
+  "deal": "Vera Sharlene",
+  "well": "CARTWRIGHT 5-61 24-1-9",
+  "api": "05-123-53242",
+  "status": "PDP",
+  "nri": 7.423e-05,
+  "pv15": 1382.1430167812166,
+  "pv20": 1249.182319473871,
+  "shared": false
+ },
+ {
+  "deal": "Vera Sharlene",
+  "well": "CARTWRIGHT 5-61 24-1-10",
+  "api": "05-123-53243",
+  "status": "PDP",
+  "nri": 7.423e-05,
+  "pv15": 1491.3513323062834,
+  "pv20": 1360.4623905611868,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-1HZ",
+  "api": "05-123-53346",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 2072.8177699936923,
+  "pv20": 1920.0754836846338,
+  "shared": true
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-4HZ",
+  "api": "05-123-53349",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 2072.8177699936923,
+  "pv20": 1920.0754836846338,
+  "shared": true
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-7HZ",
+  "api": "05-123-53352",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 2176.3463163699416,
+  "pv20": 2012.6077205600266,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-10HZ",
+  "api": "05-123-53355",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 2170.281582551711,
+  "pv20": 2003.4872915153367,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-2HZ",
+  "api": "05-123-53347",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 1831.2681810195813,
+  "pv20": 1682.5950479335254,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-5HZ",
+  "api": "05-123-53350",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 1898.8440252301357,
+  "pv20": 1742.6572994576209,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-8HZ",
+  "api": "05-123-53353",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 1984.3554040691386,
+  "pv20": 1818.3819277749499,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-11HZ",
+  "api": "05-123-53356",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 1967.5451323104824,
+  "pv20": 1800.1335830168557,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-3HZ",
+  "api": "05-123-53348",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 1829.2917344070402,
+  "pv20": 1698.7152527158155,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-6HZ",
+  "api": "05-123-53351",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 1905.8230886069057,
+  "pv20": 1767.368024069017,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Parsnip)",
+  "well": "PARSNIP FED 20-9HZ",
+  "api": "05-123-53354",
+  "status": "DUC",
+  "nri": 0.00014306640625,
+  "pv15": 1988.63621845956,
+  "pv20": 1841.238206395123,
+  "shared": false
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 01N",
+  "api": "05-123-53305",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 885.9179991083241,
+  "pv20": 797.329901673532,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 02N",
+  "api": "05-123-53306",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 885.9179991083241,
+  "pv20": 797.329901673532,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 03N",
+  "api": "05-123-53307",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 885.9179991083241,
+  "pv20": 797.329901673532,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 04N",
+  "api": "05-123-53308",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 885.9179991083241,
+  "pv20": 797.329901673532,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 05N",
+  "api": "05-123-53309",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 885.9179991083241,
+  "pv20": 797.329901673532,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 06N",
+  "api": "05-123-53310",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 885.9179991083241,
+  "pv20": 797.329901673532,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 12N",
+  "api": "05-123-53316",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 868.5579661258906,
+  "pv20": 781.0831547111227,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 13N",
+  "api": "05-123-53317",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 868.5579661258906,
+  "pv20": 781.0831547111227,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 14N",
+  "api": "05-123-53318",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 868.5579661258906,
+  "pv20": 781.0831547111227,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 15N",
+  "api": "05-123-53319",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 868.5579661258906,
+  "pv20": 781.0831547111227,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 16N",
+  "api": "05-123-53320",
+  "status": "Permit",
+  "nri": 3.9690899999999996e-05,
+  "pv15": 868.5579661258906,
+  "pv20": 781.0831547111225,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 17N",
+  "api": "05-123-53321",
+  "status": "Permit",
+  "nri": 3.9690899999999996e-05,
+  "pv15": 868.5579661258906,
+  "pv20": 781.0831547111225,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 18N",
+  "api": "05-123-53322",
+  "status": "Permit",
+  "nri": 3.9690899999999996e-05,
+  "pv15": 868.5579661258906,
+  "pv20": 781.0831547111225,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 19N",
+  "api": "05-123-53323",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 605.3436676123079,
+  "pv20": 552.3040661468932,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 20N",
+  "api": "05-123-53324",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 605.3436676123079,
+  "pv20": 552.3040661468932,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 21N",
+  "api": "05-123-53325",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 605.3436676123079,
+  "pv20": 552.3040661468932,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 22N",
+  "api": "05-123-53326",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 605.3436676123079,
+  "pv20": 552.3040661468932,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 23N",
+  "api": "05-123-53327",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 605.3436676123079,
+  "pv20": 552.3040661468932,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 24N",
+  "api": "05-123-53328",
+  "status": "Permit",
+  "nri": 3.96909e-05,
+  "pv15": 605.3436676123079,
+  "pv20": 552.3040661468932,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 07N",
+  "api": "05-123-53311",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 834.9071641378122,
+  "pv20": 753.3711641964816,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 08N",
+  "api": "05-123-53312",
+  "status": "DUC",
+  "nri": 3.96909e-05,
+  "pv15": 834.9071641378122,
+  "pv20": 753.3711641964816,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 09N",
+  "api": "05-123-53313",
+  "status": "DUC",
+  "nri": 3.9690899999999996e-05,
+  "pv15": 834.907164137812,
+  "pv20": 753.3711641964815,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 10N",
+  "api": "05-123-53314",
+  "status": "DUC",
+  "nri": 3.9690899999999996e-05,
+  "pv15": 834.907164137812,
+  "pv20": 753.3711641964815,
+  "shared": true
+ },
+ {
+  "deal": "Steinbock (Mountain View)",
+  "well": "MOUNTAIN VIEW 11N",
+  "api": "05-123-53315",
+  "status": "DUC",
+  "nri": 3.9690899999999996e-05,
+  "pv15": 834.907164137812,
+  "pv20": 753.3711641964815,
+  "shared": true
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 7HC",
+  "api": "05-123-52589",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 212.60295503361343,
+  "pv20": 193.60956281137416,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 4HB (Nio A; on the Nio B curve)",
+  "api": "05-123-52591",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 213.94624921826218,
+  "pv20": 194.793055729318,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 2HB (Nio A; on the Nio B curve)",
+  "api": "05-123-52594",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 214.1034371753628,
+  "pv20": 194.93317567242514,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 5HC (Nio A; on the Nio B curve)",
+  "api": "05-123-52599",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 214.51587727991927,
+  "pv20": 195.30080799812518,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 6HB",
+  "api": "05-123-52588",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 460.0184697251934,
+  "pv20": 399.54766481430977,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 1HC",
+  "api": "05-123-52596",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 460.8489090547704,
+  "pv20": 400.2526030903233,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 8HB",
+  "api": "05-123-52593",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 461.9844254762144,
+  "pv20": 401.21637517954514,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Ruh State)",
+  "well": "RUH STATE 11-12-7 3HC",
+  "api": "05-123-52592",
+  "status": "DUC",
+  "nri": 2.88867e-05,
+  "pv15": 462.3772498533698,
+  "pv20": 401.5497476827692,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-7HZ (Codell; on the Nio B curve)",
+  "api": "05-123-52621",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 90.81576509839111,
+  "pv20": 81.66526702122984,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-3HZ (Codell; on the Nio B curve)",
+  "api": "05-123-52625",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 86.32028165520745,
+  "pv20": 77.63851320762,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-6HZ (Codell; on the Nio B curve)",
+  "api": "05-123-52620",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 90.95684169469064,
+  "pv20": 81.78957583783496,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-14HZ (producing Jun-25)",
+  "api": "05-123-52632",
+  "status": "PDP",
+  "nri": 2.226e-05,
+  "pv15": 87.64866871446482,
+  "pv20": 80.54017515890662,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-2HZ",
+  "api": "05-123-52626",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 83.23746051272963,
+  "pv20": 74.84716299380213,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-4HZ",
+  "api": "05-123-52633",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 83.51653559944587,
+  "pv20": 75.09283873149994,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-8HZ",
+  "api": "05-123-52624",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 127.40995190526576,
+  "pv20": 109.76520739990906,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-1HZ",
+  "api": "05-123-52629",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 123.98037337637976,
+  "pv20": 106.76546600882354,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Acacia)",
+  "well": "ACACIA 17-5HZ",
+  "api": "05-123-52631",
+  "status": "Permit",
+  "nri": 1.04180859e-05,
+  "pv15": 124.05699949374343,
+  "pv20": 106.83023010750748,
+  "shared": false
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 1",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 2",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 3",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 5",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 6",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 7",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 8",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 8446.985390649936,
+  "pv20": 6937.938699062545,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 1",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 2",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 3",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 4",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": true
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 5",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": false
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 6",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": false
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 7",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": false
+ },
+ {
+  "deal": "Beckman Johnston (Blacktip)",
+  "well": "BLACKTIP 4.0 8",
+  "api": "",
+  "status": "Permit",
+  "nri": 0.000428296095,
+  "pv15": 9322.130928958277,
+  "pv20": 7617.771563670384,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-10HZ",
+  "api": "05-123-52650",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 13.355905503923141,
+  "pv20": 11.577424132316622,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-11HZ",
+  "api": "05-123-52648",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 11.795472212418867,
+  "pv20": 10.318659763430476,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-12HZ",
+  "api": "05-123-52655",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 19.0709801345815,
+  "pv20": 16.693630166282375,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-9HZ",
+  "api": "05-123-52646",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 15.209948614258437,
+  "pv20": 13.216934165017271,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-8HZ",
+  "api": "05-123-52649",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 13.389310600811577,
+  "pv20": 11.635141385825689,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-7HZ",
+  "api": "05-123-52653",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 14.377869628376878,
+  "pv20": 12.500510245043724,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-6HZ",
+  "api": "05-123-52654",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 19.24189099653568,
+  "pv20": 16.514955008591986,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-5HZ",
+  "api": "05-123-52644",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 12.166421557326526,
+  "pv20": 10.582821504730713,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-4HZ",
+  "api": "05-123-52652",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 11.804600255419654,
+  "pv20": 10.31042985357942,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-2HZ",
+  "api": "05-123-52651",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 14.213822128879057,
+  "pv20": 12.30985136411815,
+  "shared": false
+ },
+ {
+  "deal": "Valin",
+  "well": "CLOVER 29-1HZ",
+  "api": "05-123-52645",
+  "status": "PDP",
+  "nri": 2.15234375e-06,
+  "pv15": 12.646486411505135,
+  "pv20": 10.97477887914686,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 05N",
+  "api": "05-123-52180",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 138.6424183684446,
+  "pv20": 121.25143013576172,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 04N",
+  "api": "05-123-52179",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 10.35594094975697,
+  "pv20": 10.034983253905024,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 06N",
+  "api": "05-123-52181",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 152.16521664617906,
+  "pv20": 135.8589532512363,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 03N",
+  "api": "05-123-52178",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 287.37167107194716,
+  "pv20": 246.02904970446664,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 07N",
+  "api": "05-123-52182",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 145.5161220292608,
+  "pv20": 125.42432793038222,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 02N",
+  "api": "05-123-52177",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 208.3874013853683,
+  "pv20": 179.72568654607738,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 09N",
+  "api": "05-123-52184",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 120.3679516108982,
+  "pv20": 102.61590146570286,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 08C",
+  "api": "05-123-52183",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 172.31726175930248,
+  "pv20": 145.69186115749682,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 10N",
+  "api": "05-123-52185",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 118.52937781310138,
+  "pv20": 105.14812973050829,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 11N",
+  "api": "05-123-52186",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 134.43441473162227,
+  "pv20": 118.6044858772572,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 12N",
+  "api": "05-123-52187",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 112.587572753187,
+  "pv20": 98.0742957853388,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 13N",
+  "api": "05-123-52188",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 221.6138347634153,
+  "pv20": 191.538725227787,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 14N",
+  "api": "05-123-52189",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 36.56567571827389,
+  "pv20": 31.740237590883286,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 15N",
+  "api": "05-123-52190",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 167.5037077681969,
+  "pv20": 146.5416429160676,
+  "shared": false
+ },
+ {
+  "deal": "Calleja",
+  "well": "WHITNEY 16N",
+  "api": "05-123-52191",
+  "status": "PDP",
+  "nri": 3.134e-05,
+  "pv15": 101.26852024843508,
+  "pv20": 92.93450709333105,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-5HZ",
+  "api": "05-123-51249",
+  "status": "PDP",
+  "nri": 0.002272455,
+  "pv15": 11297.339689994678,
+  "pv20": 9573.9446529496,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-8HZ",
+  "api": "05-123-51243",
+  "status": "PDP",
+  "nri": 0.0038496,
+  "pv15": 9265.344166810843,
+  "pv20": 7872.4751640196855,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-2HZ",
+  "api": "05-123-51251",
+  "status": "PDP",
+  "nri": 0.0024792,
+  "pv15": 10675.517624058379,
+  "pv20": 9012.867792044308,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-3HZ",
+  "api": "05-123-51254",
+  "status": "PDP",
+  "nri": 0.002479215,
+  "pv15": 2873.2975368300467,
+  "pv20": 2724.840386102969,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-17HZ",
+  "api": "05-123-51250",
+  "status": "PDP",
+  "nri": 0.011733375,
+  "pv15": 34045.48552949188,
+  "pv20": 28978.089228916673,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-15HZ",
+  "api": "05-123-51252",
+  "status": "PDP",
+  "nri": 0.009624,
+  "pv15": 40807.32216915551,
+  "pv20": 34481.377032760705,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-19HZ",
+  "api": "05-123-51242",
+  "status": "PDP",
+  "nri": 0.01384278,
+  "pv15": 35816.37377807072,
+  "pv20": 30457.078775121998,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-16HZ",
+  "api": "05-123-51246",
+  "status": "PDP",
+  "nri": 0.011733375,
+  "pv15": 34647.52927457744,
+  "pv20": 29367.899757858293,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-13HZ",
+  "api": "05-123-51244",
+  "status": "PDP",
+  "nri": 0.005046375,
+  "pv15": 23699.08988142435,
+  "pv20": 19974.201183067984,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "NELSON 35-11HZ",
+  "api": "05-123-51253",
+  "status": "PDP",
+  "nri": 0.0039375,
+  "pv15": 10228.893951921165,
+  "pv20": 8664.18731874966,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "CARSON 1-2HZ",
+  "api": "05-123-48121",
+  "status": "PDP",
+  "nri": 0.00140694,
+  "pv15": 3866.8678610004704,
+  "pv20": 3258.810420067875,
+  "shared": false
+ },
+ {
+  "deal": "Nelson",
+  "well": "CARSON 1-4HZ",
+  "api": "05-123-48110",
+  "status": "PDP",
+  "nri": 0.00140694,
+  "pv15": 3834.8786590140594,
+  "pv20": 3232.828629023047,
+  "shared": false
+ },
+ {
+  "deal": "Jeff Ford",
+  "well": "BENELLI 7-60 12-24-1",
+  "api": "05-123-52822",
+  "status": "PDP",
+  "nri": 0.00016927,
+  "pv15": 1731.1722604568367,
+  "pv20": 1510.669259936812,
+  "shared": false
+ },
+ {
+  "deal": "Jeff Ford",
+  "well": "BENELLI 7-60 12-24-6",
+  "api": "05-123-52823",
+  "status": "PDP",
+  "nri": 0.00016927,
+  "pv15": 1404.3942701022252,
+  "pv20": 1223.0747194134653,
+  "shared": false
+ },
+ {
+  "deal": "Jeff Ford",
+  "well": "BENELLI 7-60 12-24-5",
+  "api": "05-123-52824",
+  "status": "PDP",
+  "nri": 0.00016927,
+  "pv15": 1288.9020119768181,
+  "pv20": 1125.5970962689098,
+  "shared": false
+ },
+ {
+  "deal": "Jeff Ford",
+  "well": "BENELLI 7-60 12-24-4",
+  "api": "05-123-52825",
+  "status": "PDP",
+  "nri": 0.00016927,
+  "pv15": 1292.0609094086235,
+  "pv20": 1127.2962485646383,
+  "shared": false
+ },
+ {
+  "deal": "Jeff Ford",
+  "well": "BENELLI 7-60 12-24-7",
+  "api": "05-123-52826",
+  "status": "PDP",
+  "nri": 0.00016927,
+  "pv15": 1565.4935563559375,
+  "pv20": 1363.291343367106,
+  "shared": false
+ },
+ {
+  "deal": "Jeff Ford",
+  "well": "BENELLI 7-60 12-24-2",
+  "api": "05-123-52827",
+  "status": "PDP",
+  "nri": 0.00016927,
+  "pv15": 1379.5049838633659,
+  "pv20": 1202.7649953598443,
+  "shared": false
+ },
+ {
+  "deal": "Jeff Ford",
+  "well": "BENELLI 7-60 12-24-3",
+  "api": "05-123-52828",
+  "status": "PDP",
+  "nri": 0.00016927,
+  "pv15": 1336.758348116582,
+  "pv20": 1166.996775317901,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 01H",
+  "api": "05-123-52426",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 62.12532260175349,
+  "pv20": 54.02871761996542,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 02H",
+  "api": "05-123-52427",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 23.88334286036024,
+  "pv20": 21.550112538092787,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 04H",
+  "api": "05-123-52429",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 39.86822764525743,
+  "pv20": 34.683710215951734,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 03H",
+  "api": "05-123-52428",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 38.05320866058088,
+  "pv20": 33.1385951983365,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 08H",
+  "api": "05-123-52433",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 39.553877082533965,
+  "pv20": 35.13808628893471,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 06H",
+  "api": "05-123-52431",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 25.752359177824776,
+  "pv20": 22.9061759381593,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 07H",
+  "api": "05-123-52432",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 34.92746510295789,
+  "pv20": 30.789554999400703,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 05H",
+  "api": "05-123-52430",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 57.95768400104534,
+  "pv20": 50.6830501160502,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 10H",
+  "api": "05-123-52435",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 38.41257274514662,
+  "pv20": 33.42382516597204,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 12H",
+  "api": "05-123-52437",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 36.34221608172689,
+  "pv20": 31.832615602266877,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 13H",
+  "api": "05-123-52438",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 27.139517975694258,
+  "pv20": 23.933583703051585,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 09H",
+  "api": "05-123-52434",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 51.38213154674202,
+  "pv20": 44.879049117398935,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 14H",
+  "api": "05-123-52439",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 60.35047366502642,
+  "pv20": 52.42279437512717,
+  "shared": false
+ },
+ {
+  "deal": "Huett (Dittmer)",
+  "well": "DITTMER 16H",
+  "api": "05-123-52441",
+  "status": "PDP",
+  "nri": 8.89e-06,
+  "pv15": 37.873660493959356,
+  "pv20": 33.35413957024363,
+  "shared": false
+ },
+ {
+  "deal": "Steinbock (legacy)",
+  "well": "BERNHARDT 6G-323",
+  "api": "05-123-40398",
+  "status": "PDP",
+  "nri": 0.00024388,
+  "pv15": 36.09762333650165,
+  "pv20": 35.19713289655279,
+  "shared": false
+ },
+ {
+  "deal": "Steinbock (legacy)",
+  "well": "SCHNEIDER HD 11-019HN",
+  "api": "05-123-46404",
+  "status": "PDP",
+  "nri": 0.00011296,
+  "pv15": 344.03862101462175,
+  "pv20": 292.5470297991317,
+  "shared": false
+ },
+ {
+  "deal": "Steinbock (legacy)",
+  "well": "BERNHARDT 6G-403",
+  "api": "05-123-40397",
+  "status": "PDP",
+  "nri": 0.00024388,
+  "pv15": 158.3991191766483,
+  "pv20": 142.69552450472017,
+  "shared": false
+ },
+ {
+  "deal": "Steinbock (legacy)",
+  "well": "SCHNEIDER HD 11-019HNX",
+  "api": "05-123-46413",
+  "status": "PDP",
+  "nri": 0.00011296,
+  "pv15": 659.7459811764412,
+  "pv20": 551.4630328742745,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-1",
+  "api": "05-123-52800",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 225.21949434211794,
+  "pv20": 196.8431624729624,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-2",
+  "api": "05-123-52801",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 223.48071302234518,
+  "pv20": 195.31648172552028,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-3",
+  "api": "05-123-52803",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 224.31525886252246,
+  "pv20": 196.05709593345648,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-4",
+  "api": "05-123-52802",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 198.94567135152323,
+  "pv20": 173.89738925111405,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-5",
+  "api": "05-123-52807",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 212.14735801964332,
+  "pv20": 185.4284725444427,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-6",
+  "api": "05-123-52805",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 225.89596691039455,
+  "pv20": 197.44094552210436,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-7",
+  "api": "05-123-52806",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 205.46545536392497,
+  "pv20": 179.58378664612647,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Barracuda)",
+  "well": "BARRACUDA 7-62 33-31-8",
+  "api": "05-123-52804",
+  "status": "PDP",
+  "nri": 2.614e-05,
+  "pv15": 238.0405533380536,
+  "pv20": 208.04819691830053,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (CU Downs Fed, WY)",
+  "well": "CU DOWNS FED 15-223769-2XTPH",
+  "api": "49-009-33547",
+  "status": "PDP",
+  "nri": 1.8e-05,
+  "pv15": 74.77509284657604,
+  "pv20": 62.77442058079707,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (CU Downs Fed, WY)",
+  "well": "CU DOWNS FED 15-233769-4XTPH",
+  "api": "49-009-47501",
+  "status": "PDP",
+  "nri": 1.702e-05,
+  "pv15": 57.75451440687719,
+  "pv20": 48.771834059773354,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (CU Downs Fed, WY)",
+  "well": "CU DOWNS FED 15-043769-4XTPH",
+  "api": "49-009-47500",
+  "status": "PDP",
+  "nri": 1.702e-05,
+  "pv15": 57.58103817731995,
+  "pv20": 48.47987666134207,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Gracie Fee, WY)",
+  "well": "GRACIE FEE 4271-3-10-14W MH",
+  "api": "49-005-63971",
+  "status": "PDP",
+  "nri": 0.00011713,
+  "pv15": 740.4766579941374,
+  "pv20": 617.1002578225125,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Gracie Fee, WY)",
+  "well": "GRACIE FEE 4271-3-10-16 NBH",
+  "api": "49-005-79243",
+  "status": "PDP",
+  "nri": 0.00012492,
+  "pv15": 993.1566141454687,
+  "pv20": 849.302903329206,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Gracie Fee, WY)",
+  "well": "GRACIE FEE 4271-3-10-15 NBH",
+  "api": "49-005-79242",
+  "status": "PDP",
+  "nri": 0.00012492,
+  "pv15": 993.3577795635911,
+  "pv20": 853.3505862740352,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Gracie Fee, WY)",
+  "well": "GRACIE FEE 4271-3-10-14 NBH",
+  "api": "49-005-79241",
+  "status": "PDP",
+  "nri": 0.00012492,
+  "pv15": 938.8357142203547,
+  "pv20": 803.3503185818693,
+  "shared": false
+ },
+ {
+  "deal": "OMEF II (Gracie Fee, WY)",
+  "well": "GRACIE FEE 4271-3-10-13 NBH",
+  "api": "49-005-79240",
+  "status": "PDP",
+  "nri": 0.00012492,
+  "pv15": 1047.5135772600868,
+  "pv20": 897.621926606272,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL FED 7-62 33-9-4",
+  "api": "05-123-52663",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 846.4452801220526,
+  "pv20": 743.0427774986754,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL FED 7-62 33-9-2",
+  "api": "05-123-52661",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 2005.66462017936,
+  "pv20": 1755.2401837059308,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL FED 7-62 33-9-3",
+  "api": "05-123-52662",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 1452.5939095400488,
+  "pv20": 1285.7735992225414,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL FED 7-62 33-9-5",
+  "api": "05-123-52658",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 1949.8183224151064,
+  "pv20": 1689.4843341565593,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL FED 7-62 33-9-6",
+  "api": "05-123-52660",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 909.3713845874454,
+  "pv20": 837.2701103879317,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL FED 7-62 33-9-1",
+  "api": "05-123-52659",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 1799.7572107311814,
+  "pv20": 1594.1315576764457,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL FED 7-62 33-9-7",
+  "api": "05-123-52657",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 1915.9039364142961,
+  "pv20": 1647.467332281813,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "DUTCH LAKE 08-10H",
+  "api": "05-123-35000",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 13.404979294679102,
+  "pv20": 12.323149137240591,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0164B2B",
+  "api": "05-123-39995",
+  "status": "PDP",
+  "nri": 7.813e-05,
+  "pv15": 72.88178324108165,
+  "pv20": 64.03486206013832,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0164C2B",
+  "api": "05-123-39994",
+  "status": "PDP",
+  "nri": 7.813e-05,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0263BH2",
+  "api": "05-123-39993",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0461BH2",
+  "api": "05-123-40124",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 2.3028249382916934,
+  "pv20": 2.294827386388445,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0263CH2",
+  "api": "05-123-39996",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0362AH2",
+  "api": "05-123-40123",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0362BH2",
+  "api": "05-123-39998",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 36.538387471258645,
+  "pv20": 35.08878115518021,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-1719BN2",
+  "api": "05-123-44018",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0560BH2",
+  "api": "05-123-40122",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-1719BS2",
+  "api": "05-123-44023",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 8.28065768542635,
+  "pv20": 7.924735115561544,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-3230B2",
+  "api": "05-123-44025",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 0.2842572778634385,
+  "pv20": 0.2837536462055416,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0560CH2",
+  "api": "05-123-40120",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-3335B2",
+  "api": "05-123-44024",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-1614B2",
+  "api": "05-123-44019",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 2.1448178610633484,
+  "pv20": 2.116136212833093,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL 6-62-15-0461CH2",
+  "api": "05-123-40119",
+  "status": "PDP",
+  "nri": 0.00011719,
+  "pv15": 75.71274469084122,
+  "pv20": 68.72360657256321,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-4846BN2",
+  "api": "05-123-44014",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 12.700047379069924,
+  "pv20": 11.842513705273689,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-4951B2",
+  "api": "05-123-44017",
+  "status": "PDP",
+  "nri": 2.914e-05,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WILL TRUST 6-62-10-6462BSB",
+  "api": "05-123-44133",
+  "status": "PDP",
+  "nri": 0.00011284,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL A-4-9XRLNB",
+  "api": "05-123-46836",
+  "status": "PDP",
+  "nri": 0.00013636,
+  "pv15": 375.7903354869877,
+  "pv20": 316.59377498342064,
+  "shared": false
+ },
+ {
+  "deal": "Susan Rand",
+  "well": "WHITETAIL 21-4-9XRLNB",
+  "api": "05-123-41166",
+  "status": "PDP",
+  "nri": 0.00024509,
+  "pv15": 886.0164759453506,
+  "pv20": 740.6384982113007,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 38N-33HZ",
+  "api": "05-123-42097",
+  "status": "PDP",
+  "nri": 0.00194975,
+  "pv15": 3037.1766300389336,
+  "pv20": 2591.2648233570876,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 38C-33HZ",
+  "api": "05-123-42076",
+  "status": "PDP",
+  "nri": 0.00194975,
+  "pv15": 2782.7508831378345,
+  "pv20": 2382.0416079005095,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 16N-33HZ",
+  "api": "05-123-42077",
+  "status": "PDP",
+  "nri": 0.00487931,
+  "pv15": 5103.920441761737,
+  "pv20": 4441.726480378598,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 15C-33HZ",
+  "api": "05-123-42058",
+  "status": "PDP",
+  "nri": 0.00380243,
+  "pv15": 1446.9666212509287,
+  "pv20": 1366.5454409697918,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 36N-33HZ",
+  "api": "05-123-42059",
+  "status": "PDP",
+  "nri": 0.00466625,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 15N-33HZ",
+  "api": "05-123-42057",
+  "status": "PDP",
+  "nri": 0.00748227,
+  "pv15": 4308.205063308191,
+  "pv20": 3990.2459953769126,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 37N-33HZ",
+  "api": "05-123-42056",
+  "status": "PDP",
+  "nri": 0.005710150000000001,
+  "pv15": 2338.2053172800206,
+  "pv20": 2202.39521323719,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "CARTER 36N-33HZ",
+  "api": "05-123-41555",
+  "status": "PDP",
+  "nri": 0.00380111,
+  "pv15": 81.06931226929945,
+  "pv20": 80.79118135020656,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "CARTER 14C-33HZ",
+  "api": "05-123-41551",
+  "status": "PDP",
+  "nri": 0.00380111,
+  "pv15": 0.0,
+  "pv20": 0.0,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "THERMO 37C-33HZ",
+  "api": "05-123-42055",
+  "status": "PDP",
+  "nri": 0.005710150000000001,
+  "pv15": 253.21976176581077,
+  "pv20": 251.54938443039998,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "TEDFORD 28N-28HZ",
+  "api": "05-123-41793",
+  "status": "PDP",
+  "nri": 0.00191252,
+  "pv15": 1895.7487027022646,
+  "pv20": 1658.7269687125688,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "FL GREENS FEDERAL 4N-5HZ",
+  "api": "05-123-42273",
+  "status": "PDP",
+  "nri": 0.0020577,
+  "pv15": 549.7375649651146,
+  "pv20": 527.4002872606275,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "FL GREENS FEDERAL 30C-5HZ",
+  "api": "05-123-42278",
+  "status": "PDP",
+  "nri": 0.0020577,
+  "pv15": 2228.615517921039,
+  "pv20": 1956.2911970283062,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "FL GREENS FEDERAL 30N-5HZ",
+  "api": "05-123-42281",
+  "status": "PDP",
+  "nri": 0.0020577,
+  "pv15": 1398.3170550386799,
+  "pv20": 1269.781252793386,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "BURGE FED 34C-5HZ",
+  "api": "05-123-43898",
+  "status": "PDP",
+  "nri": 0.00101909,
+  "pv15": 2827.738958587891,
+  "pv20": 2392.5209092804985,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "BURGE FED 30N-8HZ",
+  "api": "05-123-43897",
+  "status": "PDP",
+  "nri": 0.00101909,
+  "pv15": 2231.3141156289007,
+  "pv20": 1888.5453675073884,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "BURGE FED 13C-5HZ",
+  "api": "05-123-43896",
+  "status": "PDP",
+  "nri": 0.00108759,
+  "pv15": 2134.528874255798,
+  "pv20": 1811.9424470974911,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "BURGE FED 13N-5HZ",
+  "api": "05-123-43899",
+  "status": "PDP",
+  "nri": 0.00197778,
+  "pv15": 4431.528137335995,
+  "pv20": 3738.3281557266405,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "SPEAK FED 12C-5HZ",
+  "api": "05-123-45464",
+  "status": "PDP",
+  "nri": 0.00019741,
+  "pv15": 440.15725534384035,
+  "pv20": 372.74350062076303,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "SPEAK FED 33N2-5HZ",
+  "api": "05-123-45462",
+  "status": "PDP",
+  "nri": 0.00108759,
+  "pv15": 551.8500133047971,
+  "pv20": 520.7529780187874,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "SPEAK FED 33N-5HZ",
+  "api": "05-123-45463",
+  "status": "PDP",
+  "nri": 0.00108759,
+  "pv15": 1467.086203303436,
+  "pv20": 1286.2179126863068,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "SPEAK FED 32N2-5HZ",
+  "api": "05-123-45461",
+  "status": "PDP",
+  "nri": 9.877e-05,
+  "pv15": 100.7639357532556,
+  "pv20": 90.28263870824178,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "SPEAK FED 32C-5HZ",
+  "api": "05-123-45460",
+  "status": "PDP",
+  "nri": 9.877e-05,
+  "pv15": 133.13939072916241,
+  "pv20": 116.81809132865371,
+  "shared": false
+ },
+ {
+  "deal": "Thermo Lupton",
+  "well": "SPEAK FED 32N-5HZ",
+  "api": "05-123-45459",
+  "status": "PDP",
+  "nri": 9.877e-05,
+  "pv15": 94.3123838306675,
+  "pv20": 85.52663701131712,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-1",
+  "api": "05-123-52768",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 1817.413163286879,
+  "pv20": 1588.7999128510564,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-2",
+  "api": "05-123-52765",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 2348.306960336079,
+  "pv20": 2052.4191308984523,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-3",
+  "api": "05-123-52764",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 2375.4537302352674,
+  "pv20": 2076.0461875276264,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-4",
+  "api": "05-123-52766",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 2306.195309091575,
+  "pv20": 2015.6157529584057,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-5",
+  "api": "05-123-52763",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 2434.9607083559517,
+  "pv20": 2127.945379868667,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-6",
+  "api": "05-123-52761",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 2642.939179024491,
+  "pv20": 2309.7322099839357,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-7",
+  "api": "05-123-52767",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 2754.6630002542042,
+  "pv20": 2407.2128451508147,
+  "shared": false
+ },
+ {
+  "deal": "Mueller Trust",
+  "well": "TRIGGERFISH 7-63 29-25-8",
+  "api": "05-123-52762",
+  "status": "PDP",
+  "nri": 0.00024641,
+  "pv15": 3057.3055054642705,
+  "pv20": 2671.5770695695587,
+  "shared": false
+ }
+]
