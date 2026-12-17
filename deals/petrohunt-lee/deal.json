@@ -1,0 +1,37 @@
+{
+ "evaluated": "2026-12-16",
+ "deal": "Petro-Hunt Lee 15A-27-1HS PDP",
+ "type": "PDP (Working interest)",
+ "basin": "Williston (ND)",
+ "operator": "PETRO-HUNT",
+ "effective": "2027-01",
+ "model": "Petro-Hunt Lee 15A-27-1HS Williston PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "3306105494",
+   "name": "LEE 158-94-15A-27-1HS",
+   "zone": "MIDDLE BAKKEN"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 12240.0,
+ "irr": 0.19999592104883224,
+ "moic": 1.4641672208417413,
+ "pv10": 14379.284140308282,
+ "npv10": 2139.284140308282,
+ "max_for_20pct_irr": 12239.92849166195,
+ "max_price_target_irr": 12239.92849166195,
+ "net_oil_bbl": 517.2671996192511,
+ "net_gas_mcf": 862.4481791934255,
+ "closing": {
+  "revenue_from": null,
+  "capex_owed": 1008.07,
+  "prior_period_net": 0.0,
+  "month0_adjustment": -1008.07
+ },
+ "decision": "Owned (PDP valuation)",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Held by OMEF III (statements and JIBs in its name). Strip Dec 15, eff Jan 2027. Base aligned on the Jul-2026 lift jump (10 analogs): max for 20% IRR $12,240; high (age-aligned P50, the Nov/Dec package method) $17,554; low $5,939. Terms and LOE from its own statements (Sep-Nov 2026) and JIBs (Jul-Oct 2026); rentals assumed 24 more months; $147K (8/8) Jul legal charge treated as one-off.",
+ "strip": "2026-12-15"
+}

@@ -71,6 +71,9 @@ def main(deal_dir, model, out=None):
     dd = F.load(deal_dir); fit = json.load(open(os.path.join(deal_dir, "pdp_fit.json")))
     AR = getattr(dd, "ARIES", {}); hist = getattr(dd, "HISTORY", None)
     wb = openpyxl.load_workbook(W.TEMPLATE)
+    if getattr(dd, "PRICE_FLAT", None) or getattr(dd, "PRICE_DECK", None):   # same deck as write_pdp.py, not the template's strip
+        import strip
+        strip.apply_wb(wb, flat=dd.PRICE_FLAT) if getattr(dd, "PRICE_FLAT", None) else strip.apply_wb(wb, path=os.path.join(W.ROOT, dd.PRICE_DECK))
     setup = dict(basin=dd.DEAL["basin"], eff=W.d(dd.DEAL["effective"]), price=0.0, dtype=dd.DEAL["deal_type"])
     inp, wells, prices = W.engine_inputs(wb, dd, fit, setup, getattr(dd, "INPUTS", {}), getattr(dd, "OVERRIDES", {}),
                                          getattr(dd, "LOE", {}), getattr(dd, "WELL_BASIN", {}), {})
