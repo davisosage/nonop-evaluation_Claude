@@ -59,6 +59,6 @@ L.append("ARIES = " + repr(dict(oil_tax=round(RT.OIL_TAX, 4), gas_tax=round(RT.G
                      lat_bh=xy(h)[2], lon_bh=xy(h)[3], lbs_ft=float(h["ProppantIntensity_LBSPerFT"]))})))
 p = os.path.join(H, "overrides.json")
 if os.path.exists(p):
-    L += ["# Forecast set to the offsets (overrides.py): own-history fit runs through the Jul-2026 lift jump and is too flat", f"OVERRIDES = {json.load(open(p))!r}"]
+    L += ["# Forecast fitted to the offsets' P50, oil and gas (overrides.py; Davis 2026-12-16): own-history fit runs through the Jul-2026 lift jump and is too flat", f"OVERRIDES = {json.load(open(p))!r}"]
 open(os.path.join(H, "pdp_data.py"), "w").write("\n".join(L) + "\n")
 print("last", LAST, "offsets", len(OFFS), "excluded", len(EXCL), "lease NRI", LEASE_NRI, EXCL)

@@ -1,12 +1,13 @@
 """Forecast for the Lee 1HS: three decline cases (writes overrides.json for make_pdp_data.py, and cases.json).
 Why not the own-history fit: oil rose from 11,301 bbl (Jun-26, 23 days) to 19,011 (Jul-26) with ~$279K of controllable equipment billed
 for Jun-26 activity (reads as an artificial-lift change; confirm with Petro-Hunt). One hyperbola through that jump gives Da 7%, R2 ~0.
-BASE  "lift-aligned": Middle Bakken wells in the 5-mile pull whose daily rate jumped 30%+ after month 3 (10 wells besides the Lee, 9 of them
-      Petro-Hunt), aligned on the jump month; median daily rate from month 5 after the jump relative to months 2-4, times the Lee's Aug-Oct
-      average. Da and b are both solved so the forecast's 12- and 24-month volumes equal it, starting from the actual Oct-26 month.
-HIGH  toolkit standard: offsets aligned on age and scaled to the Lee's last three months (P50, 24 months), b from the offsets' shape.
-LOW   cumulative oil per 10,000 ft at month 37 equals the offsets' median (b as in the base).
-Gas: same cases; it carries almost no value (net of deducts). Run from toolkit/: python3 ../deals/petrohunt-lee/overrides.py"""
+BASE  (Davis, 2026-12-16: match the offsets, oil and gas): offsets aligned on age and scaled to the Lee's last three months; q, Da and b
+      are all fitted to their P50 month by month over the full overlap (93 months, weighted by wells reporting) and to its cumulative at
+      12 / 24 / 36 / 60 / 93 months.
+DOWNSIDE "lift-aligned": Middle Bakken wells in the 5-mile pull whose daily rate jumped 30%+ after month 3 (10 besides the Lee), aligned on
+      the jump month; Da and b solved to their median 12- and 24-month volumes.
+LOW   cumulative oil per 10,000 ft at month 37 equals the offsets' median.
+Run from toolkit/: python3 ../deals/petrohunt-lee/overrides.py"""
 import json, os, sys, numpy as np
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, "..", "..", "toolkit"))
 import csv, io, glob, pdp_fit as F
@@ -39,18 +40,21 @@ for s, col, vol, key in (("o", 3, v[3], "oil"), ("g", 4, v[4], "gas")):
     c12, n_, _ = lift_cum(col, lv, 12); c24, n24, med = lift_cum(col, lv, 24)
     r = least_squares(lambda x: [np.log(cum(q, np.exp(x[0]), x[1], 12) / c12), np.log(cum(q, np.exp(x[0]), x[1], 24) / c24)], [0.1, 0.8], bounds=([-3, 0.01], [3, 2.0]))
     Db, bb = float(np.exp(r.x[0])), float(r.x[1])
-    series = [(np.array(x[col], float), F.good_months(np.array(x[col], float), d.DAYS[a], x[2])) for a, x in d.OFFSETS.items()]
-    bo = F.offset_b(series, 0); t = sum(p50[:24]); bh = bo if bo > 0.05 else bb
-    Dh = brentq(lambda x: cum(q, x, bh, 24) - t, 0.01, 50)
+    N = fit[key]["offsets"]["covered_months"]; p = np.array(p50[:N]); w = np.sqrt(np.array(fit[key]["offsets"]["n"][:N]) / max(fit[key]["offsets"]["n"][:N]))
+    hz = [12, 24, 36, 60, N]; path = lambda x: F.mh(np.arange(1, N + 1) / 12, np.exp(x[0]), np.exp(x[1]), x[2])
+    res = lambda x: np.r_[w * np.log(path(x) / p), [20 * np.log(path(x)[:h].sum() / p[:h].sum()) for h in hz]]
+    rb = min((least_squares(res, [np.log(p[0]), 0.0, b0], bounds=([5, -4, 0.01], [12, 3, 2.0])) for b0 in (0.3, 1.0, 1.7)), key=lambda r: r.cost)
+    qh, Dh, bh = float(np.exp(rb.x[0])), float(np.exp(rb.x[1])), float(rb.x[2])
+    ratios = {h: round(float(path(rb.x)[:h].sum() / p[:h].sum()), 3) for h in hz}
     c37 = [sum(x[col][:37]) / x[1] * 1e4 for x in d.OFFSETS.values() if len(x[3]) >= 37]
     tl = float(np.median(c37)) * lat10 - sum(vol); Dl = brentq(lambda x: cum(q, x, bb, 24) - tl, 0.01, 200)
-    for nm, D, b in (("base", Db, bb), ("high", Dh, bh), ("low", Dl, bb)):
+    for nm, q, D, b in (("base", qh, Dh, bh), ("lift", float(vol[-1]), Db, bb), ("low", float(vol[-1]), Dl, bb)):
         c = out.setdefault(nm, {}); c.update({s + "_q": round(q, 1), s + "_da": round(D, 4), s + "_b": round(b, 4)})
         c[key] = dict(c12=round(cum(q, D, b, 12)), c24=round(cum(q, D, b, 24)), **{f"cum10k_m{13 + n}": round((sum(vol) + cum(q, D, b, n)) / lat10) for n in (24, 48, 93)})
-    out[key + "_targets"] = dict(lift12=round(c12), lift24=round(c24), counts=n24, median=med, age24=round(t), low24=round(tl), offsets_at_37=len(c37))
+    out[key + "_targets"] = dict(lift12=round(c12), lift24=round(c24), counts=n24, median=med, p50_24=round(float(p[:24].sum())), base_vs_p50=ratios, low24=round(tl), offsets_at_37=len(c37))
 out["analogs"] = [(a, o, m, np.round(x / x[0], 2).tolist()[:14]) for a, o, m, x, _ in analogs]
 json.dump(out, open(H + "/cases.json", "w"), indent=1)
 json.dump({S: {k: x for k, x in out["base"].items() if k[1] == "_" }}, open(H + "/overrides.json", "w"))
-for nm in ("base", "high", "low"): print(nm, out[nm])
+for nm in ("base", "lift", "low"): print(nm, out[nm])
 for k in ("oil_targets", "gas_targets"): print(k, {x: y for x, y in out[k].items() if x not in ("counts", "median")}, out[k]["counts"][::4])
 print(len(analogs), "analogs:", [(a, m) for a, _, m, _, _ in analogs])

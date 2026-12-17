@@ -27,14 +27,17 @@ def tab(wb):
     note("Static values from toolkit/pdp_engine.py (scenarios.py). The live model on the other tabs is the Base case.")
     head(["Case", "Max price, 20% IRR", "PV10", "PV0", "Next-12-month net cash, after month-0 rental", "Net oil (bbl)", "Net wellhead gas (Mcf)", "Economic life (yr)", "LOE % of net revenue, 36 mo"])
     for k, v in R.items(): row([k, v["max20"], v["pv10"], v["pv0"], v["ntm"], v["net_oil"], v["net_gas"], v["life_yr"], v["loe_pct36"]], ["$#,##0"] * 4 + ["#,##0"] * 2 + ["0.0", "0.0%"])
-    r += 1; title("Gross oil forecast by case, from the Oct-2026 month (15,972 bbl)")
+    r += 1; title("Gross oil forecast by case, (15,972 bbl in Oct 2026)")
     head(["Case", "Nominal decline Da (1/yr)", "b", "Next 12 mo (bbl)", "Next 24 mo (bbl)", "Cum/10,000 ft, month 37", "Cum/10,000 ft, month 61", "Cum/10,000 ft, month 106"])
-    for n, k in (("Base: aligned on the lift jump", "base"), ("High: aligned on age (package method)", "high"), ("Low: offset median recovery by month 37", "low")):
+    for n, k in (("Base: fitted to the offsets' P50", "base"), ("Downside: aligned on the lift jump", "lift"), ("Low: offset median recovery by month 37", "low")):
         o = C[k]["oil"]; row([n, C[k]["o_da"], C[k]["o_b"], o["c12"], o["c24"], o["cum10k_m37"], o["cum10k_m61"], o["cum10k_m106"]], ["0.00", "0.00"] + ["#,##0"] * 5)
     import numpy as np, pdp_fit as F
     d = F.load(H)
     for q in (50, 75, 90): row([f"Offsets P{q} (wells at that age: 39 / 15 / 5)", None, None, None, None] + [float(np.percentile([sum(v[3][:n]) / v[1] * 1e4 for v in d.OFFSETS.values() if len(v[3]) >= n], q)) for n in (37, 61, 106)], [None] * 4 + ["#,##0"] * 3)
-    note("Base: wells in the 5-mile Middle Bakken pull whose daily oil rate jumped 30%+ after month 3, aligned on the jump. 10 analogs, only 3 of them with more than about 10 months of history after the jump, so year 2 rests on 3 wells.")
+    for key in ("oil", "gas"):
+        x = C[key + "_targets"]["base_vs_p50"]; note(f"Base {key} vs the offsets' P50, cumulative: " + ", ".join(f"{h} months {v:.1%}" for h, v in x.items()) + ".")
+    note("Base: 62 Middle Bakken offsets within 5 miles, aligned on age and scaled to the Lee's Aug-Oct 2026 average; q, Da and b fitted to their P50 over 93 months (Davis, Dec 16, 2026). Offsets reporting fall from 60 in month 1 to 34 at month 24, 9 at month 60 and 5 at month 93.")
+    note("Downside: wells in the 5-mile Middle Bakken pull whose daily oil rate jumped 30%+ after month 3, aligned on the jump. 10 analogs, only 3 of them with more than about 10 months of history after the jump, so year 2 rests on 3 wells.")
     r += 1; title("Analogs: daily oil rate after the jump (jump month = 1.00)")
     head(["Well", "Operator", "Jump month"] + [f"+{i}" for i in range(0, 9)])
     lee = [613.3, 573.0, 566.6, 515.2]; row(["LEE 158-94-15A-27-1HS (subject)", "PETRO-HUNT", 10] + [round(x / lee[0], 2) for x in lee], [None, "0"] + ["0.00"] * 9)

@@ -81,5 +81,5 @@ INPUTS = {'odiff': -5.84, 'ogath': 0.0, 'gdiff': -1.84, 'shrink': 0.691, 'ngly':
 LOE = {'3306105494': 18500.0}
 CAPEX_OWED = {'3306105494': 1008.07}
 ARIES = {'oil_tax': 0.1001, 'gas_tax': 0.0808, 'seller': '', 'county': 'MOUNTRAIL', 'state': 'ND', 'reservoir': 'MIDDLE BAKKEN', 'lot': '', 'loe_early': {'3306105494': (24, 42700.0)}, 'headers': {'3306105494': {'spud': '2025-05-30', 'completion': '2025-07-20', 'md_ft': 25900.0, 'tvd_ft': 9835.3, 'lat': 48.516093, 'lon': -102.7939914, 'lat_bh': 48.4741707, 'lon_bh': -102.799337, 'lbs_ft': 1017.38403}}}
-# Forecast set to the offsets (overrides.py): own-history fit runs through the Jul-2026 lift jump and is too flat
-OVERRIDES = {'3306105494': {'o_q': 15972.0, 'o_da': 1.2036, 'o_b': 0.8421, 'g_q': 29520.0, 'g_da': 1.1551, 'g_b': 0.7169}}
+# Forecast fitted to the offsets' P50, oil and gas (overrides.py; Davis 2026-12-16): own-history fit runs through the Jul-2026 lift jump and is too flat
+OVERRIDES = {'3306105494': {'o_q': 16038.2, 'o_da': 1.3848, 'o_b': 2.0, 'g_q': 23063.5, 'g_da': 0.3227, 'g_b': 2.0}}

@@ -14,15 +14,15 @@
   }
  ],
  "asking_price": 0.0,
- "price_used": 12240.0,
- "irr": 0.19999592104883224,
- "moic": 1.4641672208417413,
- "pv10": 14379.284140308282,
- "npv10": 2139.284140308282,
- "max_for_20pct_irr": 12239.92849166195,
- "max_price_target_irr": 12239.92849166195,
- "net_oil_bbl": 517.2671996192511,
- "net_gas_mcf": 862.4481791934255,
+ "price_used": 19916.0,
+ "irr": 0.1999925054015388,
+ "moic": 2.368772334905882,
+ "pv10": 27254.877940210772,
+ "npv10": 7338.877940210772,
+ "max_for_20pct_irr": 19915.623564537815,
+ "max_price_target_irr": 19915.623564537815,
+ "net_oil_bbl": 1276.8962374728058,
+ "net_gas_mcf": 3305.5960345107724,
  "closing": {
   "revenue_from": null,
   "capex_owed": 1008.07,
@@ -32,6 +32,6 @@
  "decision": "Owned (PDP valuation)",
  "price_paid": null,
  "closed": null,
- "notes": "Held by OMEF III (statements and JIBs in its name). Strip Dec 15, eff Jan 2027. Base aligned on the Jul-2026 lift jump (10 analogs): max for 20% IRR $12,240; high (age-aligned P50, the Nov/Dec package method) $17,554; low $5,939. Terms and LOE from its own statements (Sep-Nov 2026) and JIBs (Jul-Oct 2026); rentals assumed 24 more months; $147K (8/8) Jul legal charge treated as one-off.",
+ "notes": "Held by OMEF III. Strip Dec 15, eff Jan 2027. Base fitted to the offsets' P50, oil and gas, over 93 months (Davis Dec 16): max for 20% IRR $19,916. Downside (declines like 10 post-lift-jump analogs) $12,240; low $5,939. Terms and LOE from its own statements (Sep-Nov 2026) and JIBs (Jul-Oct 2026); rentals assumed 24 more months; $147K (8/8) Jul legal charge treated as one-off.",
  "strip": "2026-12-15"
 }
