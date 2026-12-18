@@ -1,0 +1,25 @@
+{
+ "loe_total_gross": 729134.25,
+ "well_months": 12,
+ "loe_per_well_month": 60761.1875,
+ "swd_per_bbl": 1.4298389044506692,
+ "wor": 0.6793932191777925,
+ "compression_per_mcf": 0.35557728364257846,
+ "fixed_per_well_month": 25183.13333333333,
+ "oil_bbl": 236461.0,
+ "gas_mcf": 554684.0,
+ "water_bbl": 160650.0,
+ "post_completion_capex": {
+  "Bear Den 60-2019H FAC": 2732,
+  "Bear Den 60-2019H MSC": 4302,
+  "Bear Den 60-2019H R2G": 357095,
+  "Bear Den 61-2008H FAC": 2732,
+  "Bear Den 61-2008H R2G": 418020,
+  "Bear Den 62-2016H E2G": 339072,
+  "Bear Den 62-2016H ERP": 370178,
+  "Bear Den 62-2016H FAC": 2732,
+  "Bear Den 62-2016H R2E": 184
+ },
+ "lift_capex_per_well": 496283.7766666666,
+ "note": "R2G / E2G = gas-lift conversions (60, 61, 62), ERP = ESP replacement (62), ~11-12 months after first production (Oct 2025); FAC = facility AFE. Compression started on the Oct 2026 JIB (after the gas-lift conversions): $/Mcf is the Oct-Nov charges over Jul-Oct gas."
+}

@@ -7,6 +7,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 _s = importlib.util.spec_from_file_location("dd", os.path.join(HERE, "deal_data.py"))
 dd = importlib.util.module_from_spec(_s); _s.loader.exec_module(dd)
 T_EOG = json.load(open(os.path.join(HERE, "..", "bear-den-ccei", "eog_terms.json")))
+JIB = json.load(open(os.path.join(HERE, "..", "bear-den-ccei", "jib_terms.json")))   # EOG JIBs Aug-Nov 2026 (Davis, Dec 18)
+OGATH = 6.48   # oil deducts Aug-Oct 2026 production, volume-weighted (statements: $9.27 Jul, $7.77 Aug, $6.41 Sep, $5.15 Oct)
+AVG_AFE = (9669602.06 * 2 + 9188914.38) / 3
+LIFT = round(JIB["lift_capex_per_well"] / AVG_AFE, 3)   # post-completion lift capex as a share of the AFE
 D = dt.datetime
 NAME, OP = "Bear Den 29-3130H / 33-3130H / 34-3130H", "EOG Resources"
 TITLE = f"{NAME} (Lime Rock IV-A WI; {OP}; Middle Bakken / Three Forks, McKenzie Co ND)"
@@ -83,12 +87,24 @@ I["D13"] = (f"Base = 1: 5 mi offsets, Middle Bakken {zz['Middle Bakken']['wells'
             f"{zz['Middle Bakken']['gas']['eur']/1e6:.2f} Bcf per 10,000 ft) and 1st Three Forks {zz['Three Forks']['wells']} wells (oil "
             f"{zz['Three Forks']['oil']['eur']/1e3:.0f} MBO, gas {zz['Three Forks']['gas']['eur']/1e6:.2f} Bcf), 2019-2025 completions. Enverus EUR fields are blank, so 2 = base")
 # EOG realized terms (Bear Den 60/61/62 revenue statements, Jul-Sep 2026; bear-den-ccei/eog_terms.py) and JIB LOE
-I["E41"] = round(T_EOG["odiff"], 2); I["E42"] = round(T_EOG["ogath"], 2); I["E43"] = round(T_EOG["gdiff"], 2)
+I["E41"] = round(T_EOG["odiff"], 2); I["E42"] = OGATH; I["E43"] = round(T_EOG["gdiff"], 2)
 I["E44"] = round(T_EOG["shrink"], 4); I["E45"] = round(T_EOG["ngly"], 1); I["E46"] = round(T_EOG["nglp"], 3)
 I["E47"] = round(T_EOG["gp"], 2); I["E50"] = round(T_EOG["tax_blend"], 4); I["E51"] = round(T_EOG["tax_blend"], 4)
-I["E52"] = 37000; I["E53"] = 0; I["E54"] = 0; I["E55"] = 0.65; I["E56"] = 1.40
-I["F41"] = ("EOG realized terms from the Bear Den 60/61/62 revenue statements (Corps Capital, Jul-Sep 2026 production, "
-            "deals/bear-den-ccei/eog_terms.py); LOE from the same wells' JIBs (Jun-Nov 2026: ~$37,000/well/month, WOR 0.65, $1.40/bbl SWD)")
+I["E52"] = round(JIB["fixed_per_well_month"], -2); I["E53"] = round(JIB["compression_per_mcf"], 2); I["E54"] = 0
+I["E55"] = round(JIB["wor"], 2); I["E56"] = round(JIB["swd_per_bbl"], 2)
+I["F41"] = ("EOG realized terms from the Bear Den 60/61/62 revenue statements (Corps Capital; Jul-Sep 2026 production, "
+            "deals/bear-den-ccei/eog_terms.py); oil deducts Aug-Oct 2026 ($6.48/bbl, falling: $9.27 Jul to $5.15 Oct)")
+I["F52"] = (f"EOG JIBs Aug-Nov 2026 for the Bear Den 60/61/62 (deals/bear-den-ccei/jib_terms.py, all packages tie): "
+            f"${JIB['loe_per_well_month']:,.0f}/well/month gross = ${JIB['fixed_per_well_month']:,.0f} fixed + compression "
+            f"${JIB['compression_per_mcf']:.2f}/Mcf (C53; started Oct 2026 after the gas-lift conversions) + SWD "
+            f"${JIB['swd_per_bbl']:.2f}/bbl at WOR {JIB['wor']:.2f}")
+I["C58"] = 1
+I["D58"] = ("1 = royalty owners bear their share: EOG's statements charge every deduct at the owner's NRI decimal "
+            "(Bear Den 60: 0.01220154 NRI vs 1.497908% WI)")
+I["C59"] = LIFT
+I["D59"] = (f"Post-completion lift capex from the Bear Den 60/61/62 JIBs: gas-lift conversions $357k / $418k / $339k and a "
+            f"$370k ESP replacement on the 62, ~11-12 months after first production = ${JIB['lift_capex_per_well']:,.0f}/well, "
+            f"{LIFT:.1%} of the average AFE; booked with the AFE capex (earlier than actual, slightly conservative)")
 I["C37"] = D(2027, 1, 1)
 I["D37"] = "Month 0 = Jan 2027 (closing)"
 I["D38"] = DECK
@@ -105,12 +121,14 @@ notes = [
     "- Price: none asked; C7 is solved to a 20% IRR on the Dec 17, 2026 strip = the max premium",
     "- Interest: 4.799602% WI / 3.713515% NRI (77.37% lease NRI); the 30-day ND election (letter 11/24/26, FedEx 12/3/26) "
     "and any capex already billed (33-3130H spudded 12/6/26) need to move with the assignment",
-    "- AFEs 335321-335323 (12/2/26): $9,669,602 (29, 34), $9,188,914 (33), incl. $2,239,750 facility per well; overruns not modeled (Inputs C59)",
+    "- AFEs 335321-335323 (12/2/26): $9,669,602 (29, 34), $9,188,914 (33), incl. $2,239,750 facility per well; plus "
+    f"{LIFT:.1%} for post-completion lift (gas-lift conversions / ESP replacement on the Bear Den 60-62 JIBs, Inputs C59)",
     "- Timing (Davis): close / drill Jan-27, frac Apr-27, first production Jul-27; EOG's letter had spuds Dec 1-20, 2026",
     "- Newer Bear Den wells (EOG 60/61/62, Oct 2025, 1.1-2.4 mi N) run 77% of the MB curve at 13 months (84% producing-days "
     "adjusted); Vitesse's 2025 Bear Chase North MB / TF in the W/2 of the same sections run 42% / 31%. Bear Den-matched case on Summary",
     "- 33-3130H: Enverus permit interval reads 2nd Three Forks (formation First Bench); modeled on 1st Three Forks offsets",
-    "- Pricing and LOE: EOG realized terms (Bear Den 60/61/62 statements) and JIB LOE ~$37,000/well/month, not the Williston defaults",
+    "- Pricing, deducts and LOE: EOG statements (royalty bears its NRI share of deducts) and JIBs Aug-Nov 2026 (~$60,800/well/month "
+    "incl. SWD and compression), not the Williston defaults",
     "- Parent-child haircuts 29 10%, 33 10%, 34 7.5% (Wells Q); many offsets are themselves infill, so part may be in the curve",
 ]
 for k in range(8):

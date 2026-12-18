@@ -79,12 +79,12 @@
  "net_capex": 1369236.14608837,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.0813438456041391,
- "moic": 1.0803501464266079,
- "npv10": -26775.126515861833,
- "payout_months": 26,
- "max_for_20pct_irr": 0.08903270184946407,
- "summary_c7_solved_premium": 0.08903270184946407,
+ "irr": 0.2330707350590009,
+ "moic": 1.272908677621211,
+ "npv10": 229075.43083011167,
+ "payout_months": 19,
+ "max_for_20pct_irr": 0.23624974426852152,
+ "summary_c7_solved_premium": 0.23624974426852152,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 52,
@@ -123,85 +123,107 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Lime Rock Resources IV-A WI 4.799602% / NRI 3.713515% (77.37% lease NRI) in EOG's Bear Den 29-3130H (MB), 33-3130H (TF), 34-3130H (MB), AFEs 12/2/26 $9.67MM / $9.19MM / $9.67MM, net capex $1,369,236. Timing (Davis): close/drill Jan-27, frac Apr-27, first prod Jul-27. Strip Dec 17, 2026. EOG realized terms + JIB LOE from deals/bear-den-ccei. Max premium for 20% IRR 8.9% ($121,907) with haircuts 29 10% / 33 10% / 34 7.5%; 21.1% with no haircut. Newer Bear Den 60/61/62 run 77% of the MB curve at 13 months (84% producing-days adjusted); matched to them with no haircut the 20% IRR is not reached at 0% premium (IRR 17.9%). Vitesse Bear Chase North 3MBH / 2TFH (2025, W/2 of the same sections) at 42% / 31%.",
+ "notes": "Lime Rock Resources IV-A WI 4.799602% / NRI 3.713515% (77.37% lease NRI) in EOG's Bear Den 29-3130H (MB), 33-3130H (TF), 34-3130H (MB); AFEs 12/2/26 $9.67MM / $9.19MM / $9.67MM, net capex $1,369,236 (+5.2% post-completion lift capex = $1,440,436). Close/drill Jan-27, frac Apr-27, first prod Jul-27. Strip Dec 17, 2026. Refined Dec 18 with the Bear Den 60/61/62 JIBs (Aug-Nov 2026: $25,200/well/month fixed + $0.36/Mcf compression + $1.43/bbl SWD at WOR 0.68; gas-lift conversions / ESP replacement ~$496k/well at month 11-12) and statements (royalty bears its NRI share of deducts; oil deducts $6.48 Aug-Oct). Max premium for 20% IRR 23.6% ($323,482) with haircuts 29 10% / 33 10% / 34 7.5%; 37.6% no haircut; Bear Den-matched 12.1% (days-adjusted) / 1.9% (as reported). At cost the model pays out 10-11 months after first sales, in line with Bear Den 61/62 (est. 8/8 payout within 13 months at assumed cost); the 20-month payout is the premium.",
  "strip": "2026-12-17",
  "cases": [
   {
-   "case": "Base: 5 mi curves, haircuts 29 10% / 33 10% / 34 7.5%, EOG terms",
+   "case": "Base: 5 mi curves, haircuts 29 10% / 33 10% / 34 7.5%, EOG statements + JIBs, lift capex 5.2%",
    "oil_f": 1.0,
    "gas_f": 1.0,
-   "irr0": 0.32537497084511635,
-   "moic0": 1.2931068439329616,
-   "npv10_0": 245986.7413922015,
-   "payout0": 14,
-   "max_prem": 0.08903270184946407,
-   "max_prem_usd": 121906.79355619507
+   "irr0": 0.4844998624759991,
+   "moic0": 1.5113509674093237,
+   "npv10_0": 501837.29873817525,
+   "payout0": 11,
+   "max_prem": 0.23624974426852152,
+   "max_prem_usd": 323481.68935659336
   },
   {
    "case": "No child haircut",
    "oil_f": 1.0,
    "gas_f": 1.0,
-   "irr0": 0.5027756430270331,
-   "moic0": 1.4481808540366858,
-   "npv10_0": 433347.2031381113,
-   "payout0": 10,
-   "max_prem": 0.21134742675151214,
-   "max_prem_usd": 289384.53609093453
+   "irr0": 0.6659658085446705,
+   "moic0": 1.6886242344710418,
+   "npv10_0": 720036.3362109814,
+   "payout0": 9,
+   "max_prem": 0.3760121470145282,
+   "max_prem_usd": 514849.4230605861
   },
   {
    "case": "Bear Den-matched, days-adjusted (oil 84%, gas 88%), no haircut",
    "oil_f": 0.836,
    "gas_f": 0.883,
-   "irr0": 0.179238943925486,
-   "moic0": 1.1612130549988504,
-   "npv10_0": 86724.33588479843,
-   "payout0": 18,
-   "max_prem": -0.014831941909108684,
-   "max_prem_usd": -20308.430978634555
+   "irr0": 0.3427114077419089,
+   "moic0": 1.3645766025469108,
+   "npv10_0": 321097.2855919192,
+   "payout0": 14,
+   "max_prem": 0.12056875251258078,
+   "max_prem_usd": 165087.0940290086
   },
   {
    "case": "Bear Den-matched, as reported (oil 77%, gas 81%), no haircut",
    "oil_f": 0.769,
    "gas_f": 0.814,
-   "irr0": 0.056833075468695426,
-   "moic0": 1.0510599961627818,
-   "npv10_0": -47357.80418003141,
-   "payout0": 27,
-   "max_prem": -0.10280150472240095,
-   "max_prem_usd": -140759.53613818562
+   "irr0": 0.22264070562505323,
+   "moic0": 1.238088717620832,
+   "npv10_0": 163921.6679122313,
+   "payout0": 19,
+   "max_prem": 0.01939140727865711,
+   "max_prem_usd": 26551.41576945843
   },
   {
    "case": "Base curves, Williston default price / cost terms",
    "oil_f": 1.0,
    "gas_f": 1.0,
-   "irr0": 0.40150854675097136,
-   "moic0": 1.579463950218006,
-   "npv10_0": 476299.3790368712,
-   "payout0": 14,
-   "max_prem": 0.1931704278813623,
-   "max_prem_usd": 264495.93221051793
+   "irr0": 0.38124881818388223,
+   "moic0": 1.584924938799517,
+   "npv10_0": 488523.3647556545,
+   "payout0": 15,
+   "max_prem": 0.18931355376022266,
+   "max_prem_usd": 259214.9607529407
   },
   {
    "case": "Base, $65 / $3.00 flat",
    "oil_f": 1.0,
    "gas_f": 1.0,
-   "irr0": 0.11874229643583156,
-   "moic0": 1.1158710244848895,
-   "npv10_0": 22130.85084807244,
-   "payout0": 23,
-   "max_prem": -0.062337494096261874,
-   "max_prem_usd": -85354.75017317211
+   "irr0": 0.2921008863933563,
+   "moic0": 1.3387199104512943,
+   "npv10_0": 274864.065901728,
+   "payout0": 17,
+   "max_prem": 0.08363513381308539,
+   "max_prem_usd": 114516.24829981415
   },
   {
    "case": "Base, $75 / $3.50 flat",
    "oil_f": 1.0,
    "gas_f": 1.0,
-   "irr0": 0.4647711257069278,
-   "moic0": 1.4714078718791288,
-   "npv10_0": 440520.8922835182,
-   "payout0": 12,
-   "max_prem": 0.20523427814884748,
-   "max_prem_usd": 281014.1920577565
+   "irr0": 0.603861481129579,
+   "moic0": 1.7108392348782824,
+   "npv10_0": 717456.4236818447,
+   "payout0": 11,
+   "max_prem": 0.36023013184421276,
+   "max_prem_usd": 493240.11743127526
+  },
+  {
+   "case": "Base, no post-completion lift capex",
+   "oil_f": 1.0,
+   "gas_f": 1.0,
+   "irr0": 0.5713680385451045,
+   "moic0": 1.5887274126179802,
+   "npv10_0": 571622.0978307666,
+   "payout0": 10,
+   "max_prem": 0.2866772518453643,
+   "max_prem_usd": 392528.85548795166
+  },
+  {
+   "case": "Base, WI pays 100% of deducts (C58 = 0)",
+   "oil_f": 1.0,
+   "gas_f": 1.0,
+   "irr0": 0.330828141272798,
+   "moic0": 1.3280707368317832,
+   "npv10_0": 287683.9971390291,
+   "payout0": 14,
+   "max_prem": 0.10497198377203905,
+   "max_prem_usd": 143731.43450727765
   }
  ],
  "bear_den_check": {
@@ -212,11 +234,79 @@
  },
  "loe36": {
   "net_revenue": 3148072.275464307,
-  "loe": 237927.17296752223,
-  "deducts": 916355.5069560022,
+  "loe": 218840.89876476343,
+  "deducts": 655649.3331226467,
   "tax": 258141.92658807323,
-  "loe_pct": 0.07557868820925673,
-  "loe_ded_pct": 0.3666633351844757,
-  "all_pct": 0.4486633351844757
- }
+  "loe_pct": 0.06951584322583151,
+  "loe_ded_pct": 0.2777859449743517,
+  "all_pct": 0.3597859449743517
+ },
+ "bear_den_payout": [
+  {
+   "well": "Bear Den 60-2019H",
+   "months": 13,
+   "cum_oil": 127218.0,
+   "avg_wti": 80.36556221458288,
+   "cash_actual": 6228401.9130046135,
+   "cash_on_strip": 5352601.574163929,
+   "capex_assumed": 9685749.317668803,
+   "pct_paid_actual": 0.6430480191803771,
+   "pct_paid_strip": 0.5526264823310758
+  },
+  {
+   "well": "Bear Den 61-2008H",
+   "months": 13,
+   "cum_oil": 329031.0,
+   "avg_wti": 80.36556221458288,
+   "cash_actual": 17545905.777314074,
+   "cash_on_strip": 14557059.19221341,
+   "capex_assumed": 13964439.752548566,
+   "pct_paid_actual": 1.256470441222812,
+   "pct_paid_strip": 1.0424377526178012
+  },
+  {
+   "well": "Bear Den 62-2016H",
+   "months": 13,
+   "cum_oil": 245403.0,
+   "avg_wti": 80.36556221458288,
+   "cash_actual": 13183836.96525525,
+   "cash_on_strip": 10713270.596119758,
+   "capex_assumed": 10369489.6505996,
+   "pct_paid_actual": 1.271406540677044,
+   "pct_paid_strip": 1.0331531210410416
+  },
+  {
+   "well": "Model Bear Den 29-3130H",
+   "months": 13,
+   "cum_oil": 256582.8084057712,
+   "avg_wti": 71.0953846153846,
+   "cash_actual": 11222976.274238318,
+   "cash_on_strip": 10950871.424469493,
+   "capex_assumed": 10172421.36712,
+   "pct_paid_actual": 1.1032748122796008,
+   "pct_paid_strip": 1.0765255418798962
+  },
+  {
+   "well": "Model Bear Den 33-3130H",
+   "months": 13,
+   "cum_oil": 229222.19971188865,
+   "avg_wti": 71.0953846153846,
+   "cash_actual": 9981754.090994535,
+   "cash_on_strip": 9842458.781434076,
+   "capex_assumed": 9666737.92776,
+   "pct_paid_actual": 1.032587638724528,
+   "pct_paid_strip": 1.018177885341182
+  },
+  {
+   "well": "Model Bear Den 34-3130H",
+   "months": 13,
+   "cum_oil": 261520.83108211446,
+   "avg_wti": 71.0953846153846,
+   "cash_actual": 11439131.207302343,
+   "cash_on_strip": 11168820.5316903,
+   "capex_assumed": 10172421.36712,
+   "pct_paid_actual": 1.1245239254713426,
+   "pct_paid_strip": 1.0979510313828456
+  }
+ ]
 }

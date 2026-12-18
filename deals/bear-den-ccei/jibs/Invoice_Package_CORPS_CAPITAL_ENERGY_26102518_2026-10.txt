@@ -1,0 +1,656 @@
+                                                                                                                                                  Statement of Account
+
+
+ Partner                                          Operator                                                                    Statement
+
+ 492754                                           PAYABLE WITHIN 15 DAYS OF RECEIPT.                                          Statement Date                            October 31, 2026
+ CORPS CAPITAL ENERGY                             EOG RESOURCES INC                                                           Current                                         10,298.02
+ INVESTMENTS FUND I LP                            P.O. BOX 840319
+                                                                                                                              Over 30 Days from Invoice Date                       0.00
+ SUITE 1000                                       DALLAS, TX 75284-0319
+ 1776 S JACKSON STREET                            (713) 651-6552                                                              Over 60 Days from Invoice Date                       0.00
+ DENVER, CO 80210-0000                            jibinquiry@eogresources.com                                                 Over 90 Days from Invoice Date                       0.00
+                                                                                                                              Balance                                         10,298.02
+
+Outstanding Invoice Details:
+Invoice Number                 Date         Description                                                                                              Debit     Credit           Balance
+CURRENT INVOICE                10/31/2026   Current Charges                                                                                     10,298.02                     10,298.02
+
+
+
+
+Monday, November 9, 2026                                                     www.energylink.com                                                                              Page 1 of 1
+                                                          © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                  EnergyLink Operator Invoice - JIB
+ Partner                                                                            Operator                                                          Invoice payable to Operator
+
+ 492754                                                                             PAYABLE WITHIN 15 DAYS OF RECEIPT.                                Op Accounting Month                                October 2026
+ CORPS CAPITAL ENERGY                                                               EOG RESOURCES INC                                                 Invoice Number                                        26102518
+ INVESTMENTS FUND I LP                                                              P.O. BOX 840319
+                                                                                                                                                      Invoice Date                                         9-Nov-2026
+ SUITE 1000                                                                         DALLAS, TX 75284-0319
+ 1776 S JACKSON STREET                                                              (713) 651-6552                                                    Invoiced                                              10,298.02
+ DENVER, CO 80210-0000                                                              jibinquiry@eogresources.com
+
+
+
+
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: EOG RESOURCES, INC. | Account: | Document Id: 4421133 | Generated: Monday, November 9, 2026 6:14 PM
+
+Cost Center              AFE                        Description                                                                                         Amount         Cash Call     Invoiced
+
+125242-000 02            335842                     BEAR DEN 60-2019H -- R2G                                                                            151.47                        151.47
+125242-000 02            364095                     BEAR DEN 60-2019H FAC                                                                                  0.79                         0.79
+125242-000 02                                       BEAR DEN 60-2019H                                                                                  1,658.78                     1,658.78
+125243-000 02            335843                     BEAR DEN 61-2008H -- R2G                                                                            157.88                        157.88
+125243-000 02            364096                     BEAR DEN 61-2008H FAC                                                                                  0.79                         0.79
+125243-000 02                                       BEAR DEN 61-2008H                                                                                  2,367.41                     2,367.41
+125244-000 02            335755                     BEAR DEN 62-2016H -- ERP (5/2026)                                                                  2,714.74                     2,714.74
+125244-000 02            335844                     BEAR DEN 62-2016H -- E2G                                                                            169.41                        169.41
+125244-000 02            336083                     BEAR DEN 62-2016H -- ERP (9/2026)                                                                  1,309.66                     1,309.66
+125244-000 02            364097                     BEAR DEN 62-2016H FAC                                                                                  0.65                         0.65
+125244-000 02                                       BEAR DEN 62-2016H                                                                                  1,766.44                     1,766.44
+Report Total                                                                                                                                          10,298.02                     10,298.02
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                   Generated on Monday, November 9, 2026 6:14 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                4421133
+                                                                                                                                                                                                           Page 1 of 1
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: EOG RESOURCES, INC. | Account: | Document Id: 4421133 | Generated: Monday, November 9, 2026 6:14 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                     Report reflects amounts as at Monday, November 9, 2026 6:14 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                  4421133
+                                                                                                                                                                                             Statement
+ Partner                                                Operator                                                                                    Invoice
+
+ 492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                                 26102518
+ CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                         October 2026
+ INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                    Invoiced                                         151.47
+ SUITE 1000                                             DALLAS, TX 75284-0319
+ 1776 S JACKSON STREET                                  (713) 651-6552
+ DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                            Operator
+           AFE              335842          BEAR DEN 60-2019H -- R2G, BAKKEN
+    Cost Center             125242-000 02   BEAR DEN 60-2019H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                   Amounts
+                         OP Account                Minor Account Description                                                         Partner       Activity     Gross            Invoiced
+                                                                                                                                     Percent        Month
+Capital
+OIL & GAS FACILITIES
+                         09.235416                 FAC-FACILITY OVERHEAD                                                          1.49790800                     10,112.18        151.47
+
+                                                                                                                           Total OIL & GAS FACILITIES                10,112.18    151.47
+
+                                                                                                                                               Total Capital         10,112.18    151.47
+
+                                                                                                                                          Total Statement            10,112.18    151.47
+
+
+
+
+www.energylink.com                                                 Generated on Monday, November 9, 2026 6:14 PM                                                                                  Page 1 of 15
+                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                         Statement
+ Partner                                                Operator                                                                                    Invoice
+
+ 492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                             26102518
+ CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                     October 2026
+ INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                    Invoiced                                       0.79
+ SUITE 1000                                             DALLAS, TX 75284-0319
+ 1776 S JACKSON STREET                                  (713) 651-6552
+ DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                            Operator
+           AFE              364095          BEAR DEN 60-2019H FAC, BAKKEN
+    Cost Center             125242-000 02   BEAR DEN 60-2019H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                               Amounts
+                         OP Account                Minor Account Description                                                         Partner       Activity     Gross        Invoiced
+                                                                                                                                     Percent        Month
+Capital
+OIL & GAS FACILITIES
+                         09.235416                 FAC-FACILITY OVERHEAD                                                          1.49790800                         53.01      0.79
+
+                                                                                                                           Total OIL & GAS FACILITIES                53.01      0.79
+
+                                                                                                                                               Total Capital         53.01      0.79
+
+                                                                                                                                          Total Statement            53.01      0.79
+
+
+
+
+www.energylink.com                                                 Generated on Monday, November 9, 2026 6:14 PM                                                                              Page 2 of 15
+                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                        Statement
+  Partner                                                Operator                                                                               Invoice
+
+  492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                     Invoice Number                                26102518
+  CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                      Op Accounting Month                        October 2026
+  INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                Invoiced                                      1,658.78
+  SUITE 1000                                             DALLAS, TX 75284-0319
+  1776 S JACKSON STREET                                  (713) 651-6552
+  DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                             Operator
+                AFE
+     Cost Center             125242-000 02   BEAR DEN 60-2019H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                              Amounts
+                          OP Account                Minor Account Description                                                         Partner   Activity    Gross           Invoiced
+                                                                                                                                      Percent    Month
+Expense
+OPERATING EXPENSES
+                          20.810001                 CONTRACT PUM/SPV/LABOR/GAUGING                                                 1.49790800                    1,896.02     28.39
+                          20.810002                 ADMINISTRATIVE OVERHEAD                                                        1.49790800                    1,994.00     29.87
+                          20.810004                 OPERATING SUPPLIES                                                             1.49790800                     310.26       4.65
+                          20.810006                 LEASE UPKEEP                                                                   1.49790800                      17.84       0.27
+                          20.810007                 SALARIES & WAGES                                                               1.49790800                    6,438.08     96.44
+                          20.810008                 VEHICLE EXPENSE                                                                1.49790800                     439.28       6.58
+                          20.810009                 TELEPHONE & TELECOMMUNICATIONS                                                 1.49790800                     229.54       3.43
+                          20.810010                 WELL SERVICE & REPAIR                                                          1.49790800                      67.12       1.01
+                          20.810011                 MAINT & REPAIRS-SURFACE EQUIP                                                  1.49790800                    6,700.35    100.37
+Quantity 1.00
+
+                          20.810018                 SALT WATER DISPOSAL & HAULING                                                  1.49790800                48,849.41       731.73
+                          20.810019                 COMPRESSION EXPENSE                                                            1.49790800                36,369.58       544.78
+                          20.810033                 EQUIPMENT RENTAL                                                               1.49790800                        2.05      0.03
+                          20.810076                 MEAS./AUTOMATION EQUIP REPAIR                                                  1.49790800                      51.41       0.77
+                          20.810077                 FRESH WATER EXPENSE                                                            1.49790800                        0.85      0.01
+                          20.810097                 CONTRACT LABOR MSMT/AUTOMATION                                                 1.49790800                      25.42       0.38
+                          20.810160                 M&A SALARIES & WAGES                                                           1.49790800                    1,596.42     23.91
+                          20.810165                 TECHNICAL SYST/APPLIC                                                          1.49790800                     245.00       3.67
+                          20.810175                 SOLID WASTE DISPOSAL                                                           1.49790800                    1,504.36     22.53
+                          20.810177                 SPILL & REMEDIATION                                                            1.49790800                      10.36       0.16
+                          20.810181                 SAFETY EQUIPMENT & TRAINING                                                    1.49790800                      111.19      1.67
+                          20.810183                 SAFETY CONSULTING FEES                                                         1.49790800                      93.40       1.40
+                          20.810902                 COMPANY LABOR - HS&E                                                           1.49790800                     158.84       2.38
+                          20.810903                 COMPANY LABOR - MAINTENANCE                                                    1.49790800                    1,630.15     24.42
+                          20.810905                 CONTRACT LABOR - MAINTENANCE                                                   1.49790800                     153.44       2.30
+                          20.810908                 MAINT & RPRS SURF-FACILITIES                                                   1.49790800                     511.75       7.67
+
+
+www.energylink.com                                                  Generated on Monday, November 9, 2026 6:14 PM                                                                            Page 3 of 15
+                                                               © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Invoice Number   26102518                      Partner 492754 CORPS CAPITAL ENERGY                                                   Operator     EOG RESOURCES INC
+
+                                   Operator
+          AFE
+   Cost Center                     125242-000 02       BEAR DEN 60-2019H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                        Amounts
+                                OP Account                    Minor Account Description                                                         Partner     Activity   Gross          Invoiced
+                                                                                                                                                Percent      Month
+                                20.810910                     LEASE UPKEEP - CONSTRUCTION                                                    1.49790800                 1,253.91        18.78
+                                20.810924                     VRU - COMPANY LABOR                                                            1.49790800                    77.39         1.16
+                                20.810941                     COMPRESSION - COMPANY LABOR                                                    1.49790800                        1.04      0.02
+
+                                                                                                                                    Total OPERATING EXPENSES           110,738.46     1,658.78
+
+                                                                                                                                                      Total Expense    110,738.46     1,658.78
+
+                                                                                                                                                     Total Statement   110,738.46     1,658.78
+
+
+
+
+www.energylink.com                                                          Generated on Monday, November 9, 2026 6:14 PM                                                                         Page 4 of 15
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                              Statement
+  Partner                                                Operator                                                                                    Invoice
+
+  492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                                 26102518
+  CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                         October 2026
+  INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                     Invoiced                                         157.88
+  SUITE 1000                                             DALLAS, TX 75284-0319
+  1776 S JACKSON STREET                                  (713) 651-6552
+  DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                             Operator
+             AFE             335843          BEAR DEN 61-2008H -- R2G, BAKKEN
+    Cost Center              125243-000 02   BEAR DEN 61-2008H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                    Amounts
+                          OP Account                Minor Account Description                                                         Partner       Activity     Gross            Invoiced
+                                                                                                                                      Percent        Month
+Capital
+OIL & GAS FACILITIES
+                          09.235106                 FAC-TUBING                                                                     1.49790800                    (12,081.42)      (180.97)
+Quantity -1729.00
+
+                          09.235113                 FAC-PUMP EQUIP/SUBSURFAC                                                       1.49790800                         3,265.50      48.91
+                          09.235415                 FAC-TRANSPORTATION                                                             1.49790800                         1,961.25      29.37
+                          09.235416                 FAC-FACILITY OVERHEAD                                                          1.49790800                     12,846.34        192.43
+                          09.235417                 FAC-EQUIP RNTL/FAC CONSTR                                                      1.49790800                         1,779.30      26.65
+                          09.235424                 FAC-SUPERVISION FAC INSTL                                                      1.49790800                         2,770.00      41.49
+
+                                                                                                                            Total OIL & GAS FACILITIES                10,540.97    157.88
+
+                                                                                                                                                Total Capital         10,540.97    157.88
+
+                                                                                                                                           Total Statement            10,540.97    157.88
+
+
+
+
+www.energylink.com                                                  Generated on Monday, November 9, 2026 6:14 PM                                                                                  Page 5 of 15
+                                                               © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                         Statement
+ Partner                                                Operator                                                                                    Invoice
+
+ 492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                             26102518
+ CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                     October 2026
+ INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                    Invoiced                                       0.79
+ SUITE 1000                                             DALLAS, TX 75284-0319
+ 1776 S JACKSON STREET                                  (713) 651-6552
+ DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                            Operator
+           AFE              364096          BEAR DEN 61-2008H FAC, BAKKEN
+    Cost Center             125243-000 02   BEAR DEN 61-2008H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                               Amounts
+                         OP Account                Minor Account Description                                                         Partner       Activity     Gross        Invoiced
+                                                                                                                                     Percent        Month
+Capital
+OIL & GAS FACILITIES
+                         09.235416                 FAC-FACILITY OVERHEAD                                                          1.49790800                         53.01      0.79
+
+                                                                                                                           Total OIL & GAS FACILITIES                53.01      0.79
+
+                                                                                                                                               Total Capital         53.01      0.79
+
+                                                                                                                                          Total Statement            53.01      0.79
+
+
+
+
+www.energylink.com                                                 Generated on Monday, November 9, 2026 6:14 PM                                                                              Page 6 of 15
+                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                        Statement
+  Partner                                                Operator                                                                               Invoice
+
+  492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                     Invoice Number                                26102518
+  CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                      Op Accounting Month                        October 2026
+  INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                Invoiced                                      2,367.41
+  SUITE 1000                                             DALLAS, TX 75284-0319
+  1776 S JACKSON STREET                                  (713) 651-6552
+  DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                             Operator
+             AFE
+    Cost Center              125243-000 02   BEAR DEN 61-2008H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                              Amounts
+                          OP Account                Minor Account Description                                                         Partner   Activity    Gross           Invoiced
+                                                                                                                                      Percent    Month
+Expense
+OPERATING EXPENSES
+                          20.810001                 CONTRACT PUM/SPV/LABOR/GAUGING                                                 1.49790800                    2,110.80     31.61
+                          20.810002                 ADMINISTRATIVE OVERHEAD                                                        1.49790800                    1,994.00     29.87
+                          20.810004                 OPERATING SUPPLIES                                                             1.49790800                     643.73       9.65
+                          20.810006                 LEASE UPKEEP                                                                   1.49790800                      23.25       0.35
+                          20.810007                 SALARIES & WAGES                                                               1.49790800                    7,042.16    105.48
+                          20.810008                 VEHICLE EXPENSE                                                                1.49790800                     541.63        8.11
+                          20.810009                 TELEPHONE & TELECOMMUNICATIONS                                                 1.49790800                     237.60       3.56
+                          20.810010                 WELL SERVICE & REPAIR                                                          1.49790800                    7,892.38    118.22
+Quantity 244.54
+
+                          20.810011                 MAINT & REPAIRS-SURFACE EQUIP                                                  1.49790800                      97.92       1.47
+                          20.810018                 SALT WATER DISPOSAL & HAULING                                                  1.49790800                55,473.13       830.94
+                          20.810019                 COMPRESSION EXPENSE                                                            1.49790800                74,398.59      1,114.42
+                          20.810033                 EQUIPMENT RENTAL                                                               1.49790800                        4.17      0.06
+                          20.810076                 MEAS./AUTOMATION EQUIP REPAIR                                                  1.49790800                      51.31       0.77
+                          20.810077                 FRESH WATER EXPENSE                                                            1.49790800                        1.72      0.03
+                          20.810097                 CONTRACT LABOR MSMT/AUTOMATION                                                 1.49790800                      25.42       0.38
+                          20.810160                 M&A SALARIES & WAGES                                                           1.49790800                    1,260.36     18.88
+                          20.810165                 TECHNICAL SYST/APPLIC                                                          1.49790800                     245.00       3.67
+                          20.810175                 SOLID WASTE DISPOSAL                                                           1.49790800                    1,504.36     22.53
+                          20.810177                 SPILL & REMEDIATION                                                            1.49790800                      10.30       0.15
+                          20.810181                 SAFETY EQUIPMENT & TRAINING                                                    1.49790800                     140.02       2.10
+                          20.810183                 SAFETY CONSULTING FEES                                                         1.49790800                      93.40       1.40
+                          20.810902                 COMPANY LABOR - HS&E                                                           1.49790800                     173.22       2.60
+                          20.810903                 COMPANY LABOR - MAINTENANCE                                                    1.49790800                    1,719.56     25.76
+                          20.810905                 CONTRACT LABOR - MAINTENANCE                                                   1.49790800                     153.43       2.30
+                          20.810908                 MAINT & RPRS SURF-FACILITIES                                                   1.49790800                     876.89      13.14
+
+
+www.energylink.com                                                  Generated on Monday, November 9, 2026 6:14 PM                                                                            Page 7 of 15
+                                                               © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Invoice Number   26102518                      Partner 492754 CORPS CAPITAL ENERGY                                                   Operator     EOG RESOURCES INC
+
+                                   Operator
+          AFE
+   Cost Center                     125243-000 02       BEAR DEN 61-2008H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                        Amounts
+                                OP Account                    Minor Account Description                                                         Partner     Activity   Gross          Invoiced
+                                                                                                                                                Percent      Month
+                                20.810910                     LEASE UPKEEP - CONSTRUCTION                                                    1.49790800                 1,253.62        18.78
+                                20.810924                     VRU - COMPANY LABOR                                                            1.49790800                    77.39         1.16
+                                20.810941                     COMPRESSION - COMPANY LABOR                                                    1.49790800                        1.04      0.02
+
+                                                                                                                                    Total OPERATING EXPENSES           158,046.40     2,367.41
+
+                                                                                                                                                      Total Expense    158,046.40     2,367.41
+
+                                                                                                                                                     Total Statement   158,046.40     2,367.41
+
+
+
+
+www.energylink.com                                                          Generated on Monday, November 9, 2026 6:14 PM                                                                         Page 8 of 15
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                             Statement
+  Partner                                                Operator                                                                                    Invoice
+
+  492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                                26102518
+  CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                        October 2026
+  INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                     Invoiced                                      2,714.74
+  SUITE 1000                                             DALLAS, TX 75284-0319
+  1776 S JACKSON STREET                                  (713) 651-6552
+  DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                             Operator
+                AFE          335755          BEAR DEN 62-2016H -- ERP (5/2026), BAKKEN
+     Cost Center             125244-000 02   BEAR DEN 62-2016H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                   Amounts
+                          OP Account                Minor Account Description                                                         Partner       Activity     Gross           Invoiced
+                                                                                                                                      Percent        Month
+Capital
+WORKOVER EXPENSE - AFE
+                          21.810223                  W/O CONTRACT LABOR                                                            1.23326800                         1,652.00     20.37
+                          21.810252                  W/O OTHER                                                                     1.23326800                         6,581.20     81.16
+                          21.810318                  W/O PROD EQUIPMENT-SUBSURFACE                                                 1.23326800                    211,893.14      2,613.21
+Quantity 1.00
+
+
+                                                                                                                    Total WORKOVER EXPENSE - AFE                 220,126.34      2,714.74
+
+                                                                                                                                                Total Capital    220,126.34      2,714.74
+
+                                                                                                                                           Total Statement       220,126.34      2,714.74
+
+
+
+
+www.energylink.com                                                  Generated on Monday, November 9, 2026 6:14 PM                                                                                 Page 9 of 15
+                                                               © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                              Statement
+  Partner                                                Operator                                                                                    Invoice
+
+  492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                                 26102518
+  CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                         October 2026
+  INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                     Invoiced                                         169.41
+  SUITE 1000                                             DALLAS, TX 75284-0319
+  1776 S JACKSON STREET                                  (713) 651-6552
+  DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                             Operator
+             AFE             335844          BEAR DEN 62-2016H -- E2G, BAKKEN
+     Cost Center             125244-000 02   BEAR DEN 62-2016H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                    Amounts
+                          OP Account                Minor Account Description                                                         Partner       Activity     Gross            Invoiced
+                                                                                                                                      Percent        Month
+Capital
+OIL & GAS FACILITIES
+                          09.235407                  FAC-WATER                                                                     1.23326800                         2,105.41      25.96
+Quantity 78.26
+
+                          09.235416                  FAC-FACILITY OVERHEAD                                                         1.23326800                     11,631.81        143.45
+
+                                                                                                                            Total OIL & GAS FACILITIES                13,737.22    169.41
+
+                                                                                                                                                Total Capital         13,737.22    169.41
+
+                                                                                                                                           Total Statement            13,737.22    169.41
+
+
+
+
+www.energylink.com                                                  Generated on Monday, November 9, 2026 6:14 PM                                                                                 Page 10 of 15
+                                                               © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                             Statement
+  Partner                                                Operator                                                                                    Invoice
+
+  492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                                26102518
+  CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                        October 2026
+  INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                     Invoiced                                      1,309.66
+  SUITE 1000                                             DALLAS, TX 75284-0319
+  1776 S JACKSON STREET                                  (713) 651-6552
+  DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                             Operator
+                 AFE         336083          BEAR DEN 62-2016H -- ERP (9/2026), BAKKEN
+     Cost Center             125244-000 02   BEAR DEN 62-2016H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                   Amounts
+                          OP Account                Minor Account Description                                                         Partner       Activity     Gross           Invoiced
+                                                                                                                                      Percent        Month
+Capital
+WORKOVER EXPENSE - AFE
+                          21.810216                  W/O TRANSPORTATION                                                            1.23326800                         6,037.32     74.46
+                          21.810217                  W/O DRILLING OVERHEAD                                                         1.23326800                         2,458.10     30.31
+Quantity 5.00
+
+                          21.810218                  W/O EQUIPMENT RENTAL                                                          1.23326800                         1,122.50     13.84
+                          21.810219                  W/O COMPLETION RIG                                                            1.23326800                     33,112.50       408.37
+                          21.810220                  W/O OTHER DRILLING EXP                                                        1.23326800                     19,413.50       239.42
+                          21.810224                  W/O SUPERVISION                                                               1.23326800                     12,708.00       156.72
+                          21.810311                  W/O TUBING                                                                    1.23326800                     33,819.30       417.08
+Quantity 3316.00
+
+                          21.810317                  W/O PUMP EQUIPMENT - SURFACE                                                  1.23326800                     46,612.51       574.86
+Quantity 1.00
+
+                          21.810330                  W/O SALVAGE CR                                                                1.23326800                    (49,868.96)     (615.02)
+Quantity -1.00
+
+
+                                                                                                                    Total WORKOVER EXPENSE - AFE                 105,414.77      1,300.04
+
+                                                                                                                                                Total Capital    105,414.77      1,300.04
+
+Expense
+OPERATING EXPENSES
+                          20.810059                  I&E MAINTEN & REPAIR FAC GRP                                                  1.23326800                          780.00       9.62
+
+                                                                                                                          Total OPERATING EXPENSES                     780.00       9.62
+
+                                                                                                                                            Total Expense              780.00       9.62
+
+                                                                                                                                           Total Statement       106,194.77      1,309.66
+
+
+
+
+www.energylink.com                                                  Generated on Monday, November 9, 2026 6:14 PM                                                                                Page 11 of 15
+                                                               © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Invoice Number   26102518                      Partner 492754 CORPS CAPITAL ENERGY                                                   Operator   EOG RESOURCES INC
+
+                                   Operator
+          AFE                      336083              BEAR DEN 62-2016H -- ERP (9/2026), BAKKEN
+   Cost Center                     125244-000 02       BEAR DEN 62-2016H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                             Amounts
+                                OP Account                    Minor Account Description                                                      Partner    Activity   Gross   Invoiced
+                                                                                                                                             Percent     Month
+
+
+
+
+www.energylink.com                                                          Generated on Monday, November 9, 2026 6:14 PM                                                              Page 12 of 15
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                         Statement
+ Partner                                                Operator                                                                                    Invoice
+
+ 492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                          Invoice Number                             26102518
+ CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                           Op Accounting Month                     October 2026
+ INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                    Invoiced                                       0.65
+ SUITE 1000                                             DALLAS, TX 75284-0319
+ 1776 S JACKSON STREET                                  (713) 651-6552
+ DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                            Operator
+           AFE              364097          BEAR DEN 62-2016H FAC, BAKKEN
+    Cost Center             125244-000 02   BEAR DEN 62-2016H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                               Amounts
+                         OP Account                Minor Account Description                                                         Partner       Activity     Gross        Invoiced
+                                                                                                                                     Percent        Month
+Capital
+OIL & GAS FACILITIES
+                         09.235416                 FAC-FACILITY OVERHEAD                                                          1.23326800                         53.01      0.65
+
+                                                                                                                           Total OIL & GAS FACILITIES                53.01      0.65
+
+                                                                                                                                               Total Capital         53.01      0.65
+
+                                                                                                                                          Total Statement            53.01      0.65
+
+
+
+
+www.energylink.com                                                 Generated on Monday, November 9, 2026 6:14 PM                                                                             Page 13 of 15
+                                                              © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+                                                                                                                                                                                        Statement
+ Partner                                                Operator                                                                                Invoice
+
+ 492754                                                 PAYABLE WITHIN 15 DAYS OF RECEIPT.                                                      Invoice Number                                26102518
+ CORPS CAPITAL ENERGY                                   EOG RESOURCES INC                                                                       Op Accounting Month                        October 2026
+ INVESTMENTS FUND I LP                                  P.O. BOX 840319
+                                                                                                                                                Invoiced                                      1,766.44
+ SUITE 1000                                             DALLAS, TX 75284-0319
+ 1776 S JACKSON STREET                                  (713) 651-6552
+ DENVER, CO 80210-0000                                  jibinquiry@eogresources.com
+
+
+
+
+                            Operator
+           AFE
+   Cost Center              125244-000 02   BEAR DEN 62-2016H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                              Amounts
+                         OP Account                Minor Account Description                                                          Partner   Activity    Gross           Invoiced
+                                                                                                                                      Percent    Month
+Expense
+OPERATING EXPENSES
+                         20.810001                 CONTRACT PUM/SPV/LABOR/GAUGING                                                  1.23326800                    1,934.54     23.86
+                         20.810002                 ADMINISTRATIVE OVERHEAD                                                         1.23326800                    1,994.00     24.59
+                         20.810004                 OPERATING SUPPLIES                                                              1.23326800                     553.90       6.83
+                         20.810006                 LEASE UPKEEP                                                                    1.23326800                      18.68       0.23
+                         20.810007                 SALARIES & WAGES                                                                1.23326800                    8,501.33    104.84
+                         20.810008                 VEHICLE EXPENSE                                                                 1.23326800                     943.75      11.64
+                         20.810009                 TELEPHONE & TELECOMMUNICATIONS                                                  1.23326800                     211.31       2.61
+                         20.810010                 WELL SERVICE & REPAIR                                                           1.23326800                      67.12       0.83
+                         20.810011                 MAINT & REPAIRS-SURFACE EQUIP                                                   1.23326800                    5,154.07     63.56
+                         20.810018                 SALT WATER DISPOSAL & HAULING                                                   1.23326800                49,068.52       605.15
+                         20.810019                 COMPRESSION EXPENSE                                                             1.23326800                62,314.86       768.51
+                         20.810033                 EQUIPMENT RENTAL                                                                1.23326800                        3.50      0.04
+                         20.810076                 MEAS./AUTOMATION EQUIP REPAIR                                                   1.23326800                      47.32       0.58
+                         20.810077                 FRESH WATER EXPENSE                                                             1.23326800                        1.45      0.02
+                         20.810087                 ESP - LOE                                                                       1.23326800                    2,881.30     35.53
+                         20.810097                 CONTRACT LABOR MSMT/AUTOMATION                                                  1.23326800                      25.42       0.31
+                         20.810160                 M&A SALARIES & WAGES                                                            1.23326800                    2,048.65     25.27
+                         20.810165                 TECHNICAL SYST/APPLIC                                                           1.23326800                     245.00       3.02
+                         20.810175                 SOLID WASTE DISPOSAL                                                            1.23326800                    1,504.36     18.55
+                         20.810177                 SPILL & REMEDIATION                                                             1.23326800                        7.97      0.10
+                         20.810181                 SAFETY EQUIPMENT & TRAINING                                                     1.23326800                     112.09       1.38
+                         20.810183                 SAFETY CONSULTING FEES                                                          1.23326800                     485.40       5.99
+                         20.810902                 COMPANY LABOR - HS&E                                                            1.23326800                     166.10       2.05
+                         20.810903                 COMPANY LABOR - MAINTENANCE                                                     1.23326800                    2,222.07     27.41
+                         20.810905                 CONTRACT LABOR - MAINTENANCE                                                    1.23326800                     152.65       1.88
+                         20.810908                 MAINT & RPRS SURF-FACILITIES                                                    1.23326800                     650.67       8.02
+
+
+www.energylink.com                                                 Generated on Monday, November 9, 2026 6:14 PM                                                                            Page 14 of 15
+                                                               © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Invoice Number   26102518                      Partner 492754 CORPS CAPITAL ENERGY                                                   Operator     EOG RESOURCES INC
+
+                                   Operator
+          AFE
+   Cost Center                     125244-000 02       BEAR DEN 62-2016H, NORTH DAKOTA MC KENZIE
+                                                                                                                                                                                        Amounts
+                                OP Account                    Minor Account Description                                                         Partner     Activity   Gross          Invoiced
+                                                                                                                                                Percent      Month
+                                20.810910                     LEASE UPKEEP - CONSTRUCTION                                                    1.23326800                 1,241.99        15.32
+                                20.810924                     VRU - COMPANY LABOR                                                            1.23326800                    77.39         0.96
+                                20.810929                     ENG & TESTING - TREATING                                                       1.23326800                   596.22         7.35
+                                20.810941                     COMPRESSION - COMPANY LABOR                                                    1.23326800                        1.04      0.01
+
+                                                                                                                                    Total OPERATING EXPENSES           143,232.67     1,766.44
+
+                                                                                                                                                      Total Expense    143,232.67     1,766.44
+
+                                                                                                                                                     Total Statement   143,232.67     1,766.44
+
+
+
+
+www.energylink.com                                                          Generated on Monday, November 9, 2026 6:14 PM                                                                         Page 15 of 15
+                                                                         © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+

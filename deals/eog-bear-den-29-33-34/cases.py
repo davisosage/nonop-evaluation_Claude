@@ -25,13 +25,15 @@ def case(name, fo=1.0, fg=1.0, **over):
                 max_prem=lo, max_prem_usd=lo * net)
 WD = dict(oil_diff=-3.5, oil_gath=1.5, gas_diff=-1.0, shrink=0.40, ngl_yield=110, ngl_pct=0.35, gp=1.9, tax1=0.096, tax2=0.096,
           loe_fixed=12000, loe_mcf=0.25, loe_bbl=4.0, wor=2.4, swd=2.6)
-C = [case("Base: 5 mi curves, haircuts 29 10% / 33 10% / 34 7.5%, EOG terms"),
+C = [case("Base: 5 mi curves, haircuts 29 10% / 33 10% / 34 7.5%, EOG statements + JIBs, lift capex 5.2%"),
      case("No child haircut", haircut=0.0),
      case(f"Bear Den-matched, days-adjusted (oil {bo_a:.0%}, gas {bg_a:.0%}), no haircut", bo_a, bg_a, haircut=0.0),
      case(f"Bear Den-matched, as reported (oil {bo:.0%}, gas {bg:.0%}), no haircut", bo, bg, haircut=0.0),
      case("Base curves, Williston default price / cost terms", **WD),
      case("Base, $65 / $3.00 flat", deck="$65/$3.00"),
-     case("Base, $75 / $3.50 flat", deck="$75/$3.50")]
+     case("Base, $75 / $3.50 flat", deck="$75/$3.50"),
+     case("Base, no post-completion lift capex", overrun=0.0),
+     case("Base, WI pays 100% of deducts (C58 = 0)", roy_deducts=0)]
 # LOE share, first 36 producing months, base
 p = dict(M["glob"]); rev = loe = ded = tax = 0.0
 for w in M["wells"]:
@@ -42,7 +44,7 @@ for w in M["wells"]:
         oil, gas = oc[D - 1] * k, gc[D - 1] * k; wti, hh = M["strip"][0][m], M["strip"][1][m]
         r8 = oil * (wti + p["oil_diff"]) + gas * (1 - p["shrink"]) * (hh + p["gas_diff"]) + gas / 1000 * p["ngl_yield"] * wti * p["ngl_pct"]
         nri = w["wi"] * w["lease_nri"]
-        rev += nri * r8; tax += nri * r8 * p["tax1"]; ded += w["wi"] * (gas * p["gp"] + oil * p["oil_gath"])
+        rev += nri * r8; tax += nri * r8 * p["tax1"]; ded += w["wi"] * (w["lease_nri"] if p["roy_deducts"] == 1 else 1.0) * (gas * p["gp"] + oil * p["oil_gath"])
         loe += w["wi"] * (p["loe_fixed"] + gas * p["loe_mcf"] + oil * p["loe_bbl"] + oil * p["wor"] * p["swd"])
 L = dict(net_revenue=rev, loe=loe, deducts=ded, tax=tax, loe_pct=loe / rev, loe_ded_pct=(loe + ded) / rev, all_pct=(loe + ded + tax) / rev)
 json.dump(dict(cases=C, loe36=L, bear_den=dict(oil=bo, gas=bg, oil_adj=bo_a, gas_adj=bg_a)), open(os.path.join(H, "cases.json"), "w"), indent=1)

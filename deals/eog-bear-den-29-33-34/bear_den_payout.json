@@ -1,0 +1,68 @@
+[
+ {
+  "well": "Bear Den 60-2019H",
+  "months": 13,
+  "cum_oil": 127218.0,
+  "avg_wti": 80.36556221458288,
+  "cash_actual": 6228401.9130046135,
+  "cash_on_strip": 5352601.574163929,
+  "capex_assumed": 9685749.317668803,
+  "pct_paid_actual": 0.6430480191803771,
+  "pct_paid_strip": 0.5526264823310758
+ },
+ {
+  "well": "Bear Den 61-2008H",
+  "months": 13,
+  "cum_oil": 329031.0,
+  "avg_wti": 80.36556221458288,
+  "cash_actual": 17545905.777314074,
+  "cash_on_strip": 14557059.19221341,
+  "capex_assumed": 13964439.752548566,
+  "pct_paid_actual": 1.256470441222812,
+  "pct_paid_strip": 1.0424377526178012
+ },
+ {
+  "well": "Bear Den 62-2016H",
+  "months": 13,
+  "cum_oil": 245403.0,
+  "avg_wti": 80.36556221458288,
+  "cash_actual": 13183836.96525525,
+  "cash_on_strip": 10713270.596119758,
+  "capex_assumed": 10369489.6505996,
+  "pct_paid_actual": 1.271406540677044,
+  "pct_paid_strip": 1.0331531210410416
+ },
+ {
+  "well": "Model Bear Den 29-3130H",
+  "months": 13,
+  "cum_oil": 256582.8084057712,
+  "avg_wti": 71.0953846153846,
+  "cash_actual": 11222976.274238318,
+  "cash_on_strip": 10950871.424469493,
+  "capex_assumed": 10172421.36712,
+  "pct_paid_actual": 1.1032748122796008,
+  "pct_paid_strip": 1.0765255418798962
+ },
+ {
+  "well": "Model Bear Den 33-3130H",
+  "months": 13,
+  "cum_oil": 229222.19971188865,
+  "avg_wti": 71.0953846153846,
+  "cash_actual": 9981754.090994535,
+  "cash_on_strip": 9842458.781434076,
+  "capex_assumed": 9666737.92776,
+  "pct_paid_actual": 1.032587638724528,
+  "pct_paid_strip": 1.018177885341182
+ },
+ {
+  "well": "Model Bear Den 34-3130H",
+  "months": 13,
+  "cum_oil": 261520.83108211446,
+  "avg_wti": 71.0953846153846,
+  "cash_actual": 11439131.207302343,
+  "cash_on_strip": 11168820.5316903,
+  "capex_assumed": 10172421.36712,
+  "pct_paid_actual": 1.1245239254713426,
+  "pct_paid_strip": 1.0979510313828456
+ }
+]
