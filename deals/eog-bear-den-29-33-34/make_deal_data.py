@@ -32,6 +32,9 @@ def series(a):
         if mo > 12: y, mo = y + 1, 1
     return first, o, g, d
 
+# Davis, Dec 18 2026: Bear Den 60-2019H out of the fit set (operational issues: 8 of its first 13 months under 20 producing
+# days, shut-ins; not representative)
+DROP = {"3305310456": "Bear Den 60-2019H: operational issues (8 of 13 months under 20 producing days); excluded by Davis 12/18/26"}
 ZMAP = {"MIDDLE BAKKEN": "Middle Bakken", "1ST THREE FORKS": "Three Forks"}
 fit = {"Middle Bakken": [], "Three Forks": []}; excluded = []; young = []
 for r in rd(os.path.join(R, "offsets_5mi.txt")):
@@ -49,6 +52,8 @@ for r in rd(os.path.join(R, "offsets_5mi.txt")):
         why = "under 12 months of production (2026 completions; in the Bear Den / EOG check)"; young.append(a)
     elif a not in prod:
         why = "no production"
+    elif a in DROP:
+        why = DROP[a]
     else:
         fit[ZMAP[iv]].append(a); continue
     excluded.append((a, n, why))
@@ -56,17 +61,17 @@ WELLS, DAYS, last = {}, {}, []
 for z, apis in fit.items():
     for a in apis + ([x for x in young if hdr[x]["ENVInterval"] in ZMAP and ZMAP[hdr[x]["ENVInterval"]] == z] if False else []):
         pass
-allw = sum(fit.values(), []) + young
+allw = sum(fit.values(), []) + young + list(DROP)
 L = ["# Enverus monthly production (gross 8/8) and ProducingDays, pulled 2026-12-18 via the Enverus connector (make_deal_data.py).",
      "# Bear Den 29-3130H (Middle Bakken), 33-3130H (Three Forks), 34-3130H (Middle Bakken): EOG Resources, DSU Sec 30 E/2 & Sec 31 E/2",
      f"# T150N-R94W, McKenzie Co ND (permits 33-053-10761 / 10762 / 10763). DSU centroid (lateral midpoints of the 3 wells): {cen[0]}, {cen[1]}.",
      "# Offsets: horizontal Middle Bakken / 1st Three Forks, lateral midpoint within 5 mi, first production 2019-01 to 2025-10 (12+ months",
      "# by Oct 2026), lateral >= 5,000 ft. The 2025 EOG Bear Den 60-2019H / 61-2008H / 62-2016H (first prod Oct 2025, ~1,650-1,710 lb/ft,",
-     "# 1.1-2.4 mi north) are in the Middle Bakken fit set; the 2026 EOG Mandaree 0706 wells (7 months) are in the EOG check only.",
+     "# 1.1-2.4 mi north): 61 and 62 are in the Middle Bakken fit set, 60 is out (operational issues, Davis 12/18/26); the 2026 EOG Mandaree 0706 wells (7 months) are in the EOG check only.",
      "# api: (well, lateral_ft, first_month, oil_bbl[], gas_mcf[], zone, distance_mi, operator)", "WELLS = {"]
 for a in allw:
     r = hdr[a]; first, o, g, d = series(a); DAYS[a] = d
-    if a not in young: last.append(max(prod[a]))
+    if a not in young and a not in DROP: last.append(max(prod[a]))
     L.append(f'"{a}": ({r["WellName"]!r}, {float(r["LateralLength_FT"])}, "{first}", {o}, {g}, {ZMAP[r["ENVInterval"]]!r}, '
              f'{float(r["DistanceMi"])}, {r["ENVOperator"]!r}),')
 L += ["}", f'LAST_MONTH = "{min(last)}"', ""]

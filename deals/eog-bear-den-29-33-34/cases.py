@@ -7,7 +7,7 @@ import engine as E
 M = E.load_model(os.path.join(H, "Bear Den 29-33-34 Williston Non-Op Model.xlsx"))
 o, g, Z = M["oil"], M["gas"], M["zones"]
 chk = json.load(open(os.path.join(H, "eog_check.json")))
-bd = [r for r in chk if r["well"].startswith("Bear Den")]
+bd = [r for r in chk if r["well"].startswith("Bear Den") and "60-2019H" not in r["well"]]   # 60 out (Davis 12/18/26)
 bo = sum(r["oil"] for r in bd) / sum(r["tc_oil"] for r in bd); bg = sum(r["gas"] for r in bd) / sum(r["tc_gas"] for r in bd)
 bo_a = np.mean([r["oil_adj_vs_tc"] for r in bd]); bg_a = np.mean([r["gas_adj_vs_tc"] for r in bd])
 def zs(fo, fg):

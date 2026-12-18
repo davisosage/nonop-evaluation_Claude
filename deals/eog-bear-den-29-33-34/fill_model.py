@@ -39,7 +39,7 @@ PARENT = {
 }
 SPUD = {"29": "permitted", "33": "drilling (Enverus spud 12/6/2026)", "34": "permitted"}
 NETCAPEX = sum(AFE[k][3] for k in AFE) * WI
-DECK = "NYMEX settlement strip, Dec 17, 2026 (CME Group, read 2026-12-18; latest settlement), held flat at the 2030 average after 2030"
+DECK = "NYMEX strip Dec 17, 2026 (CME Group, read 2026-12-18) with WTI held at $70 once it reaches $70 (Feb-28 on; Davis 12/18/26); HH on the strip, flat at the 2030 average after 2030"
 TIMING = "Timing (Davis): closing and drilling Jan-27, frac Apr-27 (completion and facility capex), first production Jul-27."
 f = sys.argv[1]
 wb = openpyxl.load_workbook(f)
@@ -113,19 +113,19 @@ S["B2"] = TITLE + ": Buy or Pass"
 S["B3"] = (f"Buy Lime Rock Resources IV-A's {WI:.4%} WI ({LNRI:.2%} lease NRI, {NRI:.4%} NRI) in EOG's Bear Den 29-3130H (Middle "
            f"Bakken), 33-3130H (Three Forks) and 34-3130H (Middle Bakken), 2-mile laterals from one pad in Sec 31 T150N-R94W, and pay "
            f"its share of EOG's AFEs, ${sum(AFE[k][3] for k in AFE):,.2f} gross for the three, ${NETCAPEX:,.0f} net. No price asked, so "
-           f"Summary C7 is the premium (% of net capex) that gives a 20% IRR on the strip = the max premium. {TIMING}")
+           f"Summary C7 is the premium (% of net capex) that gives a 20% IRR on the deck (strip, WTI held at $70) = the max premium. {TIMING}")
 S["D6"] = '=IF(C6="Strip","' + DECK + '","Flat "&C6&" (oil / gas)")'
 S["F14"] = "Mid-month from Jan 2027"
 S["B78"] = "Confirm with Lime Rock and EOG"
 notes = [
-    "- Price: none asked; C7 is solved to a 20% IRR on the Dec 17, 2026 strip = the max premium",
+    "- Price: none asked; C7 is solved to a 20% IRR on the deck (Dec 17, 2026 strip, WTI held at $70 from Feb-28) = the max premium",
     "- Interest: 4.799602% WI / 3.713515% NRI (77.37% lease NRI); the 30-day ND election (letter 11/24/26, FedEx 12/3/26) "
     "and any capex already billed (33-3130H spudded 12/6/26) need to move with the assignment",
     "- AFEs 335321-335323 (12/2/26): $9,669,602 (29, 34), $9,188,914 (33), incl. $2,239,750 facility per well; plus "
     f"{LIFT:.1%} for post-completion lift (gas-lift conversions / ESP replacement on the Bear Den 60-62 JIBs, Inputs C59)",
     "- Timing (Davis): close / drill Jan-27, frac Apr-27, first production Jul-27; EOG's letter had spuds Dec 1-20, 2026",
-    "- Newer Bear Den wells (EOG 60/61/62, Oct 2025, 1.1-2.4 mi N) run 77% of the MB curve at 13 months (84% producing-days "
-    "adjusted); Vitesse's 2025 Bear Chase North MB / TF in the W/2 of the same sections run 42% / 31%. Bear Den-matched case on Summary",
+    "- Newer Bear Den wells (EOG 61/62, Oct 2025, 1.1-2.4 mi N; 60 excluded for operational issues, Davis 12/18) run 90% of the MB "
+    "curve at 13 months; Vitesse's 2025 Bear Chase North MB / TF in the W/2 of the same sections run 42% / 31%",
     "- 33-3130H: Enverus permit interval reads 2nd Three Forks (formation First Bench); modeled on 1st Three Forks offsets",
     "- Pricing, deducts and LOE: EOG statements (royalty bears its NRI share of deducts) and JIBs Aug-Nov 2026 (~$60,800/well/month "
     "incl. SWD and compression), not the Williston defaults",
@@ -139,7 +139,7 @@ ops = sorted({dd.WELLS[a][7].title() for a in dd.FIT_SET})
 T["B3"] = (f"5-mile radius comp standard. Enverus Developer API (Enverus connector): Middle Bakken horizontals whose lateral midpoint "
            f"is inside 5 mi of the Bear Den 3130 DSU centroid ({dd.MAP['centroid'][0]:.4f}, {dd.MAP['centroid'][1]:.4f}), first production "
            f"2019-01..2025-10 (12+ months by Oct 2026), lateral >= 5,000 ft: {len(dd.FIT_SET)} wells ({', '.join(ops)}), incl. EOG's "
-           "Bear Den 60/61/62 (Oct 2025). Offsets normalized to 10,000 ft on the lateral rule; partial first months scaled on "
+           "Bear Den 61/62 (Oct 2025; the 60 is excluded for operational issues, Davis 12/18/26). Offsets normalized to 10,000 ft on the lateral rule; partial first months scaled on "
            "ProducingDays. Three Forks curve on 'Zone Curves'. Enverus EUR fields are blank on this subscription, so the guardrail is off.")
 wb.save(f)
 print("filled", f, f"net capex ${NETCAPEX:,.2f}", "lease NRI", LNRI)
