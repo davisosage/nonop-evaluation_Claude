@@ -1,0 +1,238 @@
+CONFIDENTIAL - ENVERUS PROPRIETARY | NOT FOR DISTRIBUTION
+Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 1591310 | Generated: Monday, July 13, 2026 7:19 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: This Statement is produced by Enverus through its proprietary data collection, normalization, and standardization process. Operator-reported production and financial data is
+received by Enverus in a wide variety of proprietary formats and transformed through Enverus' proprietary methodology into the structured, standardized presentation shown herein. This transformation process,
+and the resulting selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this document, constitute original copyrightable expression owned
+exclusively by Enverus under U.S. and Canadian copyright law, and constitute proprietary trade secret and confidential information of Enverus protected under applicable U.S. and Canadian law. Enverus Data, as
+defined in the Enverus Main Subscription Agreement , expressly includes this PDF. Available at • Main Subscription Agreement | Enverus
+
+Subscriber Obligations: This document is Enverus Confidential Information and Enverus Data as defined in the Main Subscription Agreement between Enverus and the Subscriber named herein . Access and
+use are governed exclusively by that Agreement . Authorized users may retain unmodified PDF copies solely for their own Internal Use as defined in and subject to the Main Subscription Agreement . Authorized
+users are expressly prohibited by their agreement with Enverus from:
+  • Sharing this document with any third party for any purpose;
+  • Using this document or its contents to create any commercial product or software;
+  • Uploading this document to any platform not under the Subscriber's exclusive control; or
+  • Permitting any automated access to, extraction, scraping, parsing, or computational processing of this document or its contents.
+
+Enforcement Notice: Any unauthorized reproduction, distribution, automated processing, or use of this document or its contents to develop competing products or services may constitute violations of applicable
+law in the United States and Canada, including without limitation:
+  • Copyright infringement under 17 U.S.C. § 501 (United States), subject to statutory damages up to $150,000 per work for willful infringement and attorneys' fees,
+  • and under the Copyright Act (R.S.C. 1985, c. C-42) (Canada), subject to statutory damages and all other remedies available thereunder;
+  • Misappropriation of trade secrets under the Defend Trade Secrets Act , 18 U.S.C. § 1836 (United States), and misappropriation of confidential information and
+  • breach of confidence under applicable Canadian provincial law;
+  • Unauthorized use of a computer system under the Computer Fraud and Abuse Act , 18 U.S.C. § 1030 (United States), and under Section 342.1 of the
+  • Criminal Code (R.S.C. 1985, c. C-46) (Canada), and all available civil remedies in both jurisdictions;
+  • Tortious interference with Enverus' contractual relationships under applicable U.S. and Canadian law; and
+  • Violations of applicable privacy legislation , including the Personal Information Protection and Electronic Documents Act (S.C. 2000, c. 5) (Canada), Alberta's Personal
+  • Information Protection Act (S.A. 2003, c. P-6.5), and other applicable U.S. and Canadian federal and provincial privacy statutes.
+
+Enverus actively monitors for unauthorized use and will pursue all available civil, criminal, and equitable remedies in all applicable jurisdictions, including injunctive relief, actual damages, statutory damages,
+disgorgement of profits, and attorneys' fees and costs of litigation.
+
+Document Authentication: This document contains embedded identification data linking it to the Subscriber account and user from which it was generated. Enverus reserves the right to use this identification
+data in connection with any investigation or prosecution of unauthorized use.
+
+
+
+
+CONFIDENTIAL - For Authorized Internal Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                       Generated on Monday, July 13, 2026 7:19 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited.                                                                                                              1591310
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs | www.energylink.com
+                                                                                                                                                                 EnergyLink Revenue Statement
+ Owner                                                                                Operator                                                                         Check
+
+ 492754                                                                               EOG RESOURCES INC.                                                               Check Number                                          0006799548
+ CORPS CAPITAL ENERGY                                                                 P. O. BOX 4362                                                                   Check Amount                                            50,725.34
+ INVESTMENTS FUND I LP                                                                HOUSTON, TX 77210-4362
+                                                                                                                                                                       Check Date                                           July 13, 2026
+ SUITE 1000                                                                           (713)651-6552 or (877)363-EOGR(3647)
+ 1776 S JACKSON STREET                                                                Royalty_Interest@eogresources.com
+ DENVER, CO 80210
+
+
+
+     CONFIDENTIAL - ENVERUS PROPRIETARY | NOT FOR DISTRIBUTION
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 1591310 | Generated: Monday, July 13, 2026 7:19 PM
+
+
+                                                                                                                                      Property Values                                                 Owner Share
+                                                                                              Production                                                                           Owner     Distribution
+                                     Type                                                                            BTU        Volume              Price         Value                                          Volume             Value
+                                                                                                   Date                                                                           Interest       Interest
+
+
+ Property:          125242-000                                          BEAR DEN 60-2019H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                     WORKING INTEREST                                              May 26                       7,196.53            110.07   792,084.42        0.01220154    0.01220154                         9,664.65
+                                            DECK 12
+                                        North Dakota Extraction Tax                                May 26                                                    (37,042.00)       0.01220154    0.01220154                          (451.97)
+                                       TRANSPORTATION                                              May 26                                                    (40,593.47)       0.01220154    0.01220154                          (495.30)
+                                        GATHERING                                                  May 26                                                     (1,352.95)       0.01220154    0.01220154                           (16.51)
+                                        GATHERING                                                  May 26                                                          0.00        0.01220154    0.01220154                             (2.40)
+                                        PRODUCTION TAX                                             May 26                                                    (37,042.00)       0.01220154    0.01220154                          (451.97)
+                                                                                                                                                                                       Total CRUDE OIL                           8,246.50
+ NATURAL GAS LIQUIDS
+                                     WORKING INTEREST                                              May 26                       2,976.28            30.00     89,275.69        0.01220154    0.01220154                         1,089.30
+                                            DECK 16
+                                        SEVERANCE TAX                                              May 26                                                       (807.50)       0.01220154    0.01220154                             (9.86)
+                                        PROCESSING                                                 May 26                                                    (30,067.01)       0.01220154    0.01220154                          (366.87)
+                                        PROCESSING                                                 May 26                                                     (4,161.55)       0.01220154    0.01220154                           (50.77)
+                                        PROCESSING                                                 May 26                                                          0.00        0.01220154    0.01220154                             (6.88)
+                                                                                                                                                                           Total NATURAL GAS LIQUIDS                              654.92
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                                        May 26                     12,085.20               1.19    14,415.05        0.01220154    0.01220154                           175.88
+                                            DECK 16
+                                        GATHERING                                                  May 26                                                       (947.16)       0.01220154    0.01220154                            (11.56)
+                                        GATHERING                                                  May 26                                                          0.00        0.01220154    0.01220154                             (1.66)
+                                        SEVERANCE TAX                                              May 26                                                       (130.38)       0.01220154    0.01220154                             (1.59)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                     (7,063.38)       0.01220154    0.01220154                           (86.18)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                     (7,221.29)       0.01220154    0.01220154                            (88.11)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                          0.00        0.01220154    0.01220154                            (11.96)
+                                        EOG GATHERING                                              May 26                                                    (12,491.51)       0.01220154    0.01220154                          (152.41)
+
+CONFIDENTIAL - For Authorized Internal Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                Generated on Monday, July 13, 2026 7:19 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited.                                                                                          Document Id: 1591310
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs | www.energylink.com                                                                                                                                Page 1 of 4
+     Check Number       0006799548                              Owner     492754 CORPS CAPITAL ENERGY                                                        Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | NOT FOR DISTRIBUTION
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 1591310 | Generated: Monday, July 13, 2026 7:19 PM
+
+                                                                                                                                      Property Values                                                     Owner Share
+                                                                                              Production                                                                               Owner     Distribution
+                                     Type                                                                            BTU        Volume              Price               Value                                        Volume             Value
+                                                                                                   Date                                                                               Interest       Interest
+                                        EOG GATHERING                                              May 26                                                                0.00      0.01220154    0.01220154                            (20.65)
+                                        EXCESS GATHERING                                           May 26                                                          (18,786.19)     0.01220154    0.01220154                          (229.22)
+                                                                                                                                                                           Total RESIDUE GAS FROM AN OIL                              (427.46)
+                                                                                                                                                                                                    WELL
+                                                                                                                                                                                            Total Property                           8,473.96
+
+
+ Property:          125243-000                                          BEAR DEN 61-2008H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                     WORKING INTEREST                                              May 26                     27,391.22             110.07       3,014,808.33      0.01220154    0.01220154                        36,785.30
+                                            DECK 12
+                                        North Dakota Extraction Tax                                May 26                                                        (140,988.18)      0.01220154    0.01220154                         (1,720.27)
+                                       TRANSPORTATION                                              May 26                                                        (154,505.65)      0.01220154    0.01220154                         (1,885.21)
+                                        GATHERING                                                  May 26                                                           (5,149.55)     0.01220154    0.01220154                            (62.83)
+                                        GATHERING                                                  May 26                                                                0.00      0.01220154    0.01220154                             (8.98)
+                                        PRODUCTION TAX                                             May 26                                                        (140,988.18)      0.01220154    0.01220154                         (1,720.27)
+                                                                                                                                                                                           Total CRUDE OIL                          31,387.74
+ NATURAL GAS LIQUIDS
+                                     WORKING INTEREST                                              May 26                       6,687.52            30.00         200,596.67       0.01220154    0.01220154                         2,447.59
+                                            DECK 16
+                                        SEVERANCE TAX                                              May 26                                                           (1,814.40)     0.01220154    0.01220154                            (22.14)
+                                        PROCESSING                                                 May 26                                                          (67,558.62)     0.01220154    0.01220154                          (824.32)
+                                        PROCESSING                                                 May 26                                                           (9,350.74)     0.01220154    0.01220154                           (114.09)
+                                        PROCESSING                                                 May 26                                                                0.00      0.01220154    0.01220154                            (15.47)
+                                                                                                                                                                                 Total NATURAL GAS LIQUIDS                           1,471.57
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                                        May 26                     27,154.66               1.19         32,389.69       0.01220154    0.01220154                           395.20
+                                            DECK 16
+                                        GATHERING                                                  May 26                                                           (3,694.07)     0.01220154    0.01220154                            (45.08)
+                                        GATHERING                                                  May 26                                                                0.00      0.01220154    0.01220154                             (6.44)
+                                        SEVERANCE TAX                                              May 26                                                             (292.96)     0.01220154    0.01220154                             (3.57)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                          (15,870.95)     0.01220154    0.01220154                          (193.65)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                          (16,225.78)     0.01220154    0.01220154                          (197.98)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                                0.00      0.01220154    0.01220154                            (26.86)
+                                        EOG GATHERING                                              May 26                                                          (48,718.85)     0.01220154    0.01220154                          (594.44)
+                                        EOG GATHERING                                              May 26                                                                0.00      0.01220154    0.01220154                            (80.65)
+                                        EXCESS GATHERING                                           May 26                                                          (42,211.34)     0.01220154    0.01220154                          (515.04)
+                                                                                                                                                                           Total RESIDUE GAS FROM AN OIL                            (1,268.51)
+                                                                                                                                                                                                    WELL
+                                                                                                                                                                                            Total Property                          31,590.80
+
+
+ Property:          125244-000                                          BEAR DEN 62-2016H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                     WORKING INTEREST                                              May 26                     10,991.28             110.07       1,209,752.71      0.01007213    0.01007213                        12,184.79
+
+CONFIDENTIAL - For Authorized Internal Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                    Generated on Monday, July 13, 2026 7:19 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited.                                                                                              Document Id: 1591310
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs | www.energylink.com                                                                                                                                    Page 2 of 4
+     Check Number       0006799548                              Owner     492754 CORPS CAPITAL ENERGY                                                       Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | NOT FOR DISTRIBUTION
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 1591310 | Generated: Monday, July 13, 2026 7:19 PM
+
+                                                                                                                                      Property Values                                                    Owner Share
+                                                                                              Production                                                                             Owner      Distribution
+                                     Type                                                                            BTU        Volume              Price             Value                                         Volume             Value
+                                                                                                   Date                                                                             Interest        Interest
+                                            DECK 12
+                                        North Dakota Extraction Tax                                May 26                                                        (56,574.36)     0.01007213     0.01007213                          (569.83)
+                                       TRANSPORTATION                                              May 26                                                        (61,998.51)     0.01007213     0.01007213                          (624.45)
+                                        GATHERING                                                  May 26                                                         (2,066.36)     0.01007213     0.01007213                           (20.81)
+                                        GATHERING                                                  May 26                                                              0.00      0.01007213     0.01007213                             (2.95)
+                                        PRODUCTION TAX                                             May 26                                                        (56,574.36)     0.01007213     0.01007213                          (569.83)
+                                                                                                                                                                                         Total CRUDE OIL                           10,396.92
+ NATURAL GAS LIQUIDS
+                                     WORKING INTEREST                                              May 26                       4,167.62            30.00        125,010.67      0.01007213     0.01007213                         1,259.13
+                                            DECK 16
+                                        SEVERANCE TAX                                              May 26                                                         (1,120.69)     0.01007213     0.01007213                            (11.29)
+                                        PROCESSING                                                 May 26                                                        (42,102.13)     0.01007213     0.01007213                          (424.06)
+                                        PROCESSING                                                 May 26                                                         (5,827.33)     0.01007213     0.01007213                           (58.69)
+                                        PROCESSING                                                 May 26                                                              0.00      0.01007213     0.01007213                             (7.84)
+                                                                                                                                                                               Total NATURAL GAS LIQUIDS                             757.25
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                                        May 26                     16,922.62              1.19         20,185.06      0.01007213     0.01007213                           203.30
+                                            DECK 16
+                                        GATHERING                                                  May 26                                                         (1,326.28)     0.01007213     0.01007213                           (13.36)
+                                        GATHERING                                                  May 26                                                              0.00      0.01007213     0.01007213                             (1.88)
+                                        SEVERANCE TAX                                              May 26                                                           (180.95)     0.01007213     0.01007213                             (1.82)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                         (9,890.68)     0.01007213     0.01007213                           (99.62)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                        (10,113.43)     0.01007213     0.01007213                          (101.86)
+                                        FIELD GATHERING EXPENSE                                    May 26                                                              0.00      0.01007213     0.01007213                           (13.65)
+                                        EOG GATHERING                                              May 26                                                        (17,491.57)     0.01007213     0.01007213                          (176.18)
+                                        EOG GATHERING                                              May 26                                                              0.00      0.01007213     0.01007213                           (23.58)
+                                        EXCESS GATHERING                                           May 26                                                        (26,304.24)     0.01007213     0.01007213                          (264.94)
+                                                                                                                                                                         Total RESIDUE GAS FROM AN OIL                               (493.59)
+                                                                                                                                                                                                  WELL
+                                                                                                                                                                                          Total Property                           10,660.58
+
+
+
+                                                             Owner Gross Value               Owner Deductions                      Owner Taxes          Non Revenue Deductions                 Owner Net Value
+                                     Check Total                       64,205.14                       (7,945.39)                      (5,534.41)                                                   50,725.34
+
+
+
+
+CONFIDENTIAL - For Authorized Internal Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                   Generated on Monday, July 13, 2026 7:19 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited.                                                                                             Document Id: 1591310
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs | www.energylink.com                                                                                                                                   Page 3 of 4
+     Check Number       0006799548                              Owner     492754 CORPS CAPITAL ENERGY                                               Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | NOT FOR DISTRIBUTION
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 1591310 | Generated: Monday, July 13, 2026 7:19 PM
+
+
+
+
+                                                                                                                      Glossary
+                                Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                Production Date - Month when the product type is produced or delivered
+                                Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                Price - Product price as reported by the operator
+                                Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Internal Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                         Generated on Monday, July 13, 2026 7:19 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited.                                                                                   Document Id: 1591310
+Represented Unit of Measure: Gas = MCFs, Plant Products = GALs, Oil = BBLs | www.energylink.com                                                                                                                         Page 4 of 4
+

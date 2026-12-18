@@ -1,0 +1,41 @@
+{
+ "evaluated": "2026-12-18",
+ "deal": "Bear Den 60/61/62 (CCEI)",
+ "type": "PDP (Working interest)",
+ "basin": "Williston (ND)",
+ "operator": "EOG RESOURCES",
+ "effective": "2026-11",
+ "model": "Bear Den 60-61-62 Williston PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "3305310456",
+   "name": "BEAR DEN 60-2019H",
+   "zone": "MIDDLE BAKKEN"
+  },
+  {
+   "api": "3305310455",
+   "name": "BEAR DEN 61-2008H",
+   "zone": "MIDDLE BAKKEN"
+  },
+  {
+   "api": "3305310454",
+   "name": "BEAR DEN 62-2016H",
+   "zone": "MIDDLE BAKKEN"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 365409.0,
+ "irr": 0.20000124855199908,
+ "moic": 1.271386964354149,
+ "pv10": 401815.39200708224,
+ "npv10": 36406.392007082235,
+ "max_for_20pct_irr": 365409.4056662884,
+ "max_price_target_irr": 365409.4056662884,
+ "net_oil_bbl": 13843.358528144576,
+ "net_gas_mcf": 60446.26916686078,
+ "closing": null,
+ "decision": "Owned (PDP valuation)",
+ "price_paid": 205882.35,
+ "closed": "2025-07",
+ "notes": "Corps Capital Energy Investments Fund I LP owns WI 1.497908% / NRI 1.220154% (60-2019H, 61-2008H) and WI 1.233268% / NRI 1.007213% (62-2016H); acquired Jul 2025 for $205,882.35. Forward forecast from Nov 2026, strip Dec 17, 2026. Live case is offset-matched (declines re-fit to the 47-offset anchored P50) because the wells were choke-held flat for the first year; the fitted-decline upside is PV10 $1,039,291 (downside.json). Realized terms from EOG statements (eog_terms.py), LOE from JIBs. To date through Dec 2026 checks / Nov 2026 JIBs: revenue $467,067.76, JIBs $330,608.27 (incl. Osage Fund II items), net of acquisition ($69,422.86)."
+}

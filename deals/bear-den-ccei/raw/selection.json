@@ -1,0 +1,698 @@
+{
+"offsets": [
+"3305309136",
+"3305310192",
+"3305310191",
+"3305310193",
+"3305310194",
+"3305310195",
+"3305308677",
+"3305308679",
+"3305308974",
+"3305308492",
+"3305308490",
+"3305308484",
+"3305308482",
+"3305307031",
+"3305307029",
+"3305308917",
+"3305307032",
+"3305308782",
+"3305308786",
+"3305308784",
+"3305307795",
+"3305308230",
+"3305308232",
+"3305308268",
+"3305309328",
+"3305309330",
+"3305309332",
+"3305308760",
+"3305309489",
+"3305308856",
+"3305309491",
+"3305309493",
+"3305309494",
+"3305308957",
+"3305309306",
+"3305309496",
+"3305308748",
+"3305308749",
+"3305308818",
+"3305310214",
+"3305308819",
+"3305310215",
+"3305310217",
+"3305309218",
+"3305308671",
+"3305309216",
+"3305309214"
+],
+"excluded": [
+[
+"3305309277",
+"PRONGHORN 22-15HUL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305309135",
+"PRONGHORN 22-15HX",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307863",
+"TIPI V 24-25-19-30BH",
+"first prod before 2019"
+],
+[
+"3305306685",
+"TIPI V 1-24-25TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307865",
+"BEAR DEN 150-94-32D-29H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307848",
+"MANDAREE 150-94-32C-29H TF",
+"first prod before 2019"
+],
+[
+"3305307864",
+"MHA 150-94-32D-29H TF",
+"first prod before 2019"
+],
+[
+"3305306686",
+"TIPI V 2-24-25BH",
+"first prod before 2019"
+],
+[
+"3305307923",
+"FT. BERTHOLD 150-94-32C-29H",
+"first prod before 2019"
+],
+[
+"3305310190",
+"FEARLESS 150-94-06A-18H-LL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305306683",
+"TIPI V 2-24-25TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305306684",
+"TIPI V 3-24-25BH",
+"first prod before 2019"
+],
+[
+"3305307499",
+"TIPI V 13-12-7-18LL",
+"first prod before 2019"
+],
+[
+"3305307498",
+"TIPI V 4-13-12TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307497",
+"TIPI V 1-13-12BH",
+"first prod before 2019"
+],
+[
+"3305307496",
+"TIPI V 1-13-12TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307987",
+"WHOOPING 150-94-33C-28H-TF2",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307986",
+"CRANE 150-94-33C-28H",
+"first prod before 2019"
+],
+[
+"3305309670",
+"BEAR CHASE NORTH 2TFH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308267",
+"TIPI V 3-24-25TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305309669",
+"BEAR CHASE NORTH 3MBH",
+"younger than / same age as subject wells"
+],
+[
+"3305309004",
+"PHEASANT 33-28HTL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308266",
+"TIPI V 4-24-25BH",
+"first prod before 2019"
+],
+[
+"3305308678",
+"BEAR CHASE 1TFH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308493",
+"SWEET GRASS WOMAN 22-15HY",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308975",
+"PHEASANT 33-28HZ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308491",
+"SWEET GRASS WOMAN 22-15HZ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308549",
+"YOUNG BIRD 34-27HQL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308483",
+"YOUNG BIRD 34-27HW",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308440",
+"LEAD WOMAN 23-14HUL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308441",
+"LEAD WOMAN 23-14HA",
+"first prod before 2019"
+],
+[
+"3305308068",
+"BLOOMSBURY 150-94-05BH",
+"first prod before 2019"
+],
+[
+"3305308066",
+"SPEEDY 150-94-05BH TF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308067",
+"ARTSY 150-94-05BH TF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308065",
+"BERKELEY 150-94-05BH",
+"first prod before 2019"
+],
+[
+"3305308442",
+"LEAD WOMAN 23-14HQ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307030",
+"FB JAMES 150-94-3B-10-12T",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305306492",
+"GOOD VOICE 34-27HF",
+"first prod before 2019"
+],
+[
+"3305307028",
+"FB JAMES 150-94-3A-10-10T",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305306491",
+"GOOD VOICE 34-27HU",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308916",
+"FB JAMES 150-94-3A-10-8T2",
+"not Middle Bakken (2ND THREE FORKS)"
+],
+[
+"3305310176",
+"VALIANT 150-94-06B-LL",
+"lateral under 5,000 ft"
+],
+[
+"3305308915",
+"FB JAMES 150-94-3A-10-7T",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308787",
+"BIRD BEAR 35-26HW",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308785",
+"BIRD BEAR 35-26HS",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308783",
+"BIRD BEAR 35-26HU",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308229",
+"VEGAS 1-1-36TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307139",
+"FOREMAN 12-11-1-2BH",
+"first prod before 2019"
+],
+[
+"3305307069",
+"FOREMAN 12-11-1-2T2H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307140",
+"FOREMAN 6-2-1BH",
+"first prod before 2019"
+],
+[
+"3305308231",
+"VEGAS 2-1-36TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308247",
+"FBIR PACKINEAU 14X-4E HBK",
+"first prod before 2019"
+],
+[
+"3305307070",
+"FOREMAN 3-2-1TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308248",
+"FBIR PACKINEAU 14X-4A HTF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308249",
+"FBIR PACKINEAU 14X-4B HBK",
+"first prod before 2019"
+],
+[
+"3305307071",
+"FOREMAN 5-2-1BH",
+"first prod before 2019"
+],
+[
+"3305308269",
+"VEGAS 3-1-36TH",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308250",
+"FBIR PACKINEAU 14X-4F HTF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307566",
+"RUBY PARSHALL 31-30HY",
+"first prod before 2019"
+],
+[
+"3305307072",
+"FOREMAN 1-2-1T3H",
+"not Middle Bakken (3RD THREE FORKS)"
+],
+[
+"3305307073",
+"FOREMAN 4-2-1BHR",
+"first prod before 2019"
+],
+[
+"3305307074",
+"FOREMAN 2-2-1THR",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307075",
+"FOREMAN 3-2-1BHR",
+"first prod before 2019"
+],
+[
+"3305307621",
+"GRIZZLY 24-13HW",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307617",
+"GRIZZLY 24-13HA",
+"first prod before 2019"
+],
+[
+"3305307618",
+"GRIZZLY 24-13HG",
+"first prod before 2019"
+],
+[
+"3305307702",
+"WASP 150-94-11C-12H",
+"first prod before 2019"
+],
+[
+"3305308425",
+"BENSON 3HC",
+"first prod before 2019"
+],
+[
+"3305307701",
+"LADYBUG 150-94-11C-12H-TF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305310639",
+"MANDAREE 139-0706H",
+"younger than / same age as subject wells"
+],
+[
+"3305308424",
+"BENSON 3HZ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305310638",
+"MANDAREE 35-0706H",
+"younger than / same age as subject wells"
+],
+[
+"3305307700",
+"BEETLE 150-94-11C-12H",
+"first prod before 2019"
+],
+[
+"3305310710",
+"MANDAREE 34-0706HX",
+"younger than / same age as subject wells"
+],
+[
+"3305310636",
+"MANDAREE 138-0706H",
+"younger than / same age as subject wells"
+],
+[
+"3305308411",
+"GRIZZLY 25-36HIL",
+"first prod before 2019"
+],
+[
+"3305309329",
+"CROSBY CHASE 2-1HZ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308410",
+"GRIZZLY 25-36HW",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305309331",
+"CROSBY CHASE 2-1HY",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308759",
+"DELORES SAND 29-32HZ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308758",
+"DELORES SAND 29-32HY",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308757",
+"DELORES SAND 29-32HIL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308408",
+"GRIZZLY 25-36HX",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305305806",
+"LUCY EVANS 29-32HW",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307189",
+"LUCY EVANS 29-32HUL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307188",
+"LUCY EVANS 29-32HF",
+"first prod before 2019"
+],
+[
+"3305308407",
+"GRIZZLY 25-36HF",
+"first prod before 2019"
+],
+[
+"3305309304",
+"PATRICIA KELLY 2-1HS",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307568",
+"RUBY PARSHALL 31-30HZ",
+"first prod before 2019"
+],
+[
+"3305308406",
+"GRIZZLY 25-36HY",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307567",
+"RUBY PARSHALL 31-30HC",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305309490",
+"SABLE 151-94-33C-28H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308855",
+"RUBY 31-30HS2",
+"not Middle Bakken (2ND THREE FORKS)"
+],
+[
+"3305309492",
+"BEAVER 151-94-33C-28H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305309305",
+"PATRICIA KELLY 2-1HX",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305309495",
+"WEASEL 151-94-33D-28H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305306475",
+"ARCTIC 150-94-36BH",
+"first prod before 2019"
+],
+[
+"3305309345",
+"PATRICIA KELLY 2-1HUL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3302503332",
+"MANDAREE SOUTH 24-13HI",
+"first prod before 2019"
+],
+[
+"3302503333",
+"MANDAREE SOUTH 19-18HQL",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308817",
+"FB LEVIATHAN 151-94-27A-34-12T",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3302503334",
+"MANDAREE SOUTH 19-18HA",
+"first prod before 2019"
+],
+[
+"3305307913",
+"ND LEVANG 8-16-21BHD",
+"first prod before 2019"
+],
+[
+"3305308750",
+"FB LEVIATHAN 151-94-27A-34-16B",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3302503258",
+"MANDAREE SOUTH 25-36HC",
+"first prod before 2019"
+],
+[
+"3305307912",
+"ND LEVANG 4-16-21T2HD",
+"not Middle Bakken (2ND THREE FORKS)"
+],
+[
+"3305308751",
+"FB LEVIATHAN 151-94-27A-34-19T2",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3302503259",
+"MANDAREE SOUTH 25-36HT",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307911",
+"ND LEVANG 7-16-21BHD",
+"first prod before 2019"
+],
+[
+"3305310216",
+"MANDAREE 0916-04H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305309219",
+"FIDDLE 149-94-02C-01H-TF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3302503260",
+"MANDAREE SOUTH 25-36HD",
+"first prod before 2019"
+],
+[
+"3305310453",
+"MANDAREE 49-2008H",
+"younger than / same age as subject wells"
+],
+[
+"3305309217",
+"CELLO 149-94-02C-01H-TF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307183",
+"FORT BERTHOLD 151-94-27A-34-16H",
+"first prod before 2019"
+],
+[
+"3302503261",
+"MANDAREE SOUTH 25-36HZ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308672",
+"BB-OLSON- 150-95-09H-11",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307184",
+"FORT BERTHOLD 151-94-26B-35-15H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3302503335",
+"MANDAREE SOUTH 30-31HEL",
+"first prod before 2019"
+],
+[
+"3305307466",
+"FORT BERTHOLD 151-94-26B-35-13H",
+"first prod before 2019"
+],
+[
+"3305310451",
+"MANDAREE 50-2008H",
+"younger than / same age as subject wells"
+],
+[
+"3305309215",
+"HARP 149-94-02C-01H-TF",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308673",
+"BB-OLSON- 150-95-09H-10",
+"lateral under 5,000 ft"
+],
+[
+"3305307185",
+"FORT BERTHOLD 151-94-26B-35-12H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307186",
+"FORT BERTHOLD 151-94-26B-35-11H",
+"first prod before 2019"
+],
+[
+"3302503336",
+"MANDAREE SOUTH 30-31HQ",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308674",
+"BB-OLSON- 150-95-09H-9",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305307187",
+"FORT BERTHOLD 151-94-26B-35-10H",
+"not Middle Bakken (1ST THREE FORKS)"
+],
+[
+"3305308675",
+"BB-OLSON- 150-95-09H-8",
+"lateral under 5,000 ft"
+]
+]
+}

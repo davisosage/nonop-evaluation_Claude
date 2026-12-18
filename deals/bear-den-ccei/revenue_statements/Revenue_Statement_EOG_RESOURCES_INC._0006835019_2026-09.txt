@@ -1,0 +1,467 @@
+                                                                                                                                                                 EnergyLink Revenue Statement
+ Owner                                                                               Operator                                                                          Check
+
+ 492754                                                                              EOG RESOURCES INC.                                                                Check Number                                         0006835019
+ CORPS CAPITAL ENERGY                                                                P. O. BOX 4362                                                                    Check Amount                                            43,140.47
+ INVESTMENTS FUND I LP                                                               HOUSTON, TX 77210-4362
+                                                                                                                                                                       Check Date                                    September 11, 2026
+ SUITE 1000                                                                          (713)651-6552 or (877)363-EOGR(3647)
+ 1776 S JACKSON STREET                                                               Royalty_Interest@eogresources.com
+ DENVER, CO 80210
+
+
+
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+
+                                                                                                                                     Property Values                                                  Owner Share
+                                                                                              Production                                                                           Owner     Distribution
+                                     Type                                                                           BTU        Volume            Price            Value                                          Volume            Value
+                                                                                                   Date                                                                           Interest       Interest
+
+
+ Property:          125242-000                                          BEAR DEN 60-2019H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                     WORKING INTEREST                                             Nov 25                    (23,337.49)           60.49   (1,411,671.47)       0.01220154    0.01220154                       (17,224.57)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Nov 25                                                     59,142.49         0.01220154    0.01220154                          721.63
+                                     WORKING INTEREST                                             Nov 25                     23,264.43            60.49    1,407,252.11        0.01220154    0.01220154                       17,170.65
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Nov 25                                                     (58,957.34)       0.01220154    0.01220154                          (719.37)
+                                       TRANSPORTATION                                             Nov 25                                                    190,081.52         0.01220154    0.01220154                         2,319.29
+                                       TRANSPORTATION                                             Nov 25                                                   (189,486.46)        0.01220154    0.01220154                        (2,312.03)
+                                       PRODUCTION TAX                                             Nov 25                                                     59,142.49         0.01220154    0.01220154                          721.63
+                                       PRODUCTION TAX                                             Nov 25                                                     (58,957.34)       0.01220154    0.01220154                          (719.37)
+                                     WORKING INTEREST                                             Dec 25                    (20,244.16)           59.07   (1,195,730.22)       0.01220154    0.01220154                       (14,589.75)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Dec 25                                                     48,345.93         0.01220154    0.01220154                          589.90
+                                     WORKING INTEREST                                             Dec 25                     19,994.39            59.07   1,180,977.44         0.01220154    0.01220154                       14,409.74
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Dec 25                                                     (47,749.44)       0.01220154    0.01220154                          (582.62)
+                                       TRANSPORTATION                                             Dec 25                                                    198,850.29         0.01220154    0.01220154                         2,426.28
+                                       TRANSPORTATION                                             Dec 25                                                   (196,396.90)        0.01220154    0.01220154                        (2,396.35)
+                                       PRODUCTION TAX                                             Dec 25                                                     48,345.93         0.01220154    0.01220154                          589.90
+                                       PRODUCTION TAX                                             Dec 25                                                     (47,749.44)       0.01220154    0.01220154                          (582.62)
+                                     WORKING INTEREST                                              Jan 26                     (7,495.50)          61.49    (460,928.58)        0.01220154    0.01220154                        (5,624.04)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Jan 26                                                    18,487.63         0.01220154    0.01220154                          225.58
+                                     WORKING INTEREST                                              Jan 26                      7,463.49           61.49     458,960.15         0.01220154    0.01220154                         5,600.02
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Jan 26                                                    (18,408.68)       0.01220154    0.01220154                          (224.61)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                   Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                    Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                     Page 1 of 8
+     Check Number       0006835019                              Owner    492754 CORPS CAPITAL ENERGY                                                      Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+                                                                                                                                     Property Values                                                Owner Share
+                                                                                              Production                                                                         Owner     Distribution
+                                     Type                                                                           BTU        Volume            Price              Value                                       Volume            Value
+                                                                                                   Date                                                                         Interest       Interest
+                                       TRANSPORTATION                                              Jan 26                                                       79,183.21    0.01220154     0.01220154                          966.15
+                                       TRANSPORTATION                                              Jan 26                                                      (78,845.05)   0.01220154     0.01220154                         (962.03)
+                                       PRODUCTION TAX                                              Jan 26                                                       18,487.63    0.01220154     0.01220154                          225.58
+                                       PRODUCTION TAX                                              Jan 26                                                      (18,408.68)   0.01220154     0.01220154                         (224.61)
+                                     WORKING INTEREST                                             Feb 26                        (117.09)          64.33         (7,532.36)   0.01220154     0.01220154                           (91.90)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Feb 26                                                          325.52     0.01220154     0.01220154                             3.97
+                                     WORKING INTEREST                                             Feb 26                         118.13           64.33          7,599.26    0.01220154     0.01220154                           92.72
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Feb 26                                                          (328.41)   0.01220154     0.01220154                            (4.00)
+                                       TRANSPORTATION                                             Feb 26                                                          844.03     0.01220154     0.01220154                           10.30
+                                       TRANSPORTATION                                             Feb 26                                                          (851.53)   0.01220154     0.01220154                           (10.39)
+                                       GATHERING                                                  Feb 26                                                            22.01    0.01220154     0.01220154                             0.27
+                                       GATHERING                                                  Feb 26                                                             0.00    0.01220154     0.01220154                             0.03
+                                       GATHERING                                                  Feb 26                                                           (22.21)   0.01220154     0.01220154                            (0.27)
+                                       GATHERING                                                  Feb 26                                                             0.00    0.01220154     0.01220154                            (0.01)
+                                       PRODUCTION TAX                                             Feb 26                                                          325.52     0.01220154     0.01220154                             3.97
+                                       PRODUCTION TAX                                             Feb 26                                                          (328.41)   0.01220154     0.01220154                            (4.00)
+                                     WORKING INTEREST                                              Apr 26                       (311.80)         101.62        (31,683.86)   0.01220154     0.01220154                         (386.59)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Apr 26                                                        1,423.99    0.01220154     0.01220154                           17.38
+                                     WORKING INTEREST                                              Apr 26                        306.35          101.62         31,130.05    0.01220154     0.01220154                          379.83
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Apr 26                                                       (1,399.10)   0.01220154     0.01220154                           (17.07)
+                                       TRANSPORTATION                                              Apr 26                                                        2,714.62    0.01220154     0.01220154                           33.12
+                                       TRANSPORTATION                                              Apr 26                                                       (2,667.18)   0.01220154     0.01220154                           (32.55)
+                                       GATHERING                                                   Apr 26                                                           58.62    0.01220154     0.01220154                             0.71
+                                       GATHERING                                                   Apr 26                                                            0.00    0.01220154     0.01220154                             0.10
+                                       GATHERING                                                   Apr 26                                                          (57.59)   0.01220154     0.01220154                            (0.70)
+                                       GATHERING                                                   Apr 26                                                            0.00    0.01220154     0.01220154                            (0.08)
+                                       PRODUCTION TAX                                              Apr 26                                                        1,423.99    0.01220154     0.01220154                           17.38
+                                       PRODUCTION TAX                                              Apr 26                                                       (1,399.10)   0.01220154     0.01220154                           (17.07)
+                                     WORKING INTEREST                                               Jul 26                     4,966.60           83.87        416,540.80    0.01220154     0.01220154                         5,082.44
+                                            DECK 12
+                                       North Dakota Extraction Tax                                  Jul 26                                                     (18,202.64)   0.01220154     0.01220154                         (222.10)
+                                       TRANSPORTATION                                               Jul 26                                                     (44,541.46)   0.01220154     0.01220154                         (543.47)
+                                       GATHERING                                                    Jul 26                                                        (933.72)   0.01220154     0.01220154                           (11.39)
+                                       GATHERING                                                    Jul 26                                                           0.00    0.01220154     0.01220154                            (1.61)
+                                       PRODUCTION TAX                                               Jul 26                                                     (18,202.64)   0.01220154     0.01220154                         (222.10)
+                                                                                                                                                                                     Total CRUDE OIL                           3,881.30
+ NATURAL GAS LIQUIDS
+                                     WORKING INTEREST                                               Jul 26                     1,184.95           24.29         28,776.57    0.01220154     0.01220154                          351.12
+                                            DECK 16
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                  Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                   Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                    Page 2 of 8
+     Check Number       0006835019                              Owner    492754 CORPS CAPITAL ENERGY                                                      Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+                                                                                                                                     Property Values                                                   Owner Share
+                                                                                              Production                                                                            Owner     Distribution
+                                     Type                                                                           BTU        Volume            Price               Value                                        Volume            Value
+                                                                                                   Date                                                                            Interest       Interest
+                                       SEVERANCE TAX                                                Jul 26                                                         (385.77)     0.01220154    0.01220154                            (4.70)
+                                       PROCESSING                                                   Jul 26                                                      (13,447.70)     0.01220154    0.01220154                          (164.09)
+                                       PROCESSING                                                   Jul 26                                                       (2,622.01)     0.01220154    0.01220154                           (31.99)
+                                       PROCESSING                                                   Jul 26                                                            0.00      0.01220154    0.01220154                            (4.32)
+                                                                                                                                                                              Total NATURAL GAS LIQUIDS                            146.02
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                                        Jun 26                          0.00                               0.00      0.00902660    0.00902660                             0.00
+                                            DECK L2
+                                       DISALLOWED FUEL ROYALTY                                     Jun 26                                                            (0.83)     0.00902660    0.00902660                            (0.01)
+                                       DISALLOWED FUEL ROYALTY                                     Jun 26                                                           (10.65)     0.00902660    0.00902660                            (0.09)
+                                     WORKING INTEREST                                               Jul 26                     5,823.72            1.75         10,159.65       0.01220154    0.01220154                          123.96
+                                            DECK 16
+                                       GATHERING                                                    Jul 26                                                         (585.85)     0.01220154    0.01220154                            (7.15)
+                                       GATHERING                                                    Jul 26                                                            0.00      0.01220154    0.01220154                            (0.98)
+                                       SEVERANCE TAX                                                Jul 26                                                         (136.20)     0.01220154    0.01220154                            (1.66)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                       (4,978.23)     0.01220154    0.01220154                           (60.74)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                       (5,045.23)     0.01220154    0.01220154                           (61.56)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                            0.00      0.01220154    0.01220154                            (8.35)
+                                       EOG GATHERING                                                Jul 26                                                       (7,726.45)     0.01220154    0.01220154                           (94.28)
+                                       EOG GATHERING                                                Jul 26                                                            0.00      0.01220154    0.01220154                           (12.80)
+                                       EXCESS GATHERING                                             Jul 26                                                       (4,767.73)     0.01220154    0.01220154                           (58.18)
+                                                                                                                                                                        Total RESIDUE GAS FROM AN OIL                             (181.84)
+                                                                                                                                                                                                 WELL
+                                                                                                                                                                                         Total Property                          3,845.48
+
+
+ Property:          125243-000                                          BEAR DEN 61-2008H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                     WORKING INTEREST                                             Nov 25                    (33,265.95)           60.49      (2,012,238.35)     0.01220154    0.01220154                       (24,552.41)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Nov 25                                                        84,303.45       0.01220154    0.01220154                         1,028.63
+                                     WORKING INTEREST                                             Nov 25                     33,161.05            60.49       2,005,893.01      0.01220154    0.01220154                       24,474.98
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Nov 25                                                        (84,037.61)     0.01220154    0.01220154                        (1,025.38)
+                                       TRANSPORTATION                                             Nov 25                                                       270,947.84       0.01220154    0.01220154                         3,305.99
+                                       TRANSPORTATION                                             Nov 25                                                      (270,093.44)      0.01220154    0.01220154                        (3,295.56)
+                                       PRODUCTION TAX                                             Nov 25                                                        84,303.45       0.01220154    0.01220154                         1,028.63
+                                       PRODUCTION TAX                                             Nov 25                                                        (84,037.61)     0.01220154    0.01220154                        (1,025.38)
+                                     WORKING INTEREST                                             Dec 25                    (28,741.91)           59.07      (1,697,653.56)     0.01220154    0.01220154                       (20,713.99)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Dec 25                                                        68,639.76       0.01220154    0.01220154                          837.51
+                                     WORKING INTEREST                                             Dec 25                     28,387.31            59.07       1,676,708.96      0.01220154    0.01220154                       20,458.43
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Dec 25                                                        (67,792.93)     0.01220154    0.01220154                          (827.18)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                    Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                     Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                      Page 3 of 8
+     Check Number       0006835019                              Owner    492754 CORPS CAPITAL ENERGY                                                      Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+                                                                                                                                     Property Values                                                 Owner Share
+                                                                                              Production                                                                          Owner     Distribution
+                                     Type                                                                           BTU        Volume            Price               Value                                      Volume            Value
+                                                                                                   Date                                                                          Interest       Interest
+                                       TRANSPORTATION                                             Dec 25                                                       282,320.29     0.01220154    0.01220154                         3,444.75
+                                       TRANSPORTATION                                             Dec 25                                                      (278,837.19)    0.01220154    0.01220154                        (3,402.24)
+                                       PRODUCTION TAX                                             Dec 25                                                        68,639.76     0.01220154    0.01220154                          837.51
+                                       PRODUCTION TAX                                             Dec 25                                                        (67,792.93)   0.01220154    0.01220154                          (827.18)
+                                     WORKING INTEREST                                              Jan 26                   (18,207.47)           61.49      (1,119,650.89)   0.01220154    0.01220154                       (13,661.46)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Jan 26                                                       44,908.67     0.01220154    0.01220154                          547.96
+                                     WORKING INTEREST                                              Jan 26                    18,127.77            61.49       1,114,749.81    0.01220154    0.01220154                       13,601.67
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Jan 26                                                       (44,712.09)   0.01220154    0.01220154                          (545.56)
+                                       TRANSPORTATION                                              Jan 26                                                      192,345.53     0.01220154    0.01220154                         2,346.91
+                                       TRANSPORTATION                                              Jan 26                                                     (191,503.58)    0.01220154    0.01220154                        (2,336.64)
+                                       PRODUCTION TAX                                              Jan 26                                                       44,908.67     0.01220154    0.01220154                          547.96
+                                       PRODUCTION TAX                                              Jan 26                                                       (44,712.09)   0.01220154    0.01220154                          (545.56)
+                                     WORKING INTEREST                                             Feb 26                    (29,921.66)           64.33      (1,924,850.21)   0.01220154    0.01220154                       (23,486.14)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Feb 26                                                        83,184.10     0.01220154    0.01220154                         1,014.97
+                                     WORKING INTEREST                                             Feb 26                     29,826.82            64.33       1,918,749.19    0.01220154    0.01220154                        23,411.70
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Feb 26                                                        (82,920.44)   0.01220154    0.01220154                        (1,011.76)
+                                       TRANSPORTATION                                             Feb 26                                                       215,687.29     0.01220154    0.01220154                         2,631.72
+                                       TRANSPORTATION                                             Feb 26                                                      (215,003.65)    0.01220154    0.01220154                        (2,623.38)
+                                       GATHERING                                                  Feb 26                                                          5,625.27    0.01220154    0.01220154                            68.63
+                                       GATHERING                                                  Feb 26                                                              0.00    0.01220154    0.01220154                             9.83
+                                       GATHERING                                                  Feb 26                                                         (5,607.44)   0.01220154    0.01220154                           (68.41)
+                                       GATHERING                                                  Feb 26                                                              0.00    0.01220154    0.01220154                            (9.78)
+                                       PRODUCTION TAX                                             Feb 26                                                        83,184.10     0.01220154    0.01220154                         1,014.97
+                                       PRODUCTION TAX                                             Feb 26                                                        (82,920.44)   0.01220154    0.01220154                        (1,011.76)
+                                     WORKING INTEREST                                             Mar 26                    (31,630.03)           90.98      (2,877,768.45)   0.01220154    0.01220154                       (35,113.21)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Mar 26                                                       130,238.96     0.01220154    0.01220154                         1,589.11
+                                     WORKING INTEREST                                             Mar 26                     31,545.85            90.98       2,870,109.57    0.01220154    0.01220154                       35,019.75
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Mar 26                                                      (129,892.34)    0.01220154    0.01220154                        (1,584.89)
+                                       TRANSPORTATION                                             Mar 26                                                       221,432.35     0.01220154    0.01220154                         2,701.81
+                                       TRANSPORTATION                                             Mar 26                                                      (220,843.03)    0.01220154    0.01220154                        (2,694.63)
+                                       GATHERING                                                  Mar 26                                                          5,946.45    0.01220154    0.01220154                            72.55
+                                       GATHERING                                                  Mar 26                                                              0.00    0.01220154    0.01220154                            10.38
+                                       GATHERING                                                  Mar 26                                                         (5,930.62)   0.01220154    0.01220154                           (72.36)
+                                       GATHERING                                                  Mar 26                                                              0.00    0.01220154    0.01220154                           (10.34)
+                                       PRODUCTION TAX                                             Mar 26                                                       130,238.96     0.01220154    0.01220154                         1,589.11
+                                       PRODUCTION TAX                                             Mar 26                                                      (129,892.34)    0.01220154    0.01220154                        (1,584.89)
+                                     WORKING INTEREST                                              Apr 26                   (28,339.55)          101.62      (2,879,750.58)   0.01220154    0.01220154                       (35,137.39)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                  Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                   Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                    Page 4 of 8
+     Check Number       0006835019                              Owner    492754 CORPS CAPITAL ENERGY                                                      Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+                                                                                                                                     Property Values                                                   Owner Share
+                                                                                              Production                                                                            Owner     Distribution
+                                     Type                                                                           BTU        Volume            Price               Value                                        Volume            Value
+                                                                                                   Date                                                                            Interest       Interest
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Apr 26                                                      129,426.24       0.01220154    0.01220154                         1,579.20
+                                     WORKING INTEREST                                              Apr 26                    27,848.13           101.62       2,829,814.46      0.01220154    0.01220154                       34,528.10
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Apr 26                                                     (127,181.94)      0.01220154    0.01220154                        (1,551.82)
+                                       TRANSPORTATION                                              Apr 26                                                      246,732.62       0.01220154    0.01220154                         3,010.52
+                                       TRANSPORTATION                                              Apr 26                                                     (242,454.17)      0.01220154    0.01220154                        (2,958.32)
+                                       GATHERING                                                   Apr 26                                                         5,327.84      0.01220154    0.01220154                           65.00
+                                       GATHERING                                                   Apr 26                                                             0.00      0.01220154    0.01220154                             9.32
+                                       GATHERING                                                   Apr 26                                                        (5,235.45)     0.01220154    0.01220154                           (63.88)
+                                       GATHERING                                                   Apr 26                                                             0.00      0.01220154    0.01220154                            (9.13)
+                                       PRODUCTION TAX                                              Apr 26                                                      129,426.24       0.01220154    0.01220154                         1,579.20
+                                       PRODUCTION TAX                                              Apr 26                                                     (127,181.94)      0.01220154    0.01220154                        (1,551.82)
+                                     WORKING INTEREST                                               Jul 26                   29,892.27            83.87       2,507,016.86      0.01220154    0.01220154                       30,589.47
+                                            DECK 12
+                                       North Dakota Extraction Tax                                  Jul 26                                                    (109,555.47)      0.01220154    0.01220154                        (1,336.75)
+                                       TRANSPORTATION                                               Jul 26                                                    (268,079.86)      0.01220154    0.01220154                        (3,270.99)
+                                       GATHERING                                                    Jul 26                                                       (5,619.75)     0.01220154    0.01220154                           (68.57)
+                                       GATHERING                                                    Jul 26                                                            0.00      0.01220154    0.01220154                            (9.84)
+                                       PRODUCTION TAX                                               Jul 26                                                    (109,555.47)      0.01220154    0.01220154                        (1,336.75)
+                                                                                                                                                                                        Total CRUDE OIL                         23,630.92
+ NATURAL GAS LIQUIDS
+                                     WORKING INTEREST                                               Jul 26                     8,722.56           24.29        211,826.91       0.01220154    0.01220154                         2,584.62
+                                            DECK 16
+                                       SEVERANCE TAX                                                Jul 26                                                       (2,839.68)     0.01220154    0.01220154                           (34.65)
+                                       PROCESSING                                                   Jul 26                                                      (98,989.70)     0.01220154    0.01220154                        (1,207.82)
+                                       PROCESSING                                                   Jul 26                                                      (19,300.87)     0.01220154    0.01220154                         (235.50)
+                                       PROCESSING                                                   Jul 26                                                            0.00      0.01220154    0.01220154                           (31.95)
+                                                                                                                                                                              Total NATURAL GAS LIQUIDS                          1,074.70
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                                        Jun 26                          0.00                               0.00      0.00902660    0.00902660                             0.00
+                                            DECK L2
+                                       DISALLOWED FUEL ROYALTY                                     Jun 26                                                            (0.92)     0.00902660    0.00902660                            (0.01)
+                                       DISALLOWED FUEL ROYALTY                                     Jun 26                                                           (11.14)     0.00902660    0.00902660                            (0.10)
+                                     WORKING INTEREST                                               Jul 26                   42,868.91             1.75         74,786.12       0.01220154    0.01220154                          912.51
+                                            DECK 16
+                                       GATHERING                                                    Jul 26                                                       (4,339.95)     0.01220154    0.01220154                           (52.95)
+                                       GATHERING                                                    Jul 26                                                            0.00      0.01220154    0.01220154                            (7.56)
+                                       SEVERANCE TAX                                                Jul 26                                                       (1,002.56)     0.01220154    0.01220154                           (12.24)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                      (36,645.20)     0.01220154    0.01220154                         (447.13)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                      (37,138.36)     0.01220154    0.01220154                         (453.14)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                            0.00      0.01220154    0.01220154                           (61.49)
+                                       EOG GATHERING                                                Jul 26                                                      (57,237.08)     0.01220154    0.01220154                         (698.38)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                    Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                     Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                      Page 5 of 8
+     Check Number       0006835019                              Owner    492754 CORPS CAPITAL ENERGY                                                      Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+                                                                                                                                     Property Values                                                  Owner Share
+                                                                                              Production                                                                           Owner     Distribution
+                                     Type                                                                           BTU        Volume            Price               Value                                       Volume            Value
+                                                                                                   Date                                                                           Interest       Interest
+                                       EOG GATHERING                                                Jul 26                                                            0.00    0.01220154     0.01220154                           (94.73)
+                                       EXCESS GATHERING                                             Jul 26                                                      (35,095.70)   0.01220154     0.01220154                          (428.22)
+                                                                                                                                                                        Total RESIDUE GAS FROM AN OIL                          (1,343.44)
+                                                                                                                                                                                                 WELL
+                                                                                                                                                                                         Total Property                        23,362.18
+
+
+ Property:          125244-000                                          BEAR DEN 62-2016H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                     WORKING INTEREST                                             Nov 25                      (9,306.64)          60.49       (562,953.35)    0.01007213     0.01007213                        (5,670.14)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Nov 25                                                        23,585.13     0.01007213     0.01007213                          237.56
+                                     WORKING INTEREST                                             Nov 25                       9,316.13           60.49        563,527.39     0.01007213     0.01007213                         5,675.92
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Nov 25                                                        (23,609.18)   0.01007213     0.01007213                          (237.80)
+                                       TRANSPORTATION                                             Nov 25                                                        75,801.65     0.01007213     0.01007213                          763.48
+                                       TRANSPORTATION                                             Nov 25                                                        (75,878.95)   0.01007213     0.01007213                          (764.26)
+                                       PRODUCTION TAX                                             Nov 25                                                        23,585.13     0.01007213     0.01007213                          237.56
+                                       PRODUCTION TAX                                             Nov 25                                                        (23,609.18)   0.01007213     0.01007213                          (237.80)
+                                     WORKING INTEREST                                              Jan 26                   (34,072.81)           61.49      (2,095,274.74)   0.01007213     0.01007213                       (21,103.88)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Jan 26                                                       84,040.48     0.01007213     0.01007213                          846.47
+                                     WORKING INTEREST                                              Jan 26                    34,044.46            61.49       2,093,531.39    0.01007213     0.01007213                       21,086.32
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Jan 26                                                       (83,970.56)   0.01007213     0.01007213                          (845.77)
+                                       TRANSPORTATION                                              Jan 26                                                      359,948.57     0.01007213     0.01007213                         3,625.45
+                                       TRANSPORTATION                                              Jan 26                                                     (359,649.08)    0.01007213     0.01007213                        (3,622.43)
+                                       PRODUCTION TAX                                              Jan 26                                                       84,040.48     0.01007213     0.01007213                          846.47
+                                       PRODUCTION TAX                                              Jan 26                                                       (83,970.56)   0.01007213     0.01007213                          (845.77)
+                                     WORKING INTEREST                                             Mar 26                    (28,661.14)           90.98      (2,607,652.43)   0.01007213     0.01007213                       (26,264.61)
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Mar 26                                                       118,014.34     0.01007213     0.01007213                         1,188.66
+                                     WORKING INTEREST                                             Mar 26                     28,605.43            90.98       2,602,583.81    0.01007213     0.01007213                       26,213.56
+                                            DECK 12
+                                       North Dakota Extraction Tax                                Mar 26                                                       (117,784.95)   0.01007213     0.01007213                        (1,186.34)
+                                       TRANSPORTATION                                             Mar 26                                                       200,648.04     0.01007213     0.01007213                         2,020.96
+                                       TRANSPORTATION                                             Mar 26                                                      (200,258.03)    0.01007213     0.01007213                        (2,017.02)
+                                       GATHERING                                                  Mar 26                                                          5,388.29    0.01007213     0.01007213                            54.27
+                                       GATHERING                                                  Mar 26                                                              0.00    0.01007213     0.01007213                             7.70
+                                       GATHERING                                                  Mar 26                                                         (5,377.82)   0.01007213     0.01007213                           (54.17)
+                                       GATHERING                                                  Mar 26                                                              0.00    0.01007213     0.01007213                            (7.68)
+                                       PRODUCTION TAX                                             Mar 26                                                       118,014.34     0.01007213     0.01007213                         1,188.66
+                                       PRODUCTION TAX                                             Mar 26                                                       (117,784.95)   0.01007213     0.01007213                        (1,186.34)
+                                     WORKING INTEREST                                              Apr 26                   (22,577.81)          101.62      (2,294,265.84)   0.01007213     0.01007213                       (23,108.14)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                   Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                    Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                     Page 6 of 8
+     Check Number       0006835019                              Owner    492754 CORPS CAPITAL ENERGY                                                      Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+                                                                                                                                     Property Values                                                   Owner Share
+                                                                                              Production                                                                            Owner     Distribution
+                                     Type                                                                           BTU        Volume            Price               Value                                        Volume            Value
+                                                                                                   Date                                                                            Interest       Interest
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Apr 26                                                      103,112.47       0.01007213    0.01007213                         1,038.56
+                                     WORKING INTEREST                                              Apr 26                    22,242.24           101.62       2,260,166.57      0.01007213    0.01007213                       22,764.69
+                                            DECK 12
+                                       North Dakota Extraction Tax                                 Apr 26                                                     (101,579.93)      0.01007213    0.01007213                        (1,023.13)
+                                       TRANSPORTATION                                              Apr 26                                                      196,569.19       0.01007213    0.01007213                         1,979.87
+                                       TRANSPORTATION                                              Apr 26                                                     (193,647.61)      0.01007213    0.01007213                        (1,950.45)
+                                       GATHERING                                                   Apr 26                                                         4,244.63      0.01007213    0.01007213                           42.75
+                                       GATHERING                                                   Apr 26                                                             0.00      0.01007213    0.01007213                             6.10
+                                       GATHERING                                                   Apr 26                                                        (4,181.54)     0.01007213    0.01007213                           (42.12)
+                                       GATHERING                                                   Apr 26                                                             0.00      0.01007213    0.01007213                            (5.92)
+                                       PRODUCTION TAX                                              Apr 26                                                      103,112.47       0.01007213    0.01007213                         1,038.56
+                                       PRODUCTION TAX                                              Apr 26                                                     (101,579.93)      0.01007213    0.01007213                        (1,023.13)
+                                     WORKING INTEREST                                               Jul 26                   24,182.02            83.87       2,028,107.33      0.01007213    0.01007213                       20,427.36
+                                            DECK 12
+                                       North Dakota Extraction Tax                                  Jul 26                                                      (88,627.35)     0.01007213    0.01007213                         (892.67)
+                                       TRANSPORTATION                                               Jul 26                                                    (216,869.19)      0.01007213    0.01007213                        (2,184.34)
+                                       GATHERING                                                    Jul 26                                                       (4,546.22)     0.01007213    0.01007213                           (45.79)
+                                       GATHERING                                                    Jul 26                                                            0.00      0.01007213    0.01007213                            (6.54)
+                                       PRODUCTION TAX                                               Jul 26                                                      (88,627.35)     0.01007213    0.01007213                         (892.67)
+                                                                                                                                                                                        Total CRUDE OIL                         16,072.02
+ NATURAL GAS LIQUIDS
+                                     WORKING INTEREST                                               Jul 26                     8,088.24           24.29        196,422.65       0.01007213    0.01007213                         1,978.39
+                                            DECK 16
+                                       SEVERANCE TAX                                                Jul 26                                                       (2,609.83)     0.01007213    0.01007213                           (26.29)
+                                       PROCESSING                                                   Jul 26                                                      (91,791.07)     0.01007213    0.01007213                         (924.53)
+                                       PROCESSING                                                   Jul 26                                                      (17,897.29)     0.01007213    0.01007213                         (180.27)
+                                       PROCESSING                                                   Jul 26                                                            0.00      0.01007213    0.01007213                           (24.14)
+                                                                                                                                                                              Total NATURAL GAS LIQUIDS                           823.16
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                                        Jun 26                          0.00                               0.00      0.00766214    0.00766214                             0.00
+                                            DECK L2
+                                       DISALLOWED FUEL ROYALTY                                     Jun 26                                                            (9.98)     0.00766214    0.00766214                            (0.08)
+                                       DISALLOWED FUEL ROYALTY                                     Jun 26                                                          (125.54)     0.00766214    0.00766214                            (0.96)
+                                     WORKING INTEREST                                               Jul 26                   39,751.44             1.75         69,347.60       0.01007213    0.01007213                          698.48
+                                            DECK 16
+                                       GATHERING                                                    Jul 26                                                       (3,621.50)     0.01007213    0.01007213                           (36.47)
+                                       GATHERING                                                    Jul 26                                                            0.00      0.01007213    0.01007213                            (5.17)
+                                       SEVERANCE TAX                                                Jul 26                                                         (921.41)     0.01007213    0.01007213                            (9.29)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                      (33,980.33)     0.01007213    0.01007213                         (342.26)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                      (34,445.87)     0.01007213    0.01007213                         (346.94)
+                                       FIELD GATHERING EXPENSE                                      Jul 26                                                            0.00      0.01007213    0.01007213                           (46.47)
+                                       EOG GATHERING                                                Jul 26                                                      (47,761.85)     0.01007213    0.01007213                         (481.06)
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                    Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                     Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                      Page 7 of 8
+     Check Number       0006835019                              Owner    492754 CORPS CAPITAL ENERGY                                                       Operator EOG RESOURCES INC.
+     CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+     Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+                                                                                                                                     Property Values                                                      Owner Share
+                                                                                              Production                                                                              Owner      Distribution
+                                     Type                                                                           BTU         Volume             Price              Value                                         Volume            Value
+                                                                                                   Date                                                                              Interest        Interest
+                                       EOG GATHERING                                                Jul 26                                                             0.00       0.01007213     0.01007213                          (64.45)
+                                       EXCESS GATHERING                                             Jul 26                                                       (32,535.26)      0.01007213     0.01007213                        (327.70)
+                                                                                                                                                                         Total RESIDUE GAS FROM AN OIL                              (962.37)
+                                                                                                                                                                                                  WELL
+                                                                                                                                                                                          Total Property                          15,932.81
+
+
+
+                                                            Owner Gross Value                Owner Deductions                     Owner Taxes            Non Revenue Deductions                 Owner Net Value
+                                     Check Total                      60,908.21                      (12,935.45)                      (4,832.29)                                                     43,140.47
+
+
+
+
+                                                                                                                     Glossary
+                                Property - Identifies the well, unit, cost center, or lease associated with the payment detail
+                                Production Date - Month when the product type is produced or delivered
+                                Product Type - A unique code that identifies the product . Hydrocarbon-based products such as crude oil, natural gas, and related plant products
+                                Interest Type - A unique code that describes the type of owner interest such as royalty or working interest
+                                BTU Factor - BTU factor is a multiplier used to convert the volume of a gas from MCF to MMBtu
+                                Owner Interest - Legal share of mineral interest you own, as defined in your lease or division order
+                                Distribution Interest - Owner share used to calculate your actual payment from the operator
+                                Property (Gross) Volume - Total volume of oil or gas produced by the property or lease
+                                Owner (Net) Volume - Owner share of the property volume based on owner interest
+                                Price - Product price as reported by the operator
+                                Property (Gross) Value - Total revenue for the property before any deductions (volume x price = value)
+                                Owner (Net) Value - Gross value minus allowable taxes or deductions such as severance taxes, transportation costs, processing or marketing fees, etc.
+                                Tax or Deduct Code - A unique code that describes the type of tax or deduction
+                                Tax or Deduct Amount - Amount of the actual tax or deduction as reported by the operator
+                                Amount after Taxes and Deductions - Owner share of the production revenue after taxes and deductions
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                      Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                       Document Id: 2990106
+Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs                                                                                                                        Page 8 of 8
+CONFIDENTIAL - ENVERUS PROPRIETARY | FOR AUTHORIZED USE ONLY
+Generated for: Davis Burck | Account: 59809885-bc74-4996-b775-3a874e087432 | Document Id: 2990106 | Generated: Sunday, September 13, 2026 3:26 PM
+
+Copyright, Proprietary Rights & Confidentiality Notice
+
+© 2026 Enverus. All rights reserved. Published in the United States and Canada.
+
+How This Document Is Produced: Operator-reported production and financial data is received by Enverus in a variety of proprietary formats and transformed through Enverus’ proprietary methodology into the
+structured, standardized presentation shown here. The selection, arrangement, formatting, hierarchical organization, classification methodology, and standardized presentation of this Document constitute original
+copyrightable expression owned by Enverus under U.S. and Canadian law. The underlying production and financial facts are reported by the operator.       •
+
+Owner and Authorized Use: This Document reflects the revenue, production, and payment information of the owner identified above. The format, arrangement, and standardized presentation of this Document
+are proprietary to Enverus.
+
+The owner identified above - and any agent or professional advisor acting on the owner’s behalf - may retain, store, and use this Document, including by sharing it with the owner’s accountants , tax preparers,
+auditors, reservoir engineers, attorneys, lenders, and other advisors, in the ordinary course of managing the owner’s interests .
+
+The following remain prohibited:
+ • automated access to, extraction, scraping, parsing, or bulk computational processing of this Document or its contents;
+ • use of this Document or its contents to develop, train, or provide any commercial product, software, or competing data service; and
+ • systematic or bulk redistribution of this Document to any third party for purposes of data aggregation or resale.
+
+Enforcement: The prohibited uses above may give rise to liability under applicable U.S. and Canadian law, including copyright infringement (17 U.S.C. § 501; Copyright Act, R.S.C. 1985, c. C-42),
+misappropriation of trade secrets (18 U.S.C. § 1836), and tortious interference with Enverus’ contractual relationships , among other remedies. Enverus monitors for automated and bulk unauthorized use and
+reserves all rights, including injunctive relief and recovery of damages and costs. Nothing in this notice limits the owner’s or the owner’s advisors’ ordinary -course use described above.
+
+Document Authentication: This Document contains embedded identification data linking it to the account and user from which it was generated. Enverus reserves the right to use this data in connection with any
+investigation of unauthorized automated or bulk use.
+
+
+
+
+CONFIDENTIAL - For Authorized Use Only | Subject to Enverus Main Subscription Agreement :        Main Subscription Agreement | Enverus                                                   Generated on Sunday, September 13, 2026 3:26 PM
+© 2026 Enverus. All rights reserved. U.S. and Canadian copyright and trade secret laws apply. Unauthorized use prohibited. | www.energylink.com                                                                                 2990106
+

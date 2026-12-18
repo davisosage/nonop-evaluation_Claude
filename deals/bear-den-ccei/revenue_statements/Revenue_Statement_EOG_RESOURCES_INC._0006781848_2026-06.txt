@@ -1,0 +1,198 @@
+                                                                                                                                                                              EnergyLink Revenue Statement
+  Owner                                                                                   Operator                                                                                  Check
+
+  492754                                                                                  EOG RESOURCES INC.                                                                        Check Number                                               0006781848
+  CORPS CAPITAL ENERGY                                                                    P. O. BOX 4362                                                                            Check Amount                                                 51,996.45
+  INVESTMENTS FUND I LP                                                                   HOUSTON, TX 77210-4362
+                                                                                                                                                                                    Check Date                                                June 11, 2026
+  SUITE 1000                                                                              (713)651-6552 or (877)363-EOGR(3647)
+  1776 S JACKSON STREET                                                                   Royalty_Interest@eogresources.com
+  DENVER, CO 80210
+
+
+
+Copyright Notice
+© 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+Data, reports, user interface, software and other content which is accessed by users through EnergyLink constitutes copyright protected content owned by Enverus. Any unauthorized copying, scraping, downloading,
+retransmission, redistribution, reproduction, republishing or other duplication or modification of copyright protected content is a violation of Canadian and US federal copyright laws and may be subject to legal action. Other than
+PDF copies for use in an unmodified format by authorized users, no one has permission to copy, scrape, download, retransmit, redistribute, reproduce, republish, duplicate, modify or make public for commercial use this copyright
+protected content, in any form, without the express written permission of Enverus.
+
+                                                                                                                                              Property Values                                                          Owner Share
+                                                                                                   Production                                                                                    Owner      Distribution
+                                       Type                                                                                BTU         Volume              Price               Value                                                 Volume           Value
+                                                                                                        Date                                                                                    Interest        Interest
+
+
+  Property:           125242-000                                            BEAR DEN 60-2019H, State: ND, County: MC KENZIE
+
+  CRUDE OIL
+                                       WORKING INTEREST                                                 Apr 26                           311.80           101.62          31,683.86         0.01220154       0.01220154                             386.59
+                                              DECK 12
+                                          North Dakota Extraction Tax                                   Apr 26                                                            (1,423.99)        0.01220154       0.01220154                             (17.38)
+                                          TRANSPORTATION                                                Apr 26                                                            (2,714.62)        0.01220154       0.01220154                             (33.12)
+                                          GATHERING                                                     Apr 26                                                                (58.62)       0.01220154       0.01220154                               (0.71)
+                                          GATHERING                                                     Apr 26                                                                  0.00        0.01220154       0.01220154                               (0.10)
+                                          PRODUCTION TAX                                                Apr 26                                                            (1,423.99)        0.01220154       0.01220154                             (17.38)
+                                                                                                                                                                                                      Total CRUDE OIL                               317.90
+  NATURAL GAS LIQUIDS
+                                       WORKING INTEREST                                                 Apr 26                            60.33             25.12          1,515.69         0.01220154       0.01220154                              18.50
+                                              DECK 16
+                                          SEVERANCE TAX                                                 Apr 26                                                                (11.99)       0.01220154       0.01220154                               (0.15)
+                                          PROCESSING                                                    Apr 26                                                              (567.34)        0.01220154       0.01220154                               (6.92)
+                                          PROCESSING                                                    Apr 26                                                              (118.44)        0.01220154       0.01220154                               (1.45)
+                                          PROCESSING                                                    Apr 26                                                                  0.00        0.01220154       0.01220154                               (0.19)
+                                                                                                                                                                                        Total NATURAL GAS LIQUIDS                                      9.79
+  RESIDUE GAS FROM AN OIL WELL
+                            WORKING INTEREST                                                            Mar 26                              0.00                                0.00        0.00902660       0.00902660                               0.00
+                                              DECK L2
+                                          DISALLOWED FUEL ROYALTY                                       Mar 26                                                                 (0.63)       0.00902660       0.00902660                               (0.01)
+                                          DISALLOWED GATH & TRANSPORT                                   Mar 26                                                                 (8.46)       0.00902660       0.00902660                               (0.08)
+                                       WORKING INTEREST                                                 Apr 26                           222.87              3.21            714.30         0.01220154       0.01220154                               8.71
+                                              DECK 16
+                                          GATHERING                                                     Apr 26                                                                (35.12)       0.01220154       0.01220154                               (0.43)
+
+                                                                    Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs
+www.energylink.com                                                                                    Generated on Saturday, June 13, 2026 12:59 PM                                                                                               Page 1 of 4
+                                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number      0006781848                         Owner    492754 CORPS CAPITAL ENERGY                                                         Operator EOG RESOURCES INC.
+
+                                                                                                                              Property Values                                                      Owner Share
+                                                                                   Production                                                                                   Owner     Distribution
+                                Type                                                                       BTU         Volume              Price                 Value                                       Volume       Value
+                                                                                        Date                                                                                   Interest       Interest
+                                   GATHERING                                            Apr 26                                                                    0.00      0.01220154    0.01220154                      (0.09)
+                                   SEVERANCE TAX                                        Apr 26                                                                   (5.65)     0.01220154    0.01220154                      (0.06)
+                                   FIELD GATHERING EXPENSE                              Apr 26                                                                 (350.01)     0.01220154    0.01220154                      (4.27)
+                                   FIELD GATHERING EXPENSE                              Apr 26                                                                 (274.01)     0.01220154    0.01220154                      (3.35)
+                                   FIELD GATHERING EXPENSE                              Apr 26                                                                    0.00      0.01220154    0.01220154                      (0.46)
+                                   EOG GATHERING                                        Apr 26                                                                 (463.20)     0.01220154    0.01220154                      (5.65)
+                                   EOG GATHERING                                        Apr 26                                                                    0.00      0.01220154    0.01220154                      (0.77)
+                                                                                                                                                                    Total RESIDUE GAS FROM AN OIL                         (6.46)
+                                                                                                                                                                                             WELL
+                                                                                                                                                                                     Total Property                      321.23
+
+
+ Property:         125243-000                                    BEAR DEN 61-2008H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                WORKING INTEREST                                        Mar 26                              0.00                                  0.00      0.00902660    0.00902660                       0.00
+                                       DECK L2
+                                   COMPRESSION                                          Mar 26                                                               (2,030.30)     0.00902660    0.00902660                     (18.33)
+                                WORKING INTEREST                                        Apr 26                       28,339.55            101.62          2,879,750.58      0.01220154    0.01220154                  35,137.39
+                                       DECK 12
+                                   North Dakota Extraction Tax                          Apr 26                                                            (129,426.24)      0.01220154    0.01220154                  (1,579.20)
+                                   TRANSPORTATION                                       Apr 26                                                            (246,732.62)      0.01220154    0.01220154                  (3,010.52)
+                                   GATHERING                                            Apr 26                                                               (5,327.84)     0.01220154    0.01220154                     (65.00)
+                                   GATHERING                                            Apr 26                                                                    0.00      0.01220154    0.01220154                      (9.32)
+                                   PRODUCTION TAX                                       Apr 26                                                            (129,426.24)      0.01220154    0.01220154                  (1,579.20)
+                                                                                                                                                                                    Total CRUDE OIL                   28,875.82
+ NATURAL GAS LIQUIDS
+                                WORKING INTEREST                                        Apr 26                       10,617.31              25.12          266,726.03       0.01220154    0.01220154                   3,254.47
+                                       DECK 16
+                                   SEVERANCE TAX                                        Apr 26                                                               (2,109.78)     0.01220154    0.01220154                     (25.75)
+                                   PROCESSING                                           Apr 26                                                              (99,838.91)     0.01220154    0.01220154                  (1,218.19)
+                                   PROCESSING                                           Apr 26                                                              (20,842.19)     0.01220154    0.01220154                    (254.30)
+                                   PROCESSING                                           Apr 26                                                                    0.00      0.01220154    0.01220154                     (34.48)
+                                                                                                                                                                          Total NATURAL GAS LIQUIDS                    1,721.75
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                             Mar 26                              0.00                                  0.00      0.00902660    0.00902660                       0.00
+                                       DECK L2
+                                   DISALLOWED FUEL ROYALTY                              Mar 26                                                                   (0.63)     0.00902660    0.00902660                      (0.01)
+                                   DISALLOWED GATH & TRANSPORT                          Mar 26                                                                   (8.85)     0.00902660    0.00902660                      (0.08)
+                                WORKING INTEREST                                        Apr 26                       39,220.52               3.21          125,700.30       0.01220154    0.01220154                   1,533.74
+                                       DECK 16
+                                   GATHERING                                            Apr 26                                                               (3,560.73)     0.01220154    0.01220154                     (43.44)
+                                   GATHERING                                            Apr 26                                                                    0.00      0.01220154    0.01220154                      (6.20)
+                                   SEVERANCE TAX                                        Apr 26                                                                 (994.28)     0.01220154    0.01220154                     (12.13)
+                                   FIELD GATHERING EXPENSE                              Apr 26                                                              (61,593.15)     0.01220154    0.01220154                    (751.54)
+                                   FIELD GATHERING EXPENSE                              Apr 26                                                              (48,220.17)     0.01220154    0.01220154                    (588.36)
+                                   FIELD GATHERING EXPENSE                              Apr 26                                                                    0.00      0.01220154    0.01220154                     (79.80)
+                                                         Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs
+www.energylink.com                                                                    Generated on Saturday, June 13, 2026 12:59 PM                                                                                   Page 2 of 4
+                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number      0006781848                         Owner    492754 CORPS CAPITAL ENERGY                                                         Operator EOG RESOURCES INC.
+
+                                                                                                                              Property Values                                                      Owner Share
+                                                                                   Production                                                                                   Owner     Distribution
+                                Type                                                                       BTU         Volume              Price                 Value                                       Volume        Value
+                                                                                        Date                                                                                   Interest       Interest
+                                   EOG GATHERING                                        Apr 26                                                              (46,960.35)     0.01220154    0.01220154                     (572.99)
+                                   EOG GATHERING                                        Apr 26                                                                    0.00      0.01220154    0.01220154                      (77.74)
+                                                                                                                                                                    Total RESIDUE GAS FROM AN OIL                        (598.55)
+                                                                                                                                                                                             WELL
+                                                                                                                                                                                     Total Property                    29,999.02
+
+
+ Property:         125244-000                                    BEAR DEN 62-2016H, State: ND, County: MC KENZIE
+
+ CRUDE OIL
+                                WORKING INTEREST                                        Mar 26                              0.00                                  0.00      0.00766214    0.00766214                        0.00
+                                       DECK L2
+                                   COMPRESSION                                          Mar 26                                                               (1,798.12)     0.00766214    0.00766214                      (13.77)
+                                WORKING INTEREST                                        Jan 26                      (28,967.81)             61.49        (1,781,347.67)     0.01007213    0.01007213                  (17,941.97)
+                                       DECK 12
+                                   North Dakota Extraction Tax                          Jan 26                                                              71,449.02       0.01007213    0.01007213                     719.65
+                                WORKING INTEREST                                        Jan 26                       34,072.81              61.49         2,095,274.74      0.01007213    0.01007213                  21,103.88
+                                       DECK 12
+                                   North Dakota Extraction Tax                          Jan 26                                                              (84,040.48)     0.01007213    0.01007213                     (846.47)
+                                   TRANSPORTATION                                       Jan 26                                                             306,018.84       0.01007213    0.01007213                    3,082.26
+                                   TRANSPORTATION                                       Jan 26                                                            (359,948.57)      0.01007213    0.01007213                   (3,625.45)
+                                   PRODUCTION TAX                                       Jan 26                                                              71,449.02       0.01007213    0.01007213                     719.65
+                                   PRODUCTION TAX                                       Jan 26                                                              (84,040.48)     0.01007213    0.01007213                     (846.47)
+                                WORKING INTEREST                                        Apr 26                       22,577.81            101.62          2,294,265.84      0.01007213    0.01007213                  23,108.14
+                                       DECK 12
+                                   North Dakota Extraction Tax                          Apr 26                                                             (103,112.47)     0.01007213    0.01007213                   (1,038.56)
+                                   TRANSPORTATION                                       Apr 26                                                            (196,569.19)      0.01007213    0.01007213                   (1,979.87)
+                                   GATHERING                                            Apr 26                                                               (4,244.63)     0.01007213    0.01007213                      (42.75)
+                                   GATHERING                                            Apr 26                                                                    0.00      0.01007213    0.01007213                       (6.10)
+                                   PRODUCTION TAX                                       Apr 26                                                             (103,112.47)     0.01007213    0.01007213                   (1,038.56)
+                                                                                                                                                                                    Total CRUDE OIL                    21,353.61
+ NATURAL GAS LIQUIDS
+                                WORKING INTEREST                                        Apr 26                         5,143.72             25.12          129,219.41       0.01007213    0.01007213                    1,301.52
+                                       DECK 16
+                                   SEVERANCE TAX                                        Apr 26                                                               (1,013.05)     0.01007213    0.01007213                      (10.21)
+                                   PROCESSING                                           Apr 26                                                              (48,368.45)     0.01007213    0.01007213                     (487.17)
+                                   PROCESSING                                           Apr 26                                                              (10,097.31)     0.01007213    0.01007213                     (101.70)
+                                   PROCESSING                                           Apr 26                                                                    0.00      0.01007213    0.01007213                      (13.65)
+                                                                                                                                                                          Total NATURAL GAS LIQUIDS                       688.79
+ RESIDUE GAS FROM AN OIL WELL
+                           WORKING INTEREST                                             Mar 26                              0.00                                  0.00      0.00766214    0.00766214                        0.00
+                                       DECK L2
+                                   DISALLOWED FUEL ROYALTY                              Mar 26                                                                   (6.86)     0.00766214    0.00766214                       (0.05)
+                                   DISALLOWED GATH & TRANSPORT                          Mar 26                                                                  (92.18)     0.00766214    0.00766214                       (0.71)
+                                WORKING INTEREST                                        Apr 26                       19,000.97               3.21           60,897.39       0.01007213    0.01007213                     613.37
+                                       DECK 16
+                                   GATHERING                                            Apr 26                                                               (2,507.99)     0.01007213    0.01007213                      (25.26)
+                                                         Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs
+www.energylink.com                                                                    Generated on Saturday, June 13, 2026 12:59 PM                                                                                    Page 3 of 4
+                                                                                  © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+    Check Number     0006781848                     Owner   492754 CORPS CAPITAL ENERGY                                                          Operator EOG RESOURCES INC.
+
+                                                                                                                         Property Values                                                     Owner Share
+                                                                              Production                                                                                 Owner      Distribution
+                              Type                                                                    BTU         Volume              Price                Value                                       Volume       Value
+                                                                                   Date                                                                                 Interest        Interest
+                                  GATHERING                                        Apr 26                                                                   0.00    0.01007213      0.01007213                      (3.62)
+                                  SEVERANCE TAX                                    Apr 26                                                                (477.42)   0.01007213      0.01007213                      (4.81)
+                                  FIELD GATHERING EXPENSE                          Apr 26                                                             (29,839.72)   0.01007213      0.01007213                   (300.55)
+                                  FIELD GATHERING EXPENSE                          Apr 26                                                             (23,360.98)   0.01007213      0.01007213                   (235.30)
+                                  FIELD GATHERING EXPENSE                          Apr 26                                                                   0.00    0.01007213      0.01007213                    (31.52)
+                                  EOG GATHERING                                    Apr 26                                                             (33,076.37)   0.01007213      0.01007213                   (333.15)
+                                  EOG GATHERING                                    Apr 26                                                                   0.00    0.01007213      0.01007213                    (44.60)
+                                                                                                                                                              Total RESIDUE GAS FROM AN OIL                       (366.20)
+                                                                                                                                                                                       WELL
+                                                                                                                                                                               Total Property                   21,676.20
+
+
+
+                                                  Owner Gross Value          Owner Deductions                         Owner Taxes          Non Revenue Deductions                  Owner Net Value
+                              Check Total                68,524.34                   (10,950.86)                         (5,577.03)                                                     51,996.45
+
+
+
+
+                                                    Represented Unit of Measure: Gas = MCFs, Plant Products/Natural Gas Liquids = BBLs, Oil/Condensate = BBLs
+www.energylink.com                                                               Generated on Saturday, June 13, 2026 12:59 PM                                                                                  Page 4 of 4
+                                                                             © 2026 Enverus. All rights reserved. Unauthorized use prohibited.
+
