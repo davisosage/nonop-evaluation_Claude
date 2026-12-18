@@ -1,0 +1,60 @@
+{
+ "evaluated": "2026-12-18",
+ "deal": "Cobra State 53-46 package (Bunker Hill 40% WI: 4 PDP + 19 WIPs)",
+ "type": "Package (PDP + WI WIPs)",
+ "basin": "Permian (TX)",
+ "operator": "PETRO-HUNT",
+ "model": "Cobra State 53-46 Package Model.xlsx",
+ "components": [
+  "cobra-state-53-46-pdp",
+  "cobra-state-53-46-bs",
+  "cobra-state-53-46-wc"
+ ],
+ "strip": "2026-12-17",
+ "effective": "2027-01",
+ "asking_price": 0.0,
+ "max_for_20pct_irr": 46398045.0021885,
+ "pdp_max": 9192241.42548175,
+ "pdp_max_p50_case": 14422619.0079326,
+ "wip_max_premium": 37205803.5767068,
+ "wip_max_premium_pct": 1.55024181569611,
+ "wip_net_capex": 24000000.0,
+ "package_irr": 0.200000000017849,
+ "moic": 1.76104805204019,
+ "payout_months": 38,
+ "peak_cash_out": 67680995.89,
+ "deck_table": [
+  {
+   "deck": "Strip",
+   "package": 46398044.971392795,
+   "pdp": 9192241.432018142,
+   "bs": 16654995.892445473,
+   "wc": 20550807.646929182
+  },
+  {
+   "deck": "$65/$3.00",
+   "package": 39805530.341852024,
+   "pdp": 7968566.97796216,
+   "bs": 14136343.733529001,
+   "wc": 17700619.63036086
+  },
+  {
+   "deck": "$75/$3.50",
+   "package": 53700785.401034914,
+   "pdp": 9859138.282215549,
+   "bs": 19483822.764878146,
+   "wc": 24357824.353941217
+  },
+  {
+   "deck": "$85/$4.00",
+   "package": 67595923.42696488,
+   "pdp": 11749847.151197061,
+   "bs": 24831238.20489782,
+   "wc": 31014838.070869993
+  }
+ ],
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": "Bids due Jan 28, 2027 (TenOaks). Component rows: cobra-state-53-46-pdp / -bs / -wc."
+}

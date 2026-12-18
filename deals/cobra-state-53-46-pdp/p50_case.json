@@ -1,0 +1,13 @@
+{
+ "Max price for a 20% IRR": 14422619.0079326,
+ "PV10 (operating cash flow, before the price)": 18080643.6918535,
+ "Net oil (MBO)": 513.967985091437,
+ "Net gas (MMcf, wellhead)": 1886.00579748901,
+ "Net reserves (MBOE, oil + wellhead gas at 6:1)": 828.302284672939,
+ "Current net production (BOE/d, month 0)": 565.619457971603,
+ "Next-12-month operating cash flow": 6733155.94456753,
+ "Oil: forecast vs offsets' P50, next 24 months": 0.999915780864478,
+ "Oil: forecast vs offsets' P50, full overlap": 1.00058200719403,
+ "Gas: forecast vs offsets' P50, next 24 months": 0.99862609834908,
+ "Gas: forecast vs offsets' P50, full overlap": 0.997214540086734
+}

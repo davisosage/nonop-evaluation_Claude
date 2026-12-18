@@ -1,0 +1,46 @@
+{
+ "evaluated": "2026-12-18",
+ "deal": "Cobra State 53-46 PDP (4 wells)",
+ "type": "PDP (Working interest)",
+ "basin": "Permian (TX)",
+ "operator": "PETRO-HUNT",
+ "effective": "2027-01",
+ "model": "Cobra State 53-46 PDP Permian PDP Model.xlsx",
+ "wells": [
+  {
+   "api": "4230137248",
+   "name": "COBRA STATE 53-46 B103HS",
+   "zone": "1ST BONE SPRING"
+  },
+  {
+   "api": "4230136866",
+   "name": "COBRA STATE 53-46 B203HS",
+   "zone": "2ND BONE SPRING SAND"
+  },
+  {
+   "api": "4230136877",
+   "name": "COBRA STATE 53-46 W104HA",
+   "zone": "WOLFCAMP A UPPER"
+  },
+  {
+   "api": "4230136876",
+   "name": "COBRA STATE 53-46 W403HB",
+   "zone": "WOLFCAMP B LOWER"
+  }
+ ],
+ "asking_price": 0.0,
+ "price_used": 9192241.0,
+ "irr": 0.20000003251108112,
+ "moic": 1.6036944328876725,
+ "pv10": 10902020.379502665,
+ "npv10": 1709779.3795026653,
+ "max_for_20pct_irr": 9192241.43201814,
+ "max_price_target_irr": 9192241.43201814,
+ "net_oil_bbl": 255017.52986476992,
+ "net_gas_mcf": 1595235.6857487648,
+ "closing": null,
+ "decision": "Pending",
+ "price_paid": null,
+ "closed": null,
+ "notes": ""
+}
