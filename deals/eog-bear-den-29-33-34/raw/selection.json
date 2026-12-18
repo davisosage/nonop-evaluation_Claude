@@ -1,0 +1,448 @@
+{
+ "fit": {
+  "Middle Bakken": [
+   "3305308677",
+   "3305309669",
+   "3305308679",
+   "3305310456",
+   "3305307795",
+   "3305308230",
+   "3305308232",
+   "3305308268",
+   "3305308974",
+   "3305310454",
+   "3305308484",
+   "3305308482",
+   "3305310455",
+   "3305309136",
+   "3305310453",
+   "3305310451",
+   "3305308782",
+   "3305310214",
+   "3305308786",
+   "3305310215",
+   "3305308784",
+   "3305310217",
+   "3305310192",
+   "3305310193",
+   "3305310194",
+   "3305310195",
+   "3305310191",
+   "3305308492",
+   "3305308490",
+   "3305309333",
+   "3305309265",
+   "3305309179",
+   "3305309264",
+   "3305309170",
+   "3305309880",
+   "3305310013",
+   "3305308540",
+   "3305308539",
+   "3305309851",
+   "3305310015",
+   "3305309218",
+   "3305309216",
+   "3305309214",
+   "3305308996",
+   "3305307031",
+   "3305307029",
+   "3305308917",
+   "3305307032",
+   "3305309062",
+   "3305309074",
+   "3305308893",
+   "3305309072"
+  ],
+  "Three Forks": [
+   "3305309670",
+   "3305308678",
+   "3305308229",
+   "3305308231",
+   "3305308269",
+   "3305309004",
+   "3305308975",
+   "3305308549",
+   "3305308483",
+   "3305309277",
+   "3305309135",
+   "3305308787",
+   "3305308785",
+   "3305310216",
+   "3305308783",
+   "3305310190",
+   "3305308493",
+   "3305309852",
+   "3305308491",
+   "3305309850",
+   "3305310452",
+   "3305309266",
+   "3305309171",
+   "3305309346",
+   "3305309879",
+   "3305309169",
+   "3305310012",
+   "3305310014",
+   "3305308736",
+   "3305308541",
+   "3305309069",
+   "3305309219",
+   "3305309217",
+   "3305309215",
+   "3305308995",
+   "3305307030",
+   "3305307028",
+   "3305308994",
+   "3305308915",
+   "3305308892",
+   "3305309073"
+  ]
+ },
+ "excluded": [
+  [
+   "3305307923",
+   "FT. BERTHOLD 150-94-32C-29H",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307848",
+   "MANDAREE 150-94-32C-29H TF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307865",
+   "BEAR DEN 150-94-32D-29H",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307864",
+   "MHA 150-94-32D-29H TF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307863",
+   "TIPI V 24-25-19-30BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305306685",
+   "TIPI V 1-24-25TH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307987",
+   "WHOOPING 150-94-33C-28H-TF2",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305306686",
+   "TIPI V 2-24-25BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307986",
+   "CRANE 150-94-33C-28H",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305306683",
+   "TIPI V 2-24-25TH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305306684",
+   "TIPI V 3-24-25BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308267",
+   "TIPI V 3-24-25TH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308266",
+   "TIPI V 4-24-25BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308247",
+   "FBIR PACKINEAU 14X-4E HBK",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308248",
+   "FBIR PACKINEAU 14X-4A HTF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305310639",
+   "MANDAREE 139-0706H",
+   "under 12 months of production (2026 completions; in the Bear Den / EOG check)"
+  ],
+  [
+   "3305310638",
+   "MANDAREE 35-0706H",
+   "under 12 months of production (2026 completions; in the Bear Den / EOG check)"
+  ],
+  [
+   "3305308249",
+   "FBIR PACKINEAU 14X-4B HBK",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305310710",
+   "MANDAREE 34-0706HX",
+   "under 12 months of production (2026 completions; in the Bear Den / EOG check)"
+  ],
+  [
+   "3305310636",
+   "MANDAREE 138-0706H",
+   "under 12 months of production (2026 completions; in the Bear Den / EOG check)"
+  ],
+  [
+   "3305308250",
+   "FBIR PACKINEAU 14X-4F HTF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305306492",
+   "GOOD VOICE 34-27HF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305306491",
+   "GOOD VOICE 34-27HU",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307499",
+   "TIPI V 13-12-7-18LL",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307498",
+   "TIPI V 4-13-12TH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307497",
+   "TIPI V 1-13-12BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307496",
+   "TIPI V 1-13-12TH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308425",
+   "BENSON 3HC",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308424",
+   "BENSON 3HZ",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308440",
+   "LEAD WOMAN 23-14HUL",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308441",
+   "LEAD WOMAN 23-14HA",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308442",
+   "LEAD WOMAN 23-14HQ",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308411",
+   "GRIZZLY 25-36HIL",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308410",
+   "GRIZZLY 25-36HW",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307980",
+   "OTIS 6-28-33BHD",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307139",
+   "FOREMAN 12-11-1-2BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308066",
+   "SPEEDY 150-94-05BH TF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307069",
+   "FOREMAN 12-11-1-2T2H",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308068",
+   "BLOOMSBURY 150-94-05BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308065",
+   "BERKELEY 150-94-05BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305306475",
+   "ARCTIC 150-94-36BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307979",
+   "OTIS 2-28-33T2HD",
+   "2nd Three Forks (one 2019+ well, FB James 8T2; not the target bench)"
+  ],
+  [
+   "3305307913",
+   "ND LEVANG 8-16-21BHD",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308067",
+   "ARTSY 150-94-05BH TF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308408",
+   "GRIZZLY 25-36HX",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307140",
+   "FOREMAN 6-2-1BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307070",
+   "FOREMAN 3-2-1TH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307912",
+   "ND LEVANG 4-16-21T2HD",
+   "2nd Three Forks (one 2019+ well, FB James 8T2; not the target bench)"
+  ],
+  [
+   "3305308407",
+   "GRIZZLY 25-36HF",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307071",
+   "FOREMAN 5-2-1BH",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305310176",
+   "VALIANT 150-94-06B-LL",
+   "lateral under 5,000 ft (4,619 ft)"
+  ],
+  [
+   "3305307978",
+   "OTIS 5-28-33BHD",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307072",
+   "FOREMAN 1-2-1T3H",
+   "other bench (3Rd Three Forks)"
+  ],
+  [
+   "3305308406",
+   "GRIZZLY 25-36HY",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307911",
+   "ND LEVANG 7-16-21BHD",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307073",
+   "FOREMAN 4-2-1BHR",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307977",
+   "OTIS 1-28-33T2HD",
+   "2nd Three Forks (one 2019+ well, FB James 8T2; not the target bench)"
+  ],
+  [
+   "3305307074",
+   "FOREMAN 2-2-1THR",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307075",
+   "FOREMAN 3-2-1BHR",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307976",
+   "OTIS 28-33-32-29BHD",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307621",
+   "GRIZZLY 24-13HW",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305308916",
+   "FB JAMES 150-94-3A-10-8T2",
+   "2nd Three Forks (one 2019+ well, FB James 8T2; not the target bench)"
+  ],
+  [
+   "3305307617",
+   "GRIZZLY 24-13HA",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307946",
+   "ND LEVANG 6-16-21BHD",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307618",
+   "GRIZZLY 24-13HG",
+   "first production before 2019 (older, lighter completions)"
+  ],
+  [
+   "3305307945",
+   "ND LEVANG 2-16-21T2HD",
+   "2nd Three Forks (one 2019+ well, FB James 8T2; not the target bench)"
+  ],
+  [
+   "3305309853",
+   "PALO PINTO 20-17HA",
+   "lateral under 5,000 ft (910 ft)"
+  ]
+ ],
+ "young": [
+  "3305310639",
+  "3305310638",
+  "3305310710",
+  "3305310636"
+ ],
+ "centroid": [
+  47.77585,
+  -102.75358
+ ]
+}
