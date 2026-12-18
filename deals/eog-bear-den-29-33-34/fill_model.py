@@ -85,7 +85,7 @@ I["D12"] = ("Default 0% (fund standard); per-well haircuts on Wells column Q: 29
 zz = {z["name"]: z for z in json.load(open(os.path.join(HERE, "tc_zones.json")))["zones"]}
 I["D13"] = (f"Base = 1: 5 mi offsets, Middle Bakken {zz['Middle Bakken']['wells']} wells (oil {zz['Middle Bakken']['oil']['eur']/1e3:.0f} MBO, gas "
             f"{zz['Middle Bakken']['gas']['eur']/1e6:.2f} Bcf per 10,000 ft) and 1st Three Forks {zz['Three Forks']['wells']} wells (oil "
-            f"{zz['Three Forks']['oil']['eur']/1e3:.0f} MBO, gas {zz['Three Forks']['gas']['eur']/1e6:.2f} Bcf), 2019-2025 completions. Enverus EUR fields are blank, so 2 = base")
+            f"{zz['Three Forks']['oil']['eur']/1e3:.0f} MBO, gas {zz['Three Forks']['gas']['eur']/1e6:.2f} Bcf), 2021-2025 completions; low performers under 60% of the zone median out (Davis 12/18). Enverus EUR fields are blank, so 2 = base")
 # EOG realized terms (Bear Den 60/61/62 revenue statements, Jul-Sep 2026; bear-den-ccei/eog_terms.py) and JIB LOE
 I["E41"] = round(T_EOG["odiff"], 2); I["E42"] = OGATH; I["E43"] = round(T_EOG["gdiff"], 2)
 I["E44"] = round(T_EOG["shrink"], 4); I["E45"] = round(T_EOG["ngly"], 1); I["E46"] = round(T_EOG["nglp"], 3)
@@ -138,7 +138,7 @@ T["B2"] = "Middle Bakken Type Curves per 10,000 ft lateral (gross 8/8; oil bbl/m
 ops = sorted({dd.WELLS[a][7].title() for a in dd.FIT_SET})
 T["B3"] = (f"5-mile radius comp standard. Enverus Developer API (Enverus connector): Middle Bakken horizontals whose lateral midpoint "
            f"is inside 5 mi of the Bear Den 3130 DSU centroid ({dd.MAP['centroid'][0]:.4f}, {dd.MAP['centroid'][1]:.4f}), first production "
-           f"2019-01..2025-10 (12+ months by Oct 2026), lateral >= 5,000 ft: {len(dd.FIT_SET)} wells ({', '.join(ops)}), incl. EOG's "
+           f"2021-01..2025-10 (12+ months by Oct 2026; Davis 12/18: 2021+ only, wells under 60% of the median on months 2-13 oil out), lateral >= 5,000 ft: {len(dd.FIT_SET)} wells ({', '.join(ops)}), incl. EOG's "
            "Bear Den 61/62 (Oct 2025; the 60 is excluded for operational issues, Davis 12/18/26). Offsets normalized to 10,000 ft on the lateral rule; partial first months scaled on "
            "ProducingDays. Three Forks curve on 'Zone Curves'. Enverus EUR fields are blank on this subscription, so the guardrail is off.")
 wb.save(f)

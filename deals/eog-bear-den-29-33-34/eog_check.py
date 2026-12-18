@@ -19,6 +19,7 @@ CHECK = {"3305310456": "Bear Den 60-2019H", "3305310455": "Bear Den 61-2008H", "
          "3305309669": "Bear Chase North 3MBH (Vitesse)", "3305309670": "Bear Chase North 2TFH (Vitesse)"}
 out = []
 for a, nm in CHECK.items():
+    if a not in dd.WELLS: continue   # screened out of the fit (e.g. low performers)
     w = dd.WELLS[a]; lat, first, o, g, zone = w[1], w[2], w[3], w[4], w[5]
     d = dd.DAYS[a]; z = "z1" if zone == "Middle Bakken" else "z2"
     # drop the partial last month if under half the month before (as build_tc does)

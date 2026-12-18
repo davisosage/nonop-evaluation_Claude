@@ -1,122 +1,73 @@
 {
  "fit": {
   "Middle Bakken": [
-   "3305308677",
-   "3305309669",
-   "3305308679",
-   "3305307795",
-   "3305308230",
-   "3305308232",
-   "3305308268",
-   "3305308974",
    "3305310454",
-   "3305308484",
-   "3305308482",
    "3305310455",
-   "3305309136",
    "3305310453",
    "3305310451",
-   "3305308782",
    "3305310214",
-   "3305308786",
    "3305310215",
-   "3305308784",
    "3305310217",
    "3305310192",
    "3305310193",
-   "3305310194",
-   "3305310195",
    "3305310191",
-   "3305308492",
-   "3305308490",
-   "3305309333",
-   "3305309265",
-   "3305309179",
-   "3305309264",
-   "3305309170",
    "3305309880",
    "3305310013",
-   "3305308540",
-   "3305308539",
    "3305309851",
    "3305310015",
    "3305309218",
    "3305309216",
-   "3305309214",
-   "3305308996",
-   "3305307031",
-   "3305307029",
-   "3305308917",
-   "3305307032",
-   "3305309062",
-   "3305309074",
-   "3305308893",
-   "3305309072"
+   "3305309214"
   ],
   "Three Forks": [
-   "3305309670",
-   "3305308678",
-   "3305308229",
-   "3305308231",
-   "3305308269",
-   "3305309004",
-   "3305308975",
-   "3305308549",
-   "3305308483",
-   "3305309277",
-   "3305309135",
-   "3305308787",
-   "3305308785",
    "3305310216",
-   "3305308783",
    "3305310190",
-   "3305308493",
    "3305309852",
-   "3305308491",
    "3305309850",
    "3305310452",
-   "3305309266",
-   "3305309171",
-   "3305309346",
    "3305309879",
-   "3305309169",
    "3305310012",
    "3305310014",
-   "3305308736",
-   "3305308541",
-   "3305309069",
    "3305309219",
    "3305309217",
-   "3305309215",
-   "3305308995",
-   "3305307030",
-   "3305307028",
-   "3305308994",
-   "3305308915",
-   "3305308892",
-   "3305309073"
+   "3305309215"
   ]
  },
  "excluded": [
   [
+   "3305308677",
+   "BEAR CHASE 1MBH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
    "3305307923",
    "FT. BERTHOLD 150-94-32C-29H",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308678",
+   "BEAR CHASE 1TFH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308679",
+   "BEAR CHASE 2MBH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307848",
    "MANDAREE 150-94-32C-29H TF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307865",
    "BEAR DEN 150-94-32D-29H",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307864",
    "MHA 150-94-32D-29H TF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305310456",
@@ -126,57 +77,107 @@
   [
    "3305307863",
    "TIPI V 24-25-19-30BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305306685",
    "TIPI V 1-24-25TH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307987",
    "WHOOPING 150-94-33C-28H-TF2",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305306686",
    "TIPI V 2-24-25BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307986",
    "CRANE 150-94-33C-28H",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305306683",
    "TIPI V 2-24-25TH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305307795",
+   "VEGAS 1-36-6-31LL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305306684",
    "TIPI V 3-24-25BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308229",
+   "VEGAS 1-1-36TH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308230",
+   "VEGAS 2-1-36BH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308231",
+   "VEGAS 2-1-36TH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308232",
+   "VEGAS 3-1-36BH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308269",
+   "VEGAS 3-1-36TH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308267",
    "TIPI V 3-24-25TH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308268",
+   "VEGAS 4-1-36BH",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308266",
    "TIPI V 4-24-25BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309004",
+   "PHEASANT 33-28HTL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308975",
+   "PHEASANT 33-28HZ",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308974",
+   "PHEASANT 33-28HD",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308247",
    "FBIR PACKINEAU 14X-4E HBK",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308248",
    "FBIR PACKINEAU 14X-4A HTF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305310639",
@@ -191,7 +192,7 @@
   [
    "3305308249",
    "FBIR PACKINEAU 14X-4B HBK",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305310710",
@@ -206,107 +207,262 @@
   [
    "3305308250",
    "FBIR PACKINEAU 14X-4F HTF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308549",
+   "YOUNG BIRD 34-27HQL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308484",
+   "YOUNG BIRD 34-27HA",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308483",
+   "YOUNG BIRD 34-27HW",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308482",
+   "YOUNG BIRD 34-27HE",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309277",
+   "PRONGHORN 22-15HUL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309136",
+   "PRONGHORN 22-15HA",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309135",
+   "PRONGHORN 22-15HX",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305306492",
    "GOOD VOICE 34-27HF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305306491",
    "GOOD VOICE 34-27HU",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307499",
    "TIPI V 13-12-7-18LL",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307498",
    "TIPI V 4-13-12TH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307497",
    "TIPI V 1-13-12BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307496",
    "TIPI V 1-13-12TH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308782",
+   "HACKBERRY 34-27HG",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308425",
    "BENSON 3HC",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308787",
+   "BIRD BEAR 35-26HW",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308424",
    "BENSON 3HZ",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308786",
+   "BIRD BEAR 35-26HA",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308785",
+   "BIRD BEAR 35-26HS",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308784",
+   "BIRD BEAR 35-26HB",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308783",
+   "BIRD BEAR 35-26HU",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308493",
+   "SWEET GRASS WOMAN 22-15HY",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308492",
+   "SWEET GRASS WOMAN 22-15HC",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308491",
+   "SWEET GRASS WOMAN 22-15HZ",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308490",
+   "SWEET GRASS WOMAN 22-15HD",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309266",
+   "NOKOTA 24-13-12HX",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309333",
+   "OMAHA WOMAN 24-13-12HIL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309265",
+   "NOKOTA 24-13-12HB",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308440",
    "LEAD WOMAN 23-14HUL",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309171",
+   "OMAHA WOMAN 24-13-12HZ",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309179",
+   "OMAHA WOMAN 24-13-12HD",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309264",
+   "NOKOTA 24-13-12HA",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309346",
+   "NOKOTA 24-13-12HQ",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309169",
+   "OMAHA WOMAN 24-13-12HY",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309170",
+   "OMAHA WOMAN 24-13-12HC",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308441",
    "LEAD WOMAN 23-14HA",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308442",
    "LEAD WOMAN 23-14HQ",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308736",
+   "HONEY LOCUST 18-19HIL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308540",
+   "PLENTY SWEET GRASS 18-19HD",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308541",
+   "PLENTY SWEET GRASS 18-19HZ",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308539",
+   "PLENTY SWEET GRASS 18-19HF",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309069",
+   "MANDAREE WARRIOR 14-11HUL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308411",
    "GRIZZLY 25-36HIL",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308410",
    "GRIZZLY 25-36HW",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307980",
    "OTIS 6-28-33BHD",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307139",
    "FOREMAN 12-11-1-2BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308066",
    "SPEEDY 150-94-05BH TF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307069",
    "FOREMAN 12-11-1-2T2H",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308068",
    "BLOOMSBURY 150-94-05BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308065",
    "BERKELEY 150-94-05BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305306475",
    "ARCTIC 150-94-36BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307979",
@@ -316,27 +472,27 @@
   [
    "3305307913",
    "ND LEVANG 8-16-21BHD",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308067",
    "ARTSY 150-94-05BH TF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308408",
    "GRIZZLY 25-36HX",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307140",
    "FOREMAN 6-2-1BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307070",
    "FOREMAN 3-2-1TH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307912",
@@ -346,12 +502,12 @@
   [
    "3305308407",
    "GRIZZLY 25-36HF",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307071",
    "FOREMAN 5-2-1BH",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305310176",
@@ -361,7 +517,7 @@
   [
    "3305307978",
    "OTIS 5-28-33BHD",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307072",
@@ -371,17 +527,17 @@
   [
    "3305308406",
    "GRIZZLY 25-36HY",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307911",
    "ND LEVANG 7-16-21BHD",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307073",
    "FOREMAN 4-2-1BHR",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307977",
@@ -391,22 +547,62 @@
   [
    "3305307074",
    "FOREMAN 2-2-1THR",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307075",
    "FOREMAN 3-2-1BHR",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308996",
+   "MANDAREE WARRIOR 14-11HA",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307976",
    "OTIS 28-33-32-29BHD",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308995",
+   "MANDAREE WARRIOR 14-11HX",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305307031",
+   "FB JAMES 150-94-3B-10-13B",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305307030",
+   "FB JAMES 150-94-3B-10-12T",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307621",
    "GRIZZLY 24-13HW",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305307029",
+   "FB JAMES 150-94-3B-10-11B",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305307028",
+   "FB JAMES 150-94-3A-10-10T",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308994",
+   "MANDAREE WARRIOR 14-11HS",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308917",
+   "FB JAMES 150-94-3A-10-9B",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305308916",
@@ -416,17 +612,47 @@
   [
    "3305307617",
    "GRIZZLY 24-13HA",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308915",
+   "FB JAMES 150-94-3A-10-7T",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305307032",
+   "FB JAMES 150-94-3A-10-6B",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307946",
    "ND LEVANG 6-16-21BHD",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309062",
+   "BADGER 22-21HIL",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309074",
+   "BLUE RACER 14-11HG",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307618",
    "GRIZZLY 24-13HG",
-   "first production before 2019 (older, lighter completions)"
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305308892",
+   "BADGER 22-21HY",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309073",
+   "BLUE RACER 14-11HZ",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
   ],
   [
    "3305307945",
@@ -434,9 +660,54 @@
    "2nd Three Forks (one 2019+ well, FB James 8T2; not the target bench)"
   ],
   [
+   "3305308893",
+   "BADGER 22-21HA",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
+   "3305309072",
+   "BLUE RACER 14-11HD",
+   "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
+  ],
+  [
    "3305309853",
    "PALO PINTO 20-17HA",
    "lateral under 5,000 ft (910 ft)"
+  ],
+  [
+   "3305309669",
+   "BEAR CHASE NORTH 3MBH",
+   "low performer: months 2-13 oil 118 MBO per 10,000 ft = 47% of the 5-mile Middle Bakken median (249 MBO; Davis 12/18/26, cut at 60%)"
+  ],
+  [
+   "3305310194",
+   "ICON 150-94-06B-18H",
+   "low performer: months 2-13 oil 127 MBO per 10,000 ft = 51% of the 5-mile Middle Bakken median (249 MBO; Davis 12/18/26, cut at 60%)"
+  ],
+  [
+   "3305310195",
+   "STRENGTH 150-94-06B-18H",
+   "low performer: months 2-13 oil 125 MBO per 10,000 ft = 50% of the 5-mile Middle Bakken median (249 MBO; Davis 12/18/26, cut at 60%)"
+  ],
+  [
+   "3305309670",
+   "BEAR CHASE NORTH 2TFH",
+   "low performer: months 2-13 oil 80 MBO per 10,000 ft = 34% of the 5-mile Three Forks median (233 MBO; Davis 12/18/26, cut at 60%)"
+  ],
+  [
+   "3305309670",
+   "BEAR CHASE NORTH 2TFH",
+   "low performer: months 2-13 oil 80 MBO per 10,000 ft = 36% of the 10-mile Three Forks median (221 MBO; Davis 12/18/26, cut at 60%)"
+  ],
+  [
+   "3305308758",
+   "DELORES SAND 29-32HY",
+   "low performer: months 2-13 oil 88 MBO per 10,000 ft = 40% of the 10-mile Three Forks median (221 MBO; Davis 12/18/26, cut at 60%)"
+  ],
+  [
+   "3305309112",
+   "ANDERSON SOUTH 2TFH",
+   "low performer: months 2-13 oil 91 MBO per 10,000 ft = 41% of the 10-mile Three Forks median (221 MBO; Davis 12/18/26, cut at 60%)"
   ]
  ],
  "young": [

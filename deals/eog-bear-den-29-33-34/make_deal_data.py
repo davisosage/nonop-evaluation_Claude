@@ -9,7 +9,7 @@ H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, "raw")
 def rd(f):
     return list(csv.DictReader(io.StringIO(open(f).read().split("\n", 1)[1])))
 hdr = {}
-for f in ("subject_wells.txt", "offsets_5mi.txt", "parents_1p5mi.txt"):
+for f in ("subject_wells.txt", "offsets_5mi.txt", "parents_1p5mi.txt", "offsets_10mi_tf.txt"):
     for r in rd(os.path.join(R, f)):
         hdr.setdefault(r["API_UWI"].replace("-", ""), r)
 prod = {}
@@ -35,6 +35,16 @@ def series(a):
 # Davis, Dec 18 2026: Bear Den 60-2019H out of the fit set (operational issues: 8 of its first 13 months under 20 producing
 # days, shut-ins; not representative)
 DROP = {"3305310456": "Bear Den 60-2019H: operational issues (8 of 13 months under 20 producing days); excluded by Davis 12/18/26"}
+# Davis, Dec 18 2026: disregard the very low performers. Rule: a well whose oil months 2-13 per 10,000 ft (linear per foot,
+# producing-days adjusted) is under 60% of its set's median (2021+ wells; the 5-mile and 10-mile sets each against their own) is out.
+import calendar, statistics
+LOW_CUT = 0.60
+def m2_13(a, lat):
+    p = prod[a]; ms = sorted(m for m in p if p[m][0] > 0); y, mo = int(ms[0][:4]), int(ms[0][5:]); tot = 0.0
+    for i in range(1, 13):
+        k = f"{y + (mo - 1 + i) // 12:04d}-{(mo - 1 + i) % 12 + 1:02d}"; o, g, d = p.get(k, (0, 0, 0))
+        tot += o * (calendar.monthrange(int(k[:4]), int(k[5:]))[1] / d if d >= 10 else 1)
+    return tot * 10000 / lat
 ZMAP = {"MIDDLE BAKKEN": "Middle Bakken", "1ST THREE FORKS": "Three Forks"}
 fit = {"Middle Bakken": [], "Three Forks": []}; excluded = []; young = []
 for r in rd(os.path.join(R, "offsets_5mi.txt")):
@@ -44,8 +54,8 @@ for r in rd(os.path.join(R, "offsets_5mi.txt")):
         why = f"other bench ({iv.title()})" if iv else "no interval"
         if iv == "2ND THREE FORKS":
             why = "2nd Three Forks (one 2019+ well, FB James 8T2; not the target bench)"
-    elif fp < "2019-01":
-        why = "first production before 2019 (older, lighter completions)"
+    elif fp < "2021-01":
+        why = "first production before 2021 (Davis 12/18/26: 2021+ completions only)"
     elif lat < 5000:
         why = f"lateral under 5,000 ft ({lat:,.0f} ft)"
     elif fp > "2025-10":
@@ -57,15 +67,34 @@ for r in rd(os.path.join(R, "offsets_5mi.txt")):
     else:
         fit[ZMAP[iv]].append(a); continue
     excluded.append((a, n, why))
+# Three Forks: under 15 wells inside 5 mi with the 2021 cutoff, so the 10-mile set (1st Three Forks, same screen) is the comparison curve
+fit10 = []
+for r in rd(os.path.join(R, "offsets_10mi_tf.txt")):
+    a = r["API_UWI"].replace("-", ""); fp = r["FirstProdDate"][:7]
+    if "2021-01" <= fp <= "2025-10" and float(r["LateralLength_FT"] or 0) >= 5000 and a in prod and a not in DROP:
+        fit10.append(a)
+def cut(apis, label):
+    v = {a: m2_13(a, float(hdr[a]["LateralLength_FT"])) for a in apis}; med = statistics.median(v.values()); keep = []
+    for a in apis:
+        if v[a] < LOW_CUT * med:
+            excluded.append((a, hdr[a]["WellName"], f"low performer: months 2-13 oil {v[a]/1e3:.0f} MBO per 10,000 ft = {v[a]/med:.0%} of the {label} median ({med/1e3:.0f} MBO; Davis 12/18/26, cut at 60%)"))
+            LOWS.append((a, hdr[a]["WellName"], label, v[a] / med))
+        else:
+            keep.append(a)
+    return keep
+LOWS = []
+for z in fit:
+    fit[z] = cut(fit[z], f"5-mile {z}")
+fit10 = cut(fit10, "10-mile Three Forks")
 WELLS, DAYS, last = {}, {}, []
 for z, apis in fit.items():
     for a in apis + ([x for x in young if hdr[x]["ENVInterval"] in ZMAP and ZMAP[hdr[x]["ENVInterval"]] == z] if False else []):
         pass
-allw = sum(fit.values(), []) + young + list(DROP)
+allw = list(dict.fromkeys(sum(fit.values(), []) + fit10 + young + list(DROP)))
 L = ["# Enverus monthly production (gross 8/8) and ProducingDays, pulled 2026-12-18 via the Enverus connector (make_deal_data.py).",
      "# Bear Den 29-3130H (Middle Bakken), 33-3130H (Three Forks), 34-3130H (Middle Bakken): EOG Resources, DSU Sec 30 E/2 & Sec 31 E/2",
      f"# T150N-R94W, McKenzie Co ND (permits 33-053-10761 / 10762 / 10763). DSU centroid (lateral midpoints of the 3 wells): {cen[0]}, {cen[1]}.",
-     "# Offsets: horizontal Middle Bakken / 1st Three Forks, lateral midpoint within 5 mi, first production 2019-01 to 2025-10 (12+ months",
+     "# Offsets: horizontal Middle Bakken / 1st Three Forks, lateral midpoint within 5 mi, first production 2021-01 to 2025-10 (12+ months",
      "# by Oct 2026), lateral >= 5,000 ft. The 2025 EOG Bear Den 60-2019H / 61-2008H / 62-2016H (first prod Oct 2025, ~1,650-1,710 lb/ft,",
      "# 1.1-2.4 mi north): 61 and 62 are in the Middle Bakken fit set, 60 is out (operational issues, Davis 12/18/26); the 2026 EOG Mandaree 0706 wells (7 months) are in the EOG check only.",
      "# api: (well, lateral_ft, first_month, oil_bbl[], gas_mcf[], zone, distance_mi, operator)", "WELLS = {"]
@@ -78,10 +107,10 @@ L += ["}", f'LAST_MONTH = "{min(last)}"', ""]
 L.append("ZONES = {")
 L.append(f'    "Middle Bakken": dict(radius="5 mi", note="", fit={fit["Middle Bakken"]}, fit_10mi=[]),')
 L.append(f'    "Three Forks": dict(radius="5 mi", note="1st Three Forks offsets (the 33-3130H permit reads 2nd Three Forks in Enverus but '
-         f'Three Forks First Bench as its formation; EOG letter: Three Forks)", fit={fit["Three Forks"]}, fit_10mi=[]),')
+         f'Three Forks First Bench as its formation; EOG letter: Three Forks); {len(fit["Three Forks"])} wells inside 5 mi with the 2021 cutoff (low confidence), 10-mile comparison set {len(fit10)} wells", fit={fit["Three Forks"]}, fit_10mi={fit10}),')
 L.append("}")
 L.append(f"FIT_SET = ZONES['Middle Bakken']['fit']   # {len(fit['Middle Bakken'])} MB wells; TF {len(fit['Three Forks'])} wells")
-L.append("FIT_SET_10MI = []   # both zones have 15+ wells inside 5 mi")
+L.append(f"FIT_SET_10MI = []   # Middle Bakken has {len(fit['Middle Bakken'])} wells inside 5 mi; the Three Forks 10-mile set is in ZONES")
 L.append("YOUNG_EOG = " + repr(young) + "   # 2026 EOG Mandaree 0706 wells, under 12 months: EOG-design check only")
 L.append("ENV_EUR = {}   # Enverus EUR fields return blank on this subscription; guardrail off")
 L.append("DAYS = {" + ", ".join(f'"{a}": {d}' for a, d in DAYS.items()) + "}")
@@ -93,4 +122,5 @@ MAP = dict(centroid=cen, radius_mi=5,
 L.append("MAP = " + repr(MAP))
 open(os.path.join(H, "deal_data.py"), "w").write("\n".join(L) + "\n")
 json.dump(dict(fit=fit, excluded=excluded, young=young, centroid=cen), open(os.path.join(R, "selection.json"), "w"), indent=1)
+print("low performers out:", [(n, l, round(x, 2)) for a, n, l, x in LOWS])
 print("centroid", cen, {z: len(v) for z, v in fit.items()}, "young", len(young), "excluded", len(excluded), "LAST", min(last))
