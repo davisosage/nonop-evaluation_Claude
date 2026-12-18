@@ -371,7 +371,7 @@ if bt.ZONES:
         if len(_z["fit"]) < 15 and _z.get("fit_10mi"):
             _sets += _fitrows([a for a in _z["fit_10mi"] if a not in _z["fit"]], f"{_zn} 10-mile comparison"); _radii.append(10.0)
 else:
-    _sets += _fitrows(bt.FIT_SET, "Type curve (5 mi)")
+    _sets += _fitrows(bt.FIT_SET, f"Type curve ({float((_MAP or {}).get('radius_mi', 5)):g} mi)")   # MAP radius_mi when the fit set was widened
     if len(bt.FIT_SET) < 15 and bt.FIT_SET_10MI:
         _sets += _fitrows([a for a in bt.FIT_SET_10MI if a not in bt.FIT_SET], "10-mile comparison"); _radii.append(10.0)
 _deal_name = (wb["Summary"]["B2"].value or "Deal").split(":")[0].strip()
