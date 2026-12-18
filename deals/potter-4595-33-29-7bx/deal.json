@@ -8,12 +8,12 @@
   {
    "name": "POTTER 4595 33-29 7BX",
    "api": "3302505262",
-   "lat_ft": 15979.0,
+   "lat_ft": 15000.0,
    "wi": 0.01041667,
    "lease_nri": 0.8333334933332822,
    "mineral_nri": 0.0,
    "first_sales_month_index": 9,
-   "haircut": 0.15,
+   "haircut": 0.2,
    "tc_factor": 1.0,
    "zone": null
   }
@@ -31,22 +31,22 @@
   "wells": [
    {
     "well": "POTTER 4595 33-29 7BX",
-    "lat_ft": 15979.0,
+    "lat_ft": 15000.0,
     "mode": "shaped",
-    "early_x_linear": 0.735315,
-    "oil_s": 0.6286161539243046
+    "early_x_linear": 0.75,
+    "oil_s": 0.6467003318516723
    }
   ]
  },
  "net_capex": 98838.71912837999,
  "asking_price": null,
  "base_case": "strip, 20% premium",
- "irr": 0.21387063600424128,
- "moic": 1.6039442805095545,
- "npv10": 26517.311885857693,
- "payout_months": 28,
- "max_for_20pct_irr": 0.2253959926682114,
- "summary_c7_solved_premium": 0.2253959926682114,
+ "irr": 0.13913331150696684,
+ "moic": 1.3858522173201093,
+ "npv10": 9151.795285113983,
+ "payout_months": 39,
+ "max_for_20pct_irr": 0.0872232549127929,
+ "summary_c7_solved_premium": 0.0872232549127929,
  "max_for_20pct_irr_units": "premium, % of net capex",
  "type_curve": {
   "fit_wells": 49,
@@ -62,6 +62,6 @@
  "decision": "Pending",
  "price_paid": null,
  "closed": null,
- "notes": "Dec 17 2026: Lime Rock III-CV 1.041667% WI / 0.868056% NRI in Chord's 3-mile Potter 4595 33-29 7BX (Dunn Co); gross $9,488,513 (AFE30757 $8,406,138 + 1/8 CTB $737,375 + 1/8 pad $345,000); spud Feb-27, frac Jul-27, first production Oct-27. 15% parent haircut (2009-2015 Exxon / COP Middle Bakken wells ~1,000-1,400 ft both sides). Max premium for 20% IRR: 22.5% (15% haircut), 33.6% (7.5%), 44.6% (0%). NYMEX strip Dec 16 2026.",
+ "notes": "Dec 17 2026 re-run per Davis: 20% parent haircut (was 15%) and the well modeled at 15,000 ft (permit 15,979 ft). Lime Rock III-CV 1.041667% WI / 0.868056% NRI in Chord's 3-mile Potter 4595 33-29 7BX (Dunn Co); gross $9,488,513 (AFE30757 $8,406,138 + 1/8 CTB $737,375 + 1/8 pad $345,000); spud Feb-27, frac Jul-27, first production Oct-27. Max premium for 20% IRR 8.7% on the strip (2.0% at $65/$3). Earlier run (15% haircut, 15,979 ft): 22.5%. NYMEX strip Dec 16 2026.",
  "strip": "2026-12-16"
 }

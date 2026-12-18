@@ -22,9 +22,9 @@ LNRI = 0.00868056 / WI                        # Davis: NRI 0.868056% -> 83.333% 
 DRILL, COMP = 3236982, 5169157                # AFE30757 (12/1/26), 8/8; completion column incl. $574,250 / $453,000 production + ESP
 CTB, PAD = 737375, 345000                     # 1/8 of CTB AFE31168 $5,899,000 and pad AFE31164 $2,760,000 (Chord supplemental letter)
 AFE = DRILL + COMP + CTB + PAD                # $9,488,513 gross (Davis, Dec 17 2026)
-LAT = int(os.environ.get("LAT", "15979"))    # Enverus permit lateral (MD 27,004, TVD 10,775)
+LAT = int(os.environ.get("LAT", "15000"))    # Davis, Dec 17 2026: model at 15,000 ft (permit 15,979 ft, MD 27,004, TVD 10,775)
 HC0 = os.environ.get("HAIRCUT")
-HAIRCUT = float(HC0) if HC0 is not None else 0.15
+HAIRCUT = float(HC0) if HC0 is not None else 0.20   # Davis, Dec 17 2026 (was 15%)
 WHY = ("Middle Bakken parents on both sides for the whole lateral: Exxon Franchuk 44-20NWH (2010, 230 lb/ft, ~417 MBO cum) ~1,040 ft "
        "west over Secs 20 & 17, Franchuk 44-20SWH (2011, ~376 MBO) and Bang 31X-29D (2014, ~272 MBO) ~1,060-1,180 ft west in Sec 29; "
        "ConocoPhillips Bartlet 21-16H (2009, 147 lb/ft, ~327 MBO) ~1,380 ft east over Secs 21 & 16 and Bartlett 21-16MBH (2012, ~207 MBO) "
@@ -74,7 +74,7 @@ I["C20"] = 0
 I["C21"] = None
 I["D12"] = (f"Default 0% (fund standard); the Potter 7BX carries {HAIRCUT:.0%} on Wells Q from the DSU parent check (Enverus, Dec 17 2026, "
             "no date cutoff): 2009-2015 Exxon / ConocoPhillips Middle Bakken wells ~1,000-1,400 ft west and east along the whole lateral "
-            "(Franchuk 44-20NWH / SWH, Bang 31X-29D, Bartlet 21-16H; ~1.6 MMBO cum between them) plus TF1 wells. 0% and 7.5% cases in the readout")
+            "(Franchuk 44-20NWH / SWH, Bang 31X-29D, Bartlet 21-16H; ~1.6 MMBO cum between them) plus TF1 wells. raised from 15% per Davis, Dec 17 2026")
 I["D13"] = (f"Base = 1: {ZONE} offsets inside 5 mi ({FIT_N} wells, 2020-2024 completions), fitted at 15,000 ft (3-mile offsets direct, "
             "2-mile offsets moved on the lateral rule). Enverus EUR fields are blank on this subscription, so 2 = base")
 I["D38"] = DECK
