@@ -1,6 +1,6 @@
 """Figures for the Bear Den 29/33/34 investor one-pager: (1) Davis's map (Dec 18, 2026) marked with the offered wells and the
 Bear Den 60/61/62 (positions from Enverus SHL/BHL, scaled to the map's section grid: Sec 31 SE corner at the rig, 1 mi = ~93 px);
-(2) Middle Bakken type curve vs the 17 offsets (normalized to 10,000 ft), with the 115% investor case."""
+(2) Middle Bakken type curve vs the 17 offsets (normalized to 10,000 ft), (one-pager version: type curve and offsets only, Davis 12/18/26)."""
 import csv, json, os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -49,8 +49,7 @@ for i in range(N):
     v = [T[a][0][i] for a in fit if len(T[a][0]) > i]
     if len(v) >= len(fit) / 2: P.append((i + 1, np.median(v)))
 ax.scatter([p[0] for p in P], [p[1] for p in P], s=22, color="#333333", zorder=3, label=f"Offset median (P50), {len(fit)} wells")
-ax.plot(m, base[:N], color="#257de0", lw=2, zorder=4, label="Type curve (100%)")
-ax.plot(m, base[:N] * 1.15, color="#f47230", lw=2, ls="--", zorder=4, label="Investor case (115%)")
+ax.plot(m, base[:N], color="#257de0", lw=2, zorder=4, label="Type curve")
 ax.set_yscale("log"); ax.set_xlim(0.5, N + 0.5); ax.set_ylim(1500, 80000)
 ax.set_xlabel("Months on production"); ax.set_ylabel("Oil, bbl/month per 10,000 ft")
 ax.set_yticks([2000, 5000, 10000, 20000, 50000]); ax.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
